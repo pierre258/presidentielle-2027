@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-05T13:55+00:00",
+ "updated": "2026-12-05T19:01+00:00",
  "source": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
  "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
  "window_days": 15,
  "window_extended": false,
  "average": {
-  "lepen": 33.4,
-  "melenchon": 18.7,
-  "lisnard": 14.0,
-  "glucksmann": 11.3,
-  "philippe": 9.9,
-  "retailleau": 5.2,
-  "attal": 4.5,
-  "zemmour": 3.1,
-  "villepin": 2.5,
-  "roussel": 2.3,
-  "dupontaignan": 2.2,
-  "tondelier": 2.0,
-  "riner": 1.8,
+  "lepen": 33.0,
+  "melenchon": 18.4,
+  "lisnard": 14.6,
+  "glucksmann": 11.0,
+  "philippe": 9.2,
+  "retailleau": 4.9,
+  "attal": 4.8,
+  "zemmour": 3.4,
+  "villepin": 2.4,
+  "roussel": 2.1,
+  "dupontaignan": 1.9,
+  "tondelier": 1.7,
+  "riner": 1.6,
   "asselineau": 1.5,
-  "arthaud": 0.8,
+  "arthaud": 0.9,
   "bouamrane": 0.5
  },
  "previous_average": {
@@ -43,6 +43,39 @@
   "asselineau": 1.0
  },
  "polls_in_window": [
+  {
+   "pollster": "Harris",
+   "fieldwork": "2-3 décembre",
+   "end": "2026-12-03",
+   "sample": "2103",
+   "hypotheses": 6,
+   "scores": {
+    "arthaud": 1.0,
+    "melenchon": 17.5,
+    "roussel": 1.5,
+    "tondelier": 1.0,
+    "glucksmann": 10.17,
+    "attal": 5.5,
+    "philippe": 7.0,
+    "villepin": 2.0,
+    "retailleau": 4.0,
+    "lisnard": 16.67,
+    "dupontaignan": 1.0,
+    "lepen": 32.0,
+    "zemmour": 4.33,
+    "riner": 1.0
+   },
+   "families": {
+    "eg": 1.0,
+    "gr": 19.0,
+    "eco": 0.5,
+    "sd": 10.17,
+    "ce": 11.33,
+    "dr": 20.67,
+    "sv": 1.0,
+    "ed": 36.33
+   }
+  },
   {
    "pollster": "Ifop",
    "fieldwork": "27-30 novembre",
@@ -148,23 +181,23 @@
  ],
  "windows": {
   "7": {
-   "polls": 1,
+   "polls": 2,
    "average": {
     "arthaud": 0.9,
-    "melenchon": 19.0,
-    "roussel": 2.6,
-    "tondelier": 2.2,
-    "glucksmann": 12.2,
-    "attal": 6.5,
-    "philippe": 11.2,
+    "melenchon": 18.2,
+    "roussel": 2.1,
+    "tondelier": 1.6,
+    "glucksmann": 11.2,
+    "attal": 6.0,
+    "philippe": 9.1,
     "villepin": 2.0,
-    "retailleau": 6.3,
-    "lisnard": 17.1,
-    "dupontaignan": 2.4,
-    "lepen": 35.9,
-    "zemmour": 3.1,
-    "bouamrane": 0.0,
-    "riner": 1.5
+    "retailleau": 5.2,
+    "lisnard": 16.9,
+    "dupontaignan": 1.7,
+    "lepen": 33.9,
+    "zemmour": 3.7,
+    "riner": 1.2,
+    "bouamrane": 0.0
    },
    "previous": {
     "arthaud": 0.8,
@@ -186,23 +219,23 @@
    }
   },
   "15": {
-   "polls": 3,
+   "polls": 4,
    "average": {
-    "arthaud": 0.8,
-    "melenchon": 18.7,
-    "roussel": 2.3,
-    "tondelier": 2.0,
-    "glucksmann": 11.3,
-    "attal": 4.5,
-    "philippe": 9.9,
-    "villepin": 2.5,
-    "retailleau": 5.2,
-    "lisnard": 14.0,
-    "dupontaignan": 2.2,
-    "lepen": 33.4,
-    "zemmour": 3.1,
+    "arthaud": 0.9,
+    "melenchon": 18.4,
+    "roussel": 2.1,
+    "tondelier": 1.7,
+    "glucksmann": 11.0,
+    "attal": 4.8,
+    "philippe": 9.2,
+    "villepin": 2.4,
+    "retailleau": 4.9,
+    "lisnard": 14.6,
+    "dupontaignan": 1.9,
+    "lepen": 33.0,
+    "zemmour": 3.4,
+    "riner": 1.6,
     "bouamrane": 0.5,
-    "riner": 1.8,
     "asselineau": 1.5
    },
    "previous": {
@@ -227,23 +260,23 @@
    }
   },
   "30": {
-   "polls": 10,
+   "polls": 11,
    "average": {
     "arthaud": 0.8,
-    "melenchon": 18.3,
+    "melenchon": 18.2,
     "roussel": 1.9,
-    "tondelier": 2.5,
-    "glucksmann": 11.1,
+    "tondelier": 2.4,
+    "glucksmann": 11.0,
     "attal": 5.4,
-    "philippe": 10.8,
-    "villepin": 2.1,
-    "retailleau": 5.2,
-    "lisnard": 11.2,
-    "dupontaignan": 2.0,
-    "lepen": 32.7,
-    "zemmour": 3.1,
+    "philippe": 10.5,
+    "villepin": 2.0,
+    "retailleau": 5.1,
+    "lisnard": 11.7,
+    "dupontaignan": 1.9,
+    "lepen": 32.6,
+    "zemmour": 3.3,
+    "riner": 2.7,
     "bouamrane": 0.7,
-    "riner": 3.0,
     "asselineau": 1.2,
     "polony": 1.7,
     "ruffin": 2.2
@@ -271,6 +304,91 @@
  },
  "default_window": 7,
  "second_round": [
+  {
+   "a": "lisnard",
+   "b": "lepen",
+   "last": "2026-12-03",
+   "window": "15 jours",
+   "n": 3,
+   "avg_a": 47.3,
+   "avg_b": 52.7,
+   "polls": [
+    {
+     "pollster": "Harris",
+     "fieldwork": "2-3 décembre 2026",
+     "end": "2026-12-03",
+     "a": 50.0,
+     "b": 50.0
+    },
+    {
+     "pollster": "Ifop",
+     "fieldwork": "27-30 novembre 2026",
+     "end": "2026-11-30",
+     "a": 47.0,
+     "b": 53.0
+    },
+    {
+     "pollster": "OpinonWay",
+     "fieldwork": "25-26 novembre 2026",
+     "end": "2026-11-26",
+     "a": 45.0,
+     "b": 55.0
+    }
+   ]
+  },
+  {
+   "a": "melenchon",
+   "b": "lepen",
+   "last": "2026-12-03",
+   "window": "15 jours",
+   "n": 3,
+   "avg_a": 31.3,
+   "avg_b": 68.7,
+   "polls": [
+    {
+     "pollster": "Harris",
+     "fieldwork": "2-3 décembre 2026",
+     "end": "2026-12-03",
+     "a": 31.0,
+     "b": 69.0
+    },
+    {
+     "pollster": "Ifop",
+     "fieldwork": "27-30 novembre 2026",
+     "end": "2026-11-30",
+     "a": 32.0,
+     "b": 68.0
+    },
+    {
+     "pollster": "OpinonWay",
+     "fieldwork": "25-26 novembre 2026",
+     "end": "2026-11-26",
+     "a": 31.0,
+     "b": 69.0
+    },
+    {
+     "pollster": "Harris",
+     "fieldwork": "18-19 novembre 2026",
+     "end": "2026-11-19",
+     "a": 35.0,
+     "b": 65.0
+    },
+    {
+     "pollster": "YouGov",
+     "fieldwork": "12-17 novembre 2026",
+     "end": "2026-11-17",
+     "a": 37.0,
+     "b": 63.0
+    },
+    {
+     "pollster": "Elabe",
+     "fieldwork": "12-13 novembre 2026",
+     "end": "2026-11-13",
+     "a": 31.5,
+     "b": 68.5
+    }
+   ]
+  },
   {
    "a": "attal",
    "b": "lepen",
@@ -374,84 +492,6 @@
      "end": "2026-11-05",
      "a": 40.0,
      "b": 60.0
-    }
-   ]
-  },
-  {
-   "a": "lisnard",
-   "b": "lepen",
-   "last": "2026-11-30",
-   "window": "15 jours",
-   "n": 2,
-   "avg_a": 46.0,
-   "avg_b": 54.0,
-   "polls": [
-    {
-     "pollster": "Ifop",
-     "fieldwork": "27-30 novembre 2026",
-     "end": "2026-11-30",
-     "a": 47.0,
-     "b": 53.0
-    },
-    {
-     "pollster": "OpinonWay",
-     "fieldwork": "25-26 novembre 2026",
-     "end": "2026-11-26",
-     "a": 45.0,
-     "b": 55.0
-    }
-   ]
-  },
-  {
-   "a": "melenchon",
-   "b": "lepen",
-   "last": "2026-11-30",
-   "window": "15 jours",
-   "n": 2,
-   "avg_a": 31.5,
-   "avg_b": 68.5,
-   "polls": [
-    {
-     "pollster": "Ifop",
-     "fieldwork": "27-30 novembre 2026",
-     "end": "2026-11-30",
-     "a": 32.0,
-     "b": 68.0
-    },
-    {
-     "pollster": "OpinonWay",
-     "fieldwork": "25-26 novembre 2026",
-     "end": "2026-11-26",
-     "a": 31.0,
-     "b": 69.0
-    },
-    {
-     "pollster": "Harris",
-     "fieldwork": "18-19 novembre 2026",
-     "end": "2026-11-19",
-     "a": 35.0,
-     "b": 65.0
-    },
-    {
-     "pollster": "YouGov",
-     "fieldwork": "12-17 novembre 2026",
-     "end": "2026-11-17",
-     "a": 37.0,
-     "b": 63.0
-    },
-    {
-     "pollster": "Elabe",
-     "fieldwork": "12-13 novembre 2026",
-     "end": "2026-11-13",
-     "a": 31.5,
-     "b": 68.5
-    },
-    {
-     "pollster": "OpinionWay",
-     "fieldwork": "10-12 novembre 2026",
-     "end": "2026-11-12",
-     "a": 32.0,
-     "b": 68.0
     }
    ]
   },
@@ -2368,42 +2408,105 @@
      "sv": 2.0,
      "ed": 36.8
     }
+   },
+   {
+    "month": "2026-12",
+    "n": 1,
+    "scores": {
+     "arthaud": 1.0,
+     "melenchon": 17.5,
+     "roussel": 1.5,
+     "tondelier": 1.0,
+     "glucksmann": 10.2,
+     "attal": 5.5,
+     "philippe": 7.0,
+     "villepin": 2.0,
+     "retailleau": 4.0,
+     "lisnard": 16.7,
+     "dupontaignan": 1.0,
+     "lepen": 32.0,
+     "zemmour": 4.3,
+     "riner": 1.0
+    },
+    "families": {
+     "eg": 1.0,
+     "gr": 19.0,
+     "eco": 0.5,
+     "sd": 10.2,
+     "ce": 11.3,
+     "dr": 20.7,
+     "sv": 1.0,
+     "ed": 36.3
+    }
    }
   ],
   "current": {
    "date": "2026-12-05",
    "window": 7,
-   "n": 1,
+   "n": 2,
    "scores": {
     "arthaud": 0.9,
-    "melenchon": 19.0,
-    "roussel": 2.6,
-    "tondelier": 2.2,
-    "glucksmann": 12.2,
-    "attal": 6.5,
-    "philippe": 11.2,
+    "melenchon": 18.2,
+    "roussel": 2.1,
+    "tondelier": 1.6,
+    "glucksmann": 11.2,
+    "attal": 6.0,
+    "philippe": 9.1,
     "villepin": 2.0,
-    "retailleau": 6.3,
-    "lisnard": 17.1,
-    "dupontaignan": 2.4,
-    "lepen": 35.9,
-    "zemmour": 3.1,
-    "bouamrane": 0.0,
-    "riner": 1.5
+    "retailleau": 5.2,
+    "lisnard": 16.9,
+    "dupontaignan": 1.7,
+    "lepen": 33.9,
+    "zemmour": 3.7,
+    "riner": 1.2,
+    "bouamrane": 0.0
    },
    "families": {
     "eg": 0.9,
-    "gr": 21.7,
-    "eco": 0.9,
-    "sd": 12.2,
-    "ce": 10.3,
-    "dr": 12.5,
-    "sv": 2.4,
-    "ed": 39.0
+    "gr": 20.3,
+    "eco": 0.7,
+    "sd": 11.2,
+    "ce": 10.8,
+    "dr": 16.6,
+    "sv": 1.7,
+    "ed": 37.7
    }
   }
  },
  "polls": [
+  {
+   "pollster": "Harris",
+   "fieldwork": "2-3 décembre",
+   "end": "2026-12-03",
+   "sample": "2103",
+   "hypotheses": 6,
+   "scores": {
+    "arthaud": 1.0,
+    "melenchon": 17.5,
+    "roussel": 1.5,
+    "tondelier": 1.0,
+    "glucksmann": 10.17,
+    "attal": 5.5,
+    "philippe": 7.0,
+    "villepin": 2.0,
+    "retailleau": 4.0,
+    "lisnard": 16.67,
+    "dupontaignan": 1.0,
+    "lepen": 32.0,
+    "zemmour": 4.33,
+    "riner": 1.0
+   },
+   "families": {
+    "eg": 1.0,
+    "gr": 19.0,
+    "eco": 0.5,
+    "sd": 10.17,
+    "ce": 11.33,
+    "dr": 20.67,
+    "sv": 1.0,
+    "ed": 36.33
+   }
+  },
   {
    "pollster": "Ifop",
    "fieldwork": "27-30 novembre",
