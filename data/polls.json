@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-08T22:11+00:00",
+ "updated": "2026-12-09T18:34+00:00",
  "source": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
  "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
  "window_days": 15,
  "window_extended": false,
  "average": {
   "lepen": 32.8,
-  "melenchon": 18.6,
-  "lisnard": 15.4,
-  "glucksmann": 11.6,
-  "philippe": 9.8,
-  "retailleau": 5.2,
-  "attal": 4.9,
+  "melenchon": 18.2,
+  "lisnard": 14.9,
+  "glucksmann": 11.3,
+  "philippe": 9.5,
+  "retailleau": 5.0,
+  "attal": 4.8,
   "zemmour": 3.5,
   "villepin": 2.6,
   "riner": 2.1,
-  "dupontaignan": 2.0,
   "roussel": 1.9,
   "tondelier": 1.9,
+  "dupontaignan": 1.9,
   "asselineau": 1.5,
   "polony": 1.0,
   "arthaud": 0.8,
@@ -45,7 +45,7 @@
  },
  "polls_in_window": [
   {
-   "pollster": "Odoxa",
+   "pollster": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldwork": "2-3 décembre",
    "end": "2026-12-03",
    "sample": "1032",
@@ -75,7 +75,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6, RTL et L'Express",
    "fieldwork": "2-3 décembre",
    "end": "2026-12-03",
    "sample": "2103",
@@ -108,7 +108,7 @@
    }
   },
   {
-   "pollster": "Ipsos",
+   "pollster": "Ipsos pour Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldwork": "26 novembre - 3 décembre",
    "end": "2026-12-03",
    "sample": "12490",
@@ -142,7 +142,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldwork": "27-30 novembre",
    "end": "2026-11-30",
    "sample": "1694",
@@ -176,41 +176,73 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour RCF et La Vie",
    "fieldwork": "25-26 novembre",
    "end": "2026-11-26",
    "sample": "912",
-   "hypotheses": 2,
+   "hypotheses": 1,
    "scores": {
     "arthaud": 1.0,
     "melenchon": 16.0,
     "roussel": 2.0,
-    "tondelier": 1.5,
+    "tondelier": 2.0,
     "glucksmann": 10.0,
-    "attal": 4.5,
-    "philippe": 7.5,
-    "villepin": 2.5,
+    "attal": 5.0,
+    "philippe": 7.0,
+    "villepin": 3.0,
     "retailleau": 4.0,
-    "lisnard": 11.5,
-    "dupontaignan": 1.5,
+    "lisnard": 11.0,
+    "dupontaignan": 1.0,
     "lepen": 33.0,
     "zemmour": 3.0,
-    "riner": 2.0,
-    "bouamrane": 1.0
+    "riner": 2.0
    },
    "families": {
-    "eg": 1.01,
-    "gr": 18.18,
-    "eco": 1.51,
-    "sd": 10.1,
-    "ce": 15.64,
-    "dr": 15.66,
-    "sv": 1.52,
-    "ed": 36.37
+    "eg": 1.0,
+    "gr": 18.0,
+    "eco": 2.0,
+    "sd": 10.0,
+    "ce": 17.0,
+    "dr": 15.0,
+    "sv": 1.0,
+    "ed": 36.0
    }
   },
   {
-   "pollster": "Cluster 17",
+   "pollster": "OpinionWay pour CNews",
+   "fieldwork": "25-26 novembre",
+   "end": "2026-11-26",
+   "sample": "912",
+   "hypotheses": 1,
+   "scores": {
+    "arthaud": 1.0,
+    "melenchon": 16.0,
+    "roussel": 2.0,
+    "tondelier": 1.0,
+    "glucksmann": 10.0,
+    "attal": 4.0,
+    "philippe": 8.0,
+    "villepin": 2.0,
+    "retailleau": 4.0,
+    "lisnard": 12.0,
+    "dupontaignan": 2.0,
+    "lepen": 33.0,
+    "zemmour": 3.0,
+    "bouamrane": 1.0
+   },
+   "families": {
+    "eg": 1.02,
+    "gr": 18.37,
+    "eco": 1.02,
+    "sd": 10.2,
+    "ce": 14.29,
+    "dr": 16.33,
+    "sv": 2.04,
+    "ed": 36.73
+   }
+  },
+  {
+   "pollster": "Cluster 17 pour Politico",
    "fieldwork": "24-26 novembre",
    "end": "2026-11-26",
    "sample": "1534",
@@ -265,18 +297,18 @@
     "polony": 1.0
    },
    "previous": {
-    "arthaud": 0.8,
-    "melenchon": 18.7,
-    "roussel": 2.3,
-    "tondelier": 2.0,
-    "glucksmann": 11.3,
+    "arthaud": 0.9,
+    "melenchon": 18.1,
+    "roussel": 2.2,
+    "tondelier": 1.9,
+    "glucksmann": 11.0,
     "attal": 4.5,
-    "philippe": 9.9,
+    "philippe": 9.3,
     "villepin": 2.5,
-    "retailleau": 5.2,
-    "lisnard": 14.0,
-    "dupontaignan": 2.2,
-    "lepen": 33.4,
+    "retailleau": 4.9,
+    "lisnard": 13.3,
+    "dupontaignan": 2.1,
+    "lepen": 33.3,
     "zemmour": 3.1,
     "bouamrane": 0.5,
     "riner": 1.8,
@@ -284,22 +316,22 @@
    }
   },
   "15": {
-   "polls": 6,
+   "polls": 7,
    "average": {
     "arthaud": 0.8,
-    "melenchon": 18.6,
+    "melenchon": 18.2,
     "roussel": 1.9,
     "tondelier": 1.9,
-    "glucksmann": 11.6,
-    "philippe": 9.8,
-    "lisnard": 15.4,
-    "dupontaignan": 2.0,
+    "glucksmann": 11.3,
+    "philippe": 9.5,
+    "lisnard": 14.9,
+    "dupontaignan": 1.9,
     "lepen": 32.8,
     "zemmour": 3.5,
     "riner": 2.1,
-    "attal": 4.9,
+    "attal": 4.8,
     "villepin": 2.6,
-    "retailleau": 5.2,
+    "retailleau": 5.0,
     "polony": 1.0,
     "bouamrane": 0.5,
     "asselineau": 1.5
@@ -326,22 +358,22 @@
    }
   },
   "30": {
-   "polls": 13,
+   "polls": 14,
    "average": {
     "arthaud": 0.8,
-    "melenchon": 18.3,
+    "melenchon": 18.2,
     "roussel": 1.8,
-    "tondelier": 2.4,
-    "glucksmann": 11.3,
-    "philippe": 10.6,
-    "lisnard": 12.5,
+    "tondelier": 2.3,
+    "glucksmann": 11.2,
+    "philippe": 10.3,
+    "lisnard": 12.4,
     "dupontaignan": 1.9,
     "lepen": 32.6,
     "zemmour": 3.3,
     "riner": 2.8,
     "attal": 5.4,
     "villepin": 2.2,
-    "retailleau": 5.2,
+    "retailleau": 5.1,
     "polony": 1.5,
     "bouamrane": 0.7,
     "asselineau": 1.2,
@@ -936,6 +968,7 @@
    "date": "2025-10-01",
    "scores": {
     "arthaud": 1.2,
+    "melenchon": 13.7,
     "roussel": 3.7,
     "philippe": 17.5,
     "retailleau": 11.9,
@@ -952,6 +985,7 @@
    "date": "2025-10-08",
    "scores": {
     "arthaud": 1.2,
+    "melenchon": 13.8,
     "roussel": 3.5,
     "tondelier": 5.2,
     "glucksmann": 14.4,
@@ -968,6 +1002,7 @@
    "date": "2025-10-15",
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 14.0,
     "roussel": 3.0,
     "tondelier": 3.0,
     "glucksmann": 13.0,
@@ -983,6 +1018,7 @@
    "date": "2025-11-05",
    "scores": {
     "arthaud": 1.2,
+    "melenchon": 12.3,
     "roussel": 3.3,
     "tondelier": 5.0,
     "hollande": 6.5,
@@ -1001,6 +1037,7 @@
    "date": "2025-11-12",
    "scores": {
     "arthaud": 1.2,
+    "melenchon": 12.3,
     "roussel": 3.3,
     "tondelier": 5.0,
     "hollande": 6.5,
@@ -1019,6 +1056,7 @@
    "date": "2025-11-26",
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 11.8,
     "roussel": 3.0,
     "tondelier": 5.6,
     "glucksmann": 13.5,
@@ -1034,6 +1072,7 @@
    "date": "2025-12-03",
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 11.8,
     "roussel": 3.0,
     "tondelier": 5.6,
     "glucksmann": 13.5,
@@ -1049,6 +1088,7 @@
    "date": "2026-03-04",
    "scores": {
     "arthaud": 1.8,
+    "melenchon": 10.8,
     "roussel": 2.6,
     "tondelier": 4.5,
     "glucksmann": 12.2,
@@ -1066,6 +1106,7 @@
    "date": "2026-03-11",
    "scores": {
     "arthaud": 1.8,
+    "melenchon": 10.8,
     "roussel": 2.6,
     "tondelier": 4.5,
     "glucksmann": 12.2,
@@ -1083,6 +1124,7 @@
    "date": "2026-03-25",
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 11.0,
     "roussel": 3.0,
     "tondelier": 4.5,
     "glucksmann": 14.0,
@@ -1098,6 +1140,7 @@
    "date": "2026-04-01",
    "scores": {
     "arthaud": 0.9,
+    "melenchon": 11.7,
     "roussel": 2.7,
     "tondelier": 4.5,
     "glucksmann": 11.7,
@@ -1115,6 +1158,7 @@
    "date": "2026-04-08",
    "scores": {
     "arthaud": 0.9,
+    "melenchon": 12.1,
     "roussel": 2.6,
     "tondelier": 4.5,
     "glucksmann": 10.6,
@@ -1132,6 +1176,7 @@
    "date": "2026-05-06",
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 12.2,
     "roussel": 3.8,
     "tondelier": 4.0,
     "glucksmann": 11.5,
@@ -1147,6 +1192,7 @@
    "date": "2026-05-13",
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 12.2,
     "roussel": 3.8,
     "tondelier": 4.0,
     "glucksmann": 11.5,
@@ -1162,6 +1208,7 @@
    "date": "2026-05-27",
    "scores": {
     "arthaud": 0.8,
+    "melenchon": 15.3,
     "roussel": 3.0,
     "tondelier": 3.5,
     "glucksmann": 10.8,
@@ -1177,6 +1224,7 @@
    "date": "2026-06-03",
    "scores": {
     "arthaud": 0.8,
+    "melenchon": 14.3,
     "roussel": 3.2,
     "tondelier": 3.9,
     "glucksmann": 11.1,
@@ -1195,6 +1243,7 @@
    "date": "2026-06-10",
    "scores": {
     "arthaud": 0.8,
+    "melenchon": 13.4,
     "roussel": 3.5,
     "tondelier": 4.2,
     "glucksmann": 11.4,
@@ -1213,6 +1262,7 @@
    "date": "2026-06-17",
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 14.0,
     "glucksmann": 14.3,
     "philippe": 19.0,
     "retailleau": 8.7,
@@ -1228,6 +1278,7 @@
    "date": "2026-06-24",
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 13.6,
     "roussel": 3.2,
     "tondelier": 3.9,
     "glucksmann": 12.1,
@@ -1245,6 +1296,7 @@
    "date": "2026-07-01",
    "scores": {
     "arthaud": 0.9,
+    "melenchon": 13.2,
     "roussel": 2.8,
     "tondelier": 3.3,
     "glucksmann": 9.9,
@@ -1567,18 +1619,18 @@
   {
    "date": "2026-11-04",
    "scores": {
-    "arthaud": 0.6,
-    "melenchon": 17.5,
-    "roussel": 2.0,
-    "tondelier": 2.6,
-    "glucksmann": 13.6,
-    "philippe": 14.9,
-    "dupontaignan": 2.0,
-    "lepen": 34.9,
-    "zemmour": 4.2,
-    "retailleau": 8.4,
-    "lisnard": 8.5,
-    "attal": 8.6,
+    "arthaud": 0.5,
+    "melenchon": 17.4,
+    "roussel": 1.8,
+    "tondelier": 2.4,
+    "glucksmann": 12.9,
+    "attal": 7.4,
+    "philippe": 13.9,
+    "retailleau": 6.9,
+    "lisnard": 7.1,
+    "dupontaignan": 1.9,
+    "lepen": 34.3,
+    "zemmour": 4.1,
     "bouamrane": 1.0,
     "hollande": 6.5
    }
@@ -1609,16 +1661,16 @@
    "scores": {
     "arthaud": 0.8,
     "melenchon": 18.1,
-    "roussel": 1.8,
+    "roussel": 2.0,
     "tondelier": 2.9,
-    "glucksmann": 11.1,
-    "attal": 6.2,
-    "philippe": 11.6,
-    "retailleau": 5.6,
-    "lisnard": 9.7,
+    "glucksmann": 11.7,
+    "attal": 7.1,
+    "philippe": 12.5,
+    "retailleau": 6.6,
+    "lisnard": 10.2,
     "dupontaignan": 2.0,
-    "lepen": 33.1,
-    "zemmour": 3.1,
+    "lepen": 33.6,
+    "zemmour": 3.3,
     "villepin": 1.9,
     "riner": 4.0,
     "polony": 1.7,
@@ -1653,20 +1705,42 @@
    "date": "2026-12-02",
    "scores": {
     "arthaud": 0.9,
-    "melenchon": 18.7,
+    "melenchon": 18.2,
     "roussel": 2.0,
     "tondelier": 1.8,
-    "glucksmann": 11.2,
-    "attal": 4.8,
-    "philippe": 9.8,
+    "glucksmann": 11.0,
+    "attal": 4.7,
+    "philippe": 9.3,
     "villepin": 2.3,
-    "retailleau": 5.0,
-    "lisnard": 13.3,
-    "dupontaignan": 1.9,
-    "lepen": 32.7,
-    "zemmour": 3.3,
+    "retailleau": 4.8,
+    "lisnard": 12.9,
+    "dupontaignan": 1.8,
+    "lepen": 32.8,
+    "zemmour": 3.2,
     "bouamrane": 0.5,
     "riner": 2.5,
+    "asselineau": 1.5
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "scores": {
+    "arthaud": 0.8,
+    "melenchon": 18.2,
+    "roussel": 1.9,
+    "tondelier": 1.9,
+    "glucksmann": 11.3,
+    "philippe": 9.5,
+    "lisnard": 14.9,
+    "dupontaignan": 1.9,
+    "lepen": 32.8,
+    "zemmour": 3.5,
+    "riner": 2.1,
+    "attal": 4.8,
+    "villepin": 2.6,
+    "retailleau": 5.0,
+    "polony": 1.0,
+    "bouamrane": 0.5,
     "asselineau": 1.5
    }
   }
@@ -1726,13 +1800,13 @@
     "scores": {
      "arthaud": 0.8,
      "roussel": 5.5,
+     "melenchon": 19.3,
      "tondelier": 1.2,
      "philippe": 27.0,
      "lassalle": 2.2,
      "dupontaignan": 2.9,
      "lepen": 32.3,
-     "zemmour": 6.3,
-     "melenchon": 17.0
+     "zemmour": 6.3
     },
     "families": {
      "eg": 3.0,
@@ -1750,6 +1824,7 @@
     "n": 4,
     "scores": {
      "arthaud": 0.9,
+     "melenchon": 18.0,
      "philippe": 28.0,
      "bardella": 23.0,
      "zemmour": 7.1,
@@ -1757,7 +1832,6 @@
      "cazeneuve": 6.7,
      "dupontaignan": 2.2,
      "lepen": 31.5,
-     "melenchon": 18.8,
      "lassalle": 2.8
     },
     "families": {
@@ -1777,23 +1851,24 @@
     "scores": {
      "arthaud": 1.0,
      "roussel": 5.9,
-     "cazeneuve": 8.0,
+     "melenchon": 16.2,
+     "cazeneuve": 8.2,
      "philippe": 22.0,
-     "dupontaignan": 2.1,
-     "lepen": 32.1,
+     "dupontaignan": 2.2,
+     "lepen": 32.2,
      "zemmour": 6.1,
      "attal": 12.0,
      "borne": 11.0
     },
     "families": {
      "eg": 3.1,
-     "gr": 22.6,
-     "sd": 8.2,
-     "eco": 5.8,
-     "ce": 10.9,
-     "dr": 7.9,
-     "sv": 2.2,
-     "ed": 39.3
+     "gr": 22.8,
+     "sd": 8.5,
+     "eco": 6.0,
+     "ce": 9.5,
+     "dr": 8.2,
+     "sv": 2.3,
+     "ed": 39.5
     }
    },
    {
@@ -1802,6 +1877,7 @@
     "scores": {
      "arthaud": 0.9,
      "roussel": 5.8,
+     "melenchon": 16.0,
      "tondelier": 1.8,
      "philippe": 25.5,
      "lassalle": 3.0,
@@ -1809,8 +1885,7 @@
      "lepen": 30.9,
      "zemmour": 6.5,
      "attal": 19.0,
-     "ruffin": 7.0,
-     "melenchon": 17.5
+     "ruffin": 7.0
     },
     "families": {
      "eg": 2.0,
@@ -1829,6 +1904,7 @@
     "scores": {
      "arthaud": 0.6,
      "roussel": 5.9,
+     "melenchon": 14.1,
      "tondelier": 1.5,
      "attal": 23.5,
      "lassalle": 2.5,
@@ -1855,6 +1931,7 @@
     "scores": {
      "arthaud": 1.5,
      "roussel": 4.2,
+     "melenchon": 14.0,
      "tondelier": 2.2,
      "attal": 22.0,
      "lassalle": 3.0,
@@ -1880,6 +1957,7 @@
     "scores": {
      "arthaud": 1.4,
      "roussel": 4.9,
+     "melenchon": 15.9,
      "tondelier": 2.5,
      "attal": 21.0,
      "lassalle": 2.1,
@@ -1890,8 +1968,7 @@
      "ruffin": 18.0,
      "hollande": 8.0,
      "bertrand": 6.0,
-     "bardella": 31.5,
-     "melenchon": 18.0
+     "bardella": 31.5
     },
     "families": {
      "eg": 2.8,
@@ -1910,6 +1987,7 @@
     "scores": {
      "arthaud": 1.0,
      "roussel": 3.8,
+     "melenchon": 15.8,
      "glucksmann": 14.0,
      "tondelier": 3.5,
      "attal": 21.5,
@@ -1934,6 +2012,7 @@
     "n": 2,
     "scores": {
      "roussel": 4.8,
+     "melenchon": 10.6,
      "glucksmann": 13.5,
      "philippe": 26.6,
      "lepen": 35.5,
@@ -1964,6 +2043,7 @@
     "scores": {
      "arthaud": 0.9,
      "roussel": 3.0,
+     "melenchon": 11.8,
      "tondelier": 4.5,
      "attal": 20.0,
      "lassalle": 1.2,
@@ -1990,6 +2070,7 @@
     "n": 2,
     "scores": {
      "arthaud": 1.0,
+     "melenchon": 12.9,
      "roussel": 3.6,
      "tondelier": 3.5,
      "philippe": 23.0,
@@ -2016,6 +2097,7 @@
     "n": 5,
     "scores": {
      "arthaud": 1.3,
+     "melenchon": 11.9,
      "roussel": 6.6,
      "tondelier": 3.8,
      "glucksmann": 10.8,
@@ -2030,11 +2112,11 @@
      "hollande": 5.8
     },
     "families": {
-     "eg": 2.4,
-     "gr": 18.9,
+     "eg": 2.5,
+     "gr": 17.9,
      "eco": 2.6,
-     "sd": 7.0,
-     "ce": 21.1,
+     "sd": 8.1,
+     "ce": 20.9,
      "dr": 8.9,
      "sv": 2.4,
      "ed": 36.7
@@ -2045,6 +2127,7 @@
     "n": 2,
     "scores": {
      "arthaud": 1.0,
+     "melenchon": 13.8,
      "roussel": 3.1,
      "tondelier": 3.9,
      "philippe": 21.0,
@@ -2071,6 +2154,7 @@
     "n": 1,
     "scores": {
      "arthaud": 1.2,
+     "melenchon": 12.7,
      "roussel": 3.9,
      "glucksmann": 15.2,
      "villepin": 4.8,
@@ -2096,6 +2180,7 @@
     "n": 3,
     "scores": {
      "arthaud": 1.2,
+     "melenchon": 13.7,
      "roussel": 3.3,
      "tondelier": 5.2,
      "hollande": 6.5,
@@ -2125,6 +2210,7 @@
     "n": 2,
     "scores": {
      "arthaud": 1.0,
+     "melenchon": 11.8,
      "roussel": 3.0,
      "tondelier": 5.6,
      "glucksmann": 13.5,
@@ -2151,6 +2237,7 @@
     "n": 1,
     "scores": {
      "arthaud": 1.8,
+     "melenchon": 10.8,
      "roussel": 2.6,
      "tondelier": 4.5,
      "glucksmann": 12.2,
@@ -2179,6 +2266,7 @@
     "n": 3,
     "scores": {
      "arthaud": 0.9,
+     "melenchon": 11.7,
      "roussel": 2.7,
      "tondelier": 4.5,
      "glucksmann": 11.7,
@@ -2207,6 +2295,7 @@
     "n": 1,
     "scores": {
      "arthaud": 1.0,
+     "melenchon": 12.2,
      "roussel": 3.8,
      "tondelier": 4.0,
      "glucksmann": 11.5,
@@ -2233,6 +2322,7 @@
     "n": 4,
     "scores": {
      "arthaud": 0.8,
+     "melenchon": 14.3,
      "roussel": 3.2,
      "tondelier": 3.9,
      "glucksmann": 11.1,
@@ -2262,6 +2352,7 @@
     "n": 2,
     "scores": {
      "arthaud": 1.0,
+     "melenchon": 13.6,
      "roussel": 3.2,
      "tondelier": 3.9,
      "glucksmann": 12.1,
@@ -2413,19 +2504,19 @@
    },
    {
     "month": "2026-11",
-    "n": 12,
+    "n": 13,
     "scores": {
      "arthaud": 0.8,
-     "melenchon": 18.3,
+     "melenchon": 18.1,
      "roussel": 2.0,
      "tondelier": 2.5,
-     "glucksmann": 11.5,
-     "attal": 6.3,
-     "philippe": 11.6,
-     "villepin": 2.0,
-     "retailleau": 6.1,
-     "lisnard": 11.2,
-     "dupontaignan": 2.0,
+     "glucksmann": 11.4,
+     "attal": 6.2,
+     "philippe": 11.3,
+     "villepin": 2.1,
+     "retailleau": 5.9,
+     "lisnard": 11.3,
+     "dupontaignan": 1.9,
      "lepen": 33.3,
      "zemmour": 3.3,
      "bouamrane": 0.7,
@@ -2436,12 +2527,12 @@
     },
     "families": {
      "eg": 0.8,
-     "gr": 20.5,
-     "eco": 2.3,
-     "sd": 11.6,
-     "ce": 13.0,
-     "dr": 13.0,
-     "sv": 2.0,
+     "gr": 20.3,
+     "eco": 2.2,
+     "sd": 11.5,
+     "ce": 13.2,
+     "dr": 13.2,
+     "sv": 1.9,
      "ed": 36.8
     }
    },
@@ -2478,7 +2569,7 @@
    }
   ],
   "current": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "window": 7,
    "n": 3,
    "scores": {
@@ -2512,7 +2603,7 @@
  },
  "polls": [
   {
-   "pollster": "Odoxa",
+   "pollster": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldwork": "2-3 décembre",
    "end": "2026-12-03",
    "sample": "1032",
@@ -2542,7 +2633,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6, RTL et L'Express",
    "fieldwork": "2-3 décembre",
    "end": "2026-12-03",
    "sample": "2103",
@@ -2575,7 +2666,7 @@
    }
   },
   {
-   "pollster": "Ipsos",
+   "pollster": "Ipsos pour Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldwork": "26 novembre - 3 décembre",
    "end": "2026-12-03",
    "sample": "12490",
@@ -2609,7 +2700,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldwork": "27-30 novembre",
    "end": "2026-11-30",
    "sample": "1694",
@@ -2643,41 +2734,73 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour RCF et La Vie",
    "fieldwork": "25-26 novembre",
    "end": "2026-11-26",
    "sample": "912",
-   "hypotheses": 2,
+   "hypotheses": 1,
    "scores": {
     "arthaud": 1.0,
     "melenchon": 16.0,
     "roussel": 2.0,
-    "tondelier": 1.5,
+    "tondelier": 2.0,
     "glucksmann": 10.0,
-    "attal": 4.5,
-    "philippe": 7.5,
-    "villepin": 2.5,
+    "attal": 5.0,
+    "philippe": 7.0,
+    "villepin": 3.0,
     "retailleau": 4.0,
-    "lisnard": 11.5,
-    "dupontaignan": 1.5,
+    "lisnard": 11.0,
+    "dupontaignan": 1.0,
     "lepen": 33.0,
     "zemmour": 3.0,
-    "riner": 2.0,
-    "bouamrane": 1.0
+    "riner": 2.0
    },
    "families": {
-    "eg": 1.01,
-    "gr": 18.18,
-    "eco": 1.51,
-    "sd": 10.1,
-    "ce": 15.64,
-    "dr": 15.66,
-    "sv": 1.52,
-    "ed": 36.37
+    "eg": 1.0,
+    "gr": 18.0,
+    "eco": 2.0,
+    "sd": 10.0,
+    "ce": 17.0,
+    "dr": 15.0,
+    "sv": 1.0,
+    "ed": 36.0
    }
   },
   {
-   "pollster": "Cluster 17",
+   "pollster": "OpinionWay pour CNews",
+   "fieldwork": "25-26 novembre",
+   "end": "2026-11-26",
+   "sample": "912",
+   "hypotheses": 1,
+   "scores": {
+    "arthaud": 1.0,
+    "melenchon": 16.0,
+    "roussel": 2.0,
+    "tondelier": 1.0,
+    "glucksmann": 10.0,
+    "attal": 4.0,
+    "philippe": 8.0,
+    "villepin": 2.0,
+    "retailleau": 4.0,
+    "lisnard": 12.0,
+    "dupontaignan": 2.0,
+    "lepen": 33.0,
+    "zemmour": 3.0,
+    "bouamrane": 1.0
+   },
+   "families": {
+    "eg": 1.02,
+    "gr": 18.37,
+    "eco": 1.02,
+    "sd": 10.2,
+    "ce": 14.29,
+    "dr": 16.33,
+    "sv": 2.04,
+    "ed": 36.73
+   }
+  },
+  {
+   "pollster": "Cluster 17 pour Politico",
    "fieldwork": "24-26 novembre",
    "end": "2026-11-26",
    "sample": "1534",
@@ -2711,7 +2834,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6, RTL et L'Express",
    "fieldwork": "18-19 novembre",
    "end": "2026-11-19",
    "sample": "2088",
@@ -2744,7 +2867,7 @@
    }
   },
   {
-   "pollster": "YouGov",
+   "pollster": "YouGov pour Le HuffPost",
    "fieldwork": "12-17 novembre",
    "end": "2026-11-17",
    "sample": "952",
@@ -2777,7 +2900,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour TF1-LCI, Le Figaro et Sud Radio",
    "fieldwork": "13-16 novembre",
    "end": "2026-11-16",
    "sample": "1690",
@@ -2811,7 +2934,7 @@
    }
   },
   {
-   "pollster": "Elabe",
+   "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldwork": "12-13 novembre",
    "end": "2026-11-13",
    "sample": "1500",
@@ -2846,7 +2969,7 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour CNews",
    "fieldwork": "10-12 novembre",
    "end": "2026-11-12",
    "sample": "964",
@@ -2878,7 +3001,7 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour Les Échos et Radio Classique",
    "fieldwork": "9-10 novembre",
    "end": "2026-11-10",
    "sample": "982",
@@ -2909,7 +3032,7 @@
    }
   },
   {
-   "pollster": "Cluster17",
+   "pollster": "Cluster17 pour Politico",
    "fieldwork": "9-10 novembre",
    "end": "2026-11-10",
    "sample": "1164",
@@ -2944,7 +3067,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6 et RTL",
    "fieldwork": "3-5 novembre",
    "end": "2026-11-05",
    "sample": "2101",
@@ -2976,9 +3099,9 @@
    }
   },
   {
-   "pollster": "Ifop",
-   "fieldwork": "2-4 novembre",
-   "end": "2026-11-04",
+   "pollster": "Ifop pour Sud Radio",
+   "fieldwork": "4-5 novembre",
+   "end": "2026-11-05",
    "sample": "1834",
    "hypotheses": 4,
    "scores": {
@@ -3007,7 +3130,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour LCI",
    "fieldwork": "27-29 octobre",
    "end": "2026-10-29",
    "sample": "1501",
@@ -3038,7 +3161,7 @@
    }
   },
   {
-   "pollster": "Ipsos",
+   "pollster": "Ipsos pour Le Parisien",
    "fieldwork": "21-22 octobre",
    "end": "2026-10-22",
    "sample": "1500",
@@ -3069,7 +3192,7 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour CNews",
    "fieldwork": "21-22 octobre",
    "end": "2026-10-22",
    "sample": "973",
@@ -3099,7 +3222,7 @@
    }
   },
   {
-   "pollster": "Cluster17",
+   "pollster": "Cluster17 pour Politico",
    "fieldwork": "19-22 octobre",
    "end": "2026-10-22",
    "sample": "2817",
@@ -3131,7 +3254,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6 et RTL",
    "fieldwork": "19-21 octobre",
    "end": "2026-10-21",
    "sample": "2094",
@@ -3163,7 +3286,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldwork": "17-19 octobre",
    "end": "2026-10-19",
    "sample": "1928",
@@ -3198,7 +3321,7 @@
    }
   },
   {
-   "pollster": "Elabe",
+   "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldwork": "14-16 octobre",
    "end": "2026-10-16",
    "sample": "1701",
@@ -3232,7 +3355,7 @@
    }
   },
   {
-   "pollster": "Cluster17",
+   "pollster": "Cluster17 pour Le Point",
    "fieldwork": "14-15 octobre",
    "end": "2026-10-15",
    "sample": "1263",
@@ -3263,7 +3386,7 @@
    }
   },
   {
-   "pollster": "YouGov",
+   "pollster": "YouGov pour Le HuffPost",
    "fieldwork": "12-15 octobre",
    "end": "2026-10-15",
    "sample": "1094",
@@ -3297,7 +3420,7 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour CNews",
    "fieldwork": "13-14 octobre",
    "end": "2026-10-14",
    "sample": "1043",
@@ -3329,7 +3452,7 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour Les Échos et Radio Classique",
    "fieldwork": "13-14 octobre",
    "end": "2026-10-14",
    "sample": "1001",
@@ -3359,7 +3482,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour LCI et Sud Radio",
    "fieldwork": "12-14 octobre",
    "end": "2026-10-14",
    "sample": "1390",
@@ -3392,7 +3515,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6 et RTL",
    "fieldwork": "5-8 octobre",
    "end": "2026-10-08",
    "sample": "2004",
@@ -3423,7 +3546,7 @@
    }
   },
   {
-   "pollster": "Odoxa",
+   "pollster": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldwork": "24 septembre - 7 octobre",
    "end": "2026-10-07",
    "sample": "12005",
@@ -3453,7 +3576,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldwork": "25-29 septembre",
    "end": "2026-09-29",
    "sample": "1527",
@@ -3486,7 +3609,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6 et RTL",
    "fieldwork": "22-24 septembre",
    "end": "2026-09-24",
    "sample": "1974",
@@ -3517,7 +3640,7 @@
    }
   },
   {
-   "pollster": "YouGov",
+   "pollster": "YouGov pour Le HuffPost",
    "fieldwork": "17-21 septembre",
    "end": "2026-09-21",
    "sample": "1103",
@@ -3550,7 +3673,7 @@
    }
   },
   {
-   "pollster": "Cluster17",
+   "pollster": "Cluster17 pour Politico",
    "fieldwork": "15-16 septembre",
    "end": "2026-09-16",
    "sample": "1943",
@@ -3582,7 +3705,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour le Parti du vote blanc",
    "fieldwork": "9-11 septembre",
    "end": "2026-09-11",
    "sample": "1548",
@@ -3612,7 +3735,7 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour CNews",
    "fieldwork": "9-10 septembre",
    "end": "2026-09-10",
    "sample": "1001",
@@ -3644,7 +3767,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6 et RTL",
    "fieldwork": "8-10 septembre",
    "end": "2026-09-10",
    "sample": "2052",
@@ -3675,7 +3798,7 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour Les Échos et Radio Classique",
    "fieldwork": "8-9 septembre",
    "end": "2026-09-09",
    "sample": "1001",
@@ -3705,7 +3828,7 @@
    }
   },
   {
-   "pollster": "Ipsos",
+   "pollster": "Ipsos pour le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldwork": "3-9 septembre",
    "end": "2026-09-09",
    "sample": "13060",
@@ -3735,7 +3858,7 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour Sébastien Bonnal",
    "fieldwork": "2-4 septembre",
    "end": "2026-09-04",
    "sample": "1034",
@@ -3763,7 +3886,7 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour Le Journal du dimanche",
    "fieldwork": "2-3 septembre",
    "end": "2026-09-03",
    "sample": "1003",
@@ -3791,7 +3914,7 @@
    }
   },
   {
-   "pollster": "Ipsos",
+   "pollster": "Ipsos pour Le Parisien",
    "fieldwork": "31 août - 2 septembre",
    "end": "2026-09-02",
    "sample": "1500",
@@ -3821,7 +3944,7 @@
    }
   },
   {
-   "pollster": "Cluster17",
+   "pollster": "Cluster17 pour Le Point",
    "fieldwork": "31 août - 1 septembre",
    "end": "2026-09-01",
    "sample": "1711",
@@ -3853,7 +3976,7 @@
    }
   },
   {
-   "pollster": "Elabe",
+   "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldwork": "26-28 août",
    "end": "2026-08-28",
    "sample": "1501",
@@ -3886,7 +4009,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldwork": "24-25 août",
    "end": "2026-08-25",
    "sample": "1598",
@@ -3917,7 +4040,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6 et RTL",
    "fieldwork": "18-19 août",
    "end": "2026-08-19",
    "sample": "1764",
@@ -3948,7 +4071,7 @@
    }
   },
   {
-   "pollster": "Cluster17",
+   "pollster": "Cluster17 pour Le Grand Continent",
    "fieldwork": "22-24 juillet",
    "end": "2026-07-24",
    "sample": "1506",
@@ -3979,7 +4102,7 @@
    }
   },
   {
-   "pollster": "Elabe",
+   "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldwork": "9-10 juillet",
    "end": "2026-07-10",
    "sample": "1503",
@@ -4012,7 +4135,7 @@
    }
   },
   {
-   "pollster": "Verian",
+   "pollster": "Verian pour L'Hémicycle",
    "fieldwork": "8-10 juillet",
    "end": "2026-07-10",
    "sample": "1047",
@@ -4036,7 +4159,7 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour Les Échos et Radio Classique",
    "fieldwork": "8-9 juillet",
    "end": "2026-07-09",
    "sample": "963",
@@ -4064,7 +4187,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour LCI et Le Figaro",
    "fieldwork": "7-8 juillet",
    "end": "2026-07-08",
    "sample": "984",
@@ -4094,7 +4217,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6 et RTL",
    "fieldwork": "7-8 juillet",
    "end": "2026-07-08",
    "sample": "1592",
@@ -4125,13 +4248,14 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldwork": "22-24 juin",
    "end": "2026-06-24",
    "sample": "1415",
    "hypotheses": 8,
    "scores": {
     "arthaud": 0.94,
+    "melenchon": 13.25,
     "roussel": 2.83,
     "tondelier": 3.33,
     "glucksmann": 9.86,
@@ -4156,13 +4280,14 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour Le Journal du dimanche",
    "fieldwork": "10-11 juin",
    "end": "2026-06-11",
    "sample": "1001",
    "hypotheses": 3,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 14.0,
     "glucksmann": 14.33,
     "philippe": 19.0,
     "retailleau": 8.67,
@@ -4185,13 +4310,14 @@
    }
   },
   {
-   "pollster": "Ipsos",
+   "pollster": "Ipsos pour Le Parisien",
    "fieldwork": "27-28 mai",
    "end": "2026-05-28",
    "sample": "1500",
    "hypotheses": 8,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 13.25,
     "roussel": 3.44,
     "tondelier": 4.25,
     "glucksmann": 12.25,
@@ -4215,13 +4341,14 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldwork": "26-28 mai",
    "end": "2026-05-28",
    "sample": "1501",
    "hypotheses": 11,
    "scores": {
     "arthaud": 0.68,
+    "melenchon": 13.5,
     "roussel": 3.5,
     "tondelier": 4.17,
     "glucksmann": 10.5,
@@ -4247,13 +4374,14 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6 et RTL",
    "fieldwork": "25-27 mai",
    "end": "2026-05-27",
    "sample": "1744",
    "hypotheses": 5,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 14.6,
     "roussel": 3.4,
     "tondelier": 3.0,
     "glucksmann": 10.6,
@@ -4276,13 +4404,14 @@
    }
   },
   {
-   "pollster": "Odoxa",
+   "pollster": "Odoxa pour Public Sénat et la presse régionale",
    "fieldwork": "20-21 mai",
    "end": "2026-05-21",
    "sample": "1005",
    "hypotheses": 1,
    "scores": {
     "arthaud": 0.5,
+    "melenchon": 16.0,
     "roussel": 2.5,
     "tondelier": 4.0,
     "glucksmann": 11.0,
@@ -4304,13 +4433,14 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6 et RTL",
    "fieldwork": "28-30 avril",
    "end": "2026-04-30",
    "sample": "1725",
    "hypotheses": 4,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 12.25,
     "roussel": 3.75,
     "tondelier": 4.0,
     "glucksmann": 11.5,
@@ -4333,13 +4463,14 @@
    }
   },
   {
-   "pollster": "Elabe",
+   "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldwork": "25-27 mars",
    "end": "2026-03-27",
    "sample": "1504",
    "hypotheses": 6,
    "scores": {
     "arthaud": 0.75,
+    "melenchon": 11.67,
     "roussel": 3.17,
     "tondelier": 4.6,
     "glucksmann": 11.2,
@@ -4364,13 +4495,14 @@
    }
   },
   {
-   "pollster": "Odoxa",
+   "pollster": "Odoxa pour Public Sénat et la presse régionale",
    "fieldwork": "25-26 mars",
    "end": "2026-03-26",
    "sample": "1299",
    "hypotheses": 2,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 12.5,
     "roussel": 2.0,
     "tondelier": 4.5,
     "glucksmann": 10.0,
@@ -4391,13 +4523,14 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour M6 et RTL",
    "fieldwork": "22 mars",
    "end": "2026-03-22",
    "sample": "1062",
    "hypotheses": 2,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 11.0,
     "roussel": 3.0,
     "tondelier": 4.5,
     "glucksmann": 14.0,
@@ -4420,13 +4553,14 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Sud Radio et Le Figaro",
    "fieldwork": "26-27 février",
    "end": "2026-02-27",
    "sample": "1393",
    "hypotheses": 10,
    "scores": {
     "arthaud": 1.75,
+    "melenchon": 10.8,
     "roussel": 2.65,
     "tondelier": 4.45,
     "glucksmann": 12.25,
@@ -4451,13 +4585,14 @@
    }
   },
   {
-   "pollster": "Odoxa",
+   "pollster": "Odoxa pour Public Sénat et la presse régionale",
    "fieldwork": "19-20 novembre",
    "end": "2025-11-20",
    "sample": "1300",
    "hypotheses": 2,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 11.5,
     "roussel": 3.0,
     "tondelier": 6.25,
     "glucksmann": 14.0,
@@ -4480,12 +4615,13 @@
    }
   },
   {
-   "pollster": "Verian",
+   "pollster": "Verian pour L'Hémicycle",
    "fieldwork": "18-20 novembre",
    "end": "2025-11-20",
    "sample": "938",
    "hypotheses": 1,
    "scores": {
+    "melenchon": 12.0,
     "roussel": 3.0,
     "tondelier": 5.0,
     "glucksmann": 13.0,
@@ -4506,13 +4642,14 @@
    }
   },
   {
-   "pollster": "Elabe",
+   "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldwork": "30-31 octobre",
    "end": "2025-10-31",
    "sample": "1396",
    "hypotheses": 5,
    "scores": {
     "arthaud": 1.2,
+    "melenchon": 12.3,
     "roussel": 3.3,
     "tondelier": 5.0,
     "hollande": 6.5,
@@ -4538,13 +4675,14 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour RTL",
    "fieldwork": "7 octobre",
    "end": "2025-10-07",
    "sample": "1289",
    "hypotheses": 4,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 14.0,
     "roussel": 3.0,
     "tondelier": 3.0,
     "glucksmann": 13.0,
@@ -4567,13 +4705,14 @@
    }
   },
   {
-   "pollster": "Cluster17",
+   "pollster": "Cluster17 pour Le Point",
    "fieldwork": "30 septembre - 1 octobre",
    "end": "2025-10-01",
    "sample": "1531",
    "hypotheses": 4,
    "scores": {
     "arthaud": 1.25,
+    "melenchon": 14.75,
     "roussel": 3.5,
     "philippe": 18.0,
     "retailleau": 12.88,
@@ -4596,13 +4735,14 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour L'Opinion et Sud Radio",
    "fieldwork": "24-25 septembre",
    "end": "2025-09-25",
    "sample": "1127",
    "hypotheses": 6,
    "scores": {
     "arthaud": 1.25,
+    "melenchon": 12.67,
     "roussel": 3.92,
     "glucksmann": 15.2,
     "villepin": 4.75,
@@ -4624,13 +4764,14 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Le Figaro et Sud Radio",
    "fieldwork": "19-20 mai",
    "end": "2025-05-20",
    "sample": "1114",
    "hypotheses": 2,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 13.25,
     "roussel": 3.25,
     "tondelier": 4.75,
     "philippe": 21.0,
@@ -4651,13 +4792,14 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour LCI",
    "fieldwork": "19 mai",
    "end": "2025-05-19",
    "sample": "1217",
    "hypotheses": 4,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 14.25,
     "roussel": 3.0,
     "tondelier": 3.0,
     "glucksmann": 10.5,
@@ -4678,13 +4820,14 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Hexagone",
    "fieldwork": "29-30 avril",
    "end": "2025-04-30",
    "sample": "1838",
    "hypotheses": 2,
    "scores": {
     "arthaud": 0.75,
+    "melenchon": 10.0,
     "roussel": 2.0,
     "tondelier": 4.0,
     "glucksmann": 10.0,
@@ -4697,13 +4840,14 @@
    "families": {}
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Hexagone",
    "fieldwork": "11-18 avril",
    "end": "2025-04-18",
    "sample": "9128",
    "hypotheses": 6,
    "scores": {
     "arthaud": 1.25,
+    "melenchon": 10.83,
     "roussel": 2.5,
     "tondelier": 2.62,
     "glucksmann": 11.1,
@@ -4728,34 +4872,37 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour Regards",
    "fieldwork": "24-25 avril",
    "end": "2025-04-25",
    "sample": "1189",
-   "hypotheses": 2,
+   "hypotheses": 3,
    "scores": {
-    "arthaud": 2.5,
+    "arthaud": 2.67,
+    "melenchon": 16.67,
     "dupontaignan": 2.0,
     "zemmour": 3.0,
     "roussel": 20.0
    },
    "families": {
-    "eg": 2.58,
-    "gr": 27.84,
-    "ce": 19.07,
-    "dr": 10.31,
-    "sv": 2.06,
-    "ed": 38.14
+    "eg": 2.74,
+    "gr": 24.0,
+    "ce": 18.5,
+    "dr": 10.27,
+    "sv": 2.05,
+    "ed": 38.01,
+    "sd": 4.42
    }
   },
   {
-   "pollster": "Odoxa",
+   "pollster": "Odoxa pour Public Sénat et la presse régionale",
    "fieldwork": "23-24 avril",
    "end": "2025-04-24",
    "sample": "1005",
    "hypotheses": 2,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 12.0,
     "roussel": 3.0,
     "tondelier": 3.5,
     "glucksmann": 11.75,
@@ -4777,13 +4924,14 @@
    }
   },
   {
-   "pollster": "Elabe",
+   "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldwork": "2-4 avril",
    "end": "2025-04-04",
    "sample": "1413",
    "hypotheses": 6,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 10.08,
     "roussel": 5.33,
     "tondelier": 4.92,
     "attal": 18.0,
@@ -4808,13 +4956,14 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour RTL",
    "fieldwork": "31 mars",
    "end": "2025-03-31",
    "sample": "1162",
    "hypotheses": 2,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 13.0,
     "roussel": 4.0,
     "tondelier": 4.0,
     "philippe": 24.0,
@@ -4835,13 +4984,14 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Le Journal du dimanche",
    "fieldwork": "21-26 mars",
    "end": "2025-03-26",
    "sample": "1119",
    "hypotheses": 4,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 12.75,
     "roussel": 3.25,
     "tondelier": 3.0,
     "philippe": 22.0,
@@ -4854,7 +5004,7 @@
    "families": {}
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Le Figaro Magazine et Sud Radio",
    "fieldwork": "6-9 décembre",
    "end": "2024-12-09",
    "sample": "1101",
@@ -4862,6 +5012,7 @@
    "scores": {
     "arthaud": 0.88,
     "roussel": 3.0,
+    "melenchon": 11.75,
     "tondelier": 4.5,
     "attal": 20.0,
     "lassalle": 1.25,
@@ -4884,13 +5035,14 @@
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour POLLitics",
    "fieldwork": "11-12 septembre",
    "end": "2024-09-12",
    "sample": "1009",
    "hypotheses": 6,
    "scores": {
     "roussel": 3.75,
+    "melenchon": 11.5,
     "glucksmann": 13.5,
     "philippe": 26.67,
     "lepen": 36.6,
@@ -4911,7 +5063,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Sud Radio et Le Figaro Magazine",
    "fieldwork": "6-9 septembre",
    "end": "2024-09-09",
    "sample": "1204",
@@ -4919,6 +5071,7 @@
    "scores": {
     "arthaud": 0.88,
     "roussel": 5.75,
+    "melenchon": 9.62,
     "hollande": 7.5,
     "tondelier": 5.25,
     "attal": 23.0,
@@ -4940,7 +5093,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour Challenges, M6 et RTL",
    "fieldwork": "7-8 juillet",
    "end": "2024-07-08",
    "sample": "2496",
@@ -4948,6 +5101,7 @@
    "scores": {
     "arthaud": 1.0,
     "roussel": 3.75,
+    "melenchon": 15.75,
     "glucksmann": 14.0,
     "tondelier": 3.5,
     "attal": 21.5,
@@ -4968,7 +5122,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Le Figaro Magazine et Sud Radio",
    "fieldwork": "16-18 avril",
    "end": "2024-04-18",
    "sample": "1090",
@@ -4976,6 +5130,7 @@
    "scores": {
     "arthaud": 1.39,
     "roussel": 4.94,
+    "melenchon": 13.75,
     "tondelier": 2.5,
     "attal": 21.0,
     "lassalle": 2.11,
@@ -5000,7 +5155,7 @@
    }
   },
   {
-   "pollster": "Cluster17",
+   "pollster": "Cluster17 pour Picardie Debout",
    "fieldwork": "2-5 avril",
    "end": "2024-04-05",
    "sample": "1713",
@@ -5023,7 +5178,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Valeurs actuelles",
    "fieldwork": "31 janvier - 1 février",
    "end": "2024-02-01",
    "sample": "1081",
@@ -5031,6 +5186,7 @@
    "scores": {
     "arthaud": 1.5,
     "roussel": 4.25,
+    "melenchon": 14.0,
     "tondelier": 2.25,
     "attal": 22.0,
     "lassalle": 3.0,
@@ -5051,7 +5207,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Le Journal du dimanche",
    "fieldwork": "9-10 janvier",
    "end": "2024-01-10",
    "sample": "1144",
@@ -5059,6 +5215,7 @@
    "scores": {
     "arthaud": 0.62,
     "roussel": 5.88,
+    "melenchon": 14.12,
     "tondelier": 1.5,
     "attal": 23.5,
     "lassalle": 2.5,
@@ -5080,7 +5237,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Le Figaro Magazine et Sud Radio",
    "fieldwork": "24-25 octobre",
    "end": "2023-10-25",
    "sample": "1084",
@@ -5088,6 +5245,7 @@
    "scores": {
     "arthaud": 1.3,
     "roussel": 6.5,
+    "melenchon": 14.5,
     "tondelier": 1.8,
     "philippe": 25.5,
     "lassalle": 3.1,
@@ -5109,41 +5267,43 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour Challenges",
    "fieldwork": "1-4 septembre",
    "end": "2023-09-04",
    "sample": "2525",
-   "hypotheses": 7,
+   "hypotheses": 8,
    "scores": {
     "arthaud": 1.0,
-    "roussel": 5.86,
-    "cazeneuve": 8.0,
+    "roussel": 5.88,
+    "melenchon": 16.25,
+    "cazeneuve": 8.25,
     "philippe": 22.0,
-    "dupontaignan": 2.14,
-    "lepen": 32.14,
-    "zemmour": 6.14,
+    "dupontaignan": 2.25,
+    "lepen": 32.25,
+    "zemmour": 6.12,
     "attal": 12.0,
     "borne": 11.0
    },
    "families": {
-    "eg": 3.08,
-    "gr": 22.6,
-    "sd": 8.19,
-    "eco": 5.85,
-    "ce": 10.86,
-    "dr": 7.9,
-    "sv": 2.2,
-    "ed": 39.32
+    "eg": 3.09,
+    "gr": 22.8,
+    "sd": 8.48,
+    "eco": 6.04,
+    "ce": 9.5,
+    "dr": 8.23,
+    "sv": 2.32,
+    "ed": 39.54
    }
   },
   {
-   "pollster": "OpinionWay",
+   "pollster": "OpinionWay pour POLLitics",
    "fieldwork": "12-13 avril",
    "end": "2023-04-13",
    "sample": "965",
    "hypotheses": 1,
    "scores": {
     "arthaud": 1.0,
+    "melenchon": 17.0,
     "philippe": 32.0,
     "bardella": 23.0,
     "zemmour": 9.0
@@ -5159,7 +5319,7 @@
    }
   },
   {
-   "pollster": "Harris",
+   "pollster": "Harris pour Challenges",
    "fieldwork": "6-7 avril",
    "end": "2023-04-07",
    "sample": "1320",
@@ -5167,6 +5327,7 @@
    "scores": {
     "arthaud": 1.0,
     "roussel": 4.5,
+    "melenchon": 17.5,
     "cazeneuve": 6.67,
     "philippe": 24.0,
     "dupontaignan": 2.0,
@@ -5185,7 +5346,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Le Figaro Magazine et Sud Radio",
    "fieldwork": "30-31 mars",
    "end": "2023-03-31",
    "sample": "1105",
@@ -5193,13 +5354,13 @@
    "scores": {
     "arthaud": 0.83,
     "roussel": 5.5,
+    "melenchon": 19.33,
     "tondelier": 1.25,
     "philippe": 27.0,
     "lassalle": 2.25,
     "dupontaignan": 2.92,
     "lepen": 32.33,
-    "zemmour": 6.33,
-    "melenchon": 17.0
+    "zemmour": 6.33
    },
    "families": {
     "eg": 3.04,
@@ -5213,7 +5374,7 @@
    }
   },
   {
-   "pollster": "Cluster17",
+   "pollster": "Cluster17 pour Le Point",
    "fieldwork": "18-20 octobre",
    "end": "2023-10-20",
    "sample": "1580",
@@ -5239,7 +5400,7 @@
    }
   },
   {
-   "pollster": "Odoxa",
+   "pollster": "Odoxa pour Quotidien",
    "fieldwork": "5-6 avril",
    "end": "2023-04-06",
    "sample": "1005",
@@ -5265,7 +5426,7 @@
    }
   },
   {
-   "pollster": "Elabe",
+   "pollster": "Elabe pour BFM TV",
    "fieldwork": "3-5 avril",
    "end": "2023-04-05",
    "sample": "1808",
@@ -5291,7 +5452,7 @@
    }
   },
   {
-   "pollster": "Cluster17",
+   "pollster": "Cluster17 pour son propre compte",
    "fieldwork": "4-6 novembre",
    "end": "2022-11-06",
    "sample": "2096",
@@ -5317,7 +5478,7 @@
    }
   },
   {
-   "pollster": "Ifop",
+   "pollster": "Ifop pour Le Journal du dimanche",
    "fieldwork": "25-26 octobre",
    "end": "2022-10-26",
    "sample": "1126",
