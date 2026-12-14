@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:37+00:00",
+ "updated": "2026-12-14T02:18+00:00",
  "source": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
  "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
  "window_days": 15,
@@ -301,21 +301,20 @@
    },
    "previous": {
     "arthaud": 0.8,
-    "melenchon": 18.6,
-    "roussel": 1.8,
+    "melenchon": 18.5,
+    "roussel": 1.5,
     "tondelier": 1.9,
-    "glucksmann": 12.0,
-    "philippe": 10.0,
-    "lisnard": 17.0,
-    "dupontaignan": 1.9,
-    "lepen": 33.1,
-    "zemmour": 3.8,
-    "riner": 2.1,
-    "attal": 5.8,
-    "villepin": 2.4,
-    "retailleau": 5.6,
-    "polony": 1.0,
-    "bouamrane": 0.0
+    "glucksmann": 11.9,
+    "philippe": 9.6,
+    "lisnard": 16.9,
+    "dupontaignan": 1.7,
+    "lepen": 32.2,
+    "zemmour": 4.0,
+    "riner": 2.4,
+    "attal": 5.5,
+    "villepin": 2.6,
+    "retailleau": 5.2,
+    "polony": 1.0
    }
   },
   "15": {
@@ -385,24 +384,24 @@
    },
    "previous": {
     "arthaud": 0.7,
-    "melenchon": 17.3,
+    "melenchon": 17.4,
     "roussel": 1.9,
-    "tondelier": 2.7,
+    "tondelier": 2.6,
     "glucksmann": 12.9,
-    "philippe": 13.8,
-    "villepin": 1.8,
-    "retailleau": 7.2,
-    "dupontaignan": 2.1,
-    "lepen": 34.1,
-    "zemmour": 3.8,
-    "attal": 8.2,
-    "lisnard": 8.4,
+    "philippe": 13.6,
+    "villepin": 1.9,
+    "retailleau": 6.9,
+    "dupontaignan": 2.0,
+    "lepen": 33.9,
+    "zemmour": 3.7,
+    "attal": 7.6,
+    "lisnard": 8.5,
     "ruffin": 2.2,
     "polony": 1.6,
     "riner": 5.0,
     "bouamrane": 1.0,
     "asselineau": 1.0,
-    "hollande": 8.5
+    "hollande": 8.2
    }
   }
  },
@@ -2590,7 +2589,7 @@
    }
   ],
   "current": {
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "window": 7,
    "n": 3,
    "scores": {
