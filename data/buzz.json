@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:51+00:00",
+ "updated": "2026-12-16T15:43+00:00",
  "since": "2026-12-09",
  "classifier": "claude",
  "candidates": {
@@ -12,18 +12,18 @@
      "url": "https://www.youtube.com/watch?v=LV8pnTA2RI0",
      "youtube_id": "LV8pnTA2RI0",
      "published": "il y a 2 j",
-     "views": 310854,
-     "context": "Une analyse évoque le risque que la stratégie liée à l'inéligibilité coûte cher à Marine Le Pen pour 2027."
+     "views": 326429,
+     "context": "Vidéo analysant une stratégie d'inéligibilité jugée susceptible de lui coûter cher pour 2027."
     },
     {
      "type": "video",
-     "title": "Marine Le Pen clash Kylian Mbappé",
-     "source": "Yomi Denzel Clip’s ",
-     "url": "https://www.youtube.com/watch?v=8OocdTh6mgE",
-     "youtube_id": "8OocdTh6mgE",
-     "published": "il y a 3 j",
-     "views": 141516,
-     "context": "Une vidéo relayée en ligne met en scène un « clash » avec Kylian Mbappé, sujet susceptible de polémique."
+     "title": "Marine Le Pen tacle David Lisnard",
+     "source": "AFP",
+     "url": "https://www.youtube.com/watch?v=rxgNJw8BN-E",
+     "youtube_id": "rxgNJw8BN-E",
+     "published": "il y a 22 h",
+     "views": 48057,
+     "context": "Elle tacle David Lisnard, une attaque d'adversaire largement relayée par la presse."
     },
     {
      "type": "video",
@@ -32,20 +32,9 @@
      "source": "Le Parisien",
      "url": "https://www.dailymotion.com/video/xc4sgoq",
      "dailymotion_id": "xc4sgoq",
-     "views": 29224,
+     "views": 29817,
      "date": "2026-12-12",
-     "context": "Marine Le Pen a été chahutée à son arrivée à Mayotte, séquence largement relayée par les médias."
-    },
-    {
-     "type": "video",
-     "platform": "dailymotion",
-     "title": "Marine Le Pen estime que l’hommage à Ginette Kolinka aux Invalides ne peut pas se faire en « excluant » le RN",
-     "source": "Le Parisien",
-     "url": "https://www.dailymotion.com/video/xc5jdci",
-     "dailymotion_id": "xc5jdci",
-     "views": 19612,
-     "date": "2026-12-15",
-     "context": "Marine Le Pen est critiquée pour avoir posé comme condition un hommage à Ginette Kolinka qui n'exclurait pas le RN, ce qui alimente la polémique."
+     "context": "Marine Le Pen est chahutée par des manifestants à son arrivée à Mayotte."
     },
     {
      "type": "video",
@@ -54,27 +43,30 @@
      "source": "CNEWS",
      "url": "https://www.dailymotion.com/video/xc4jgku",
      "dailymotion_id": "xc4jgku",
-     "views": 17070,
+     "views": 17076,
      "date": "2026-12-11",
-     "context": "Un commentateur évoque la possibilité que Marine Le Pen ne puisse pas se présenter, en lien avec son inéligibilité."
+     "context": "Un commentateur évoque la possibilité qu'elle ne puisse pas se présenter, en lien avec la procédure judiciaire."
     },
     {
      "type": "video",
-     "title": "\"Marine Le Pen fait de cet évènement une question de principe\" (A. Stephan)",
-     "source": "franceinfo",
-     "url": "https://www.youtube.com/watch?v=wjAhflCdmb0",
-     "youtube_id": "wjAhflCdmb0",
-     "published": "il y a 3 h",
-     "views": 5010,
-     "context": "Le député Aurélien Stephan critique sa position sur la participation du RN à un hommage."
+     "platform": "dailymotion",
+     "title": "Retraites : Marine Le Pen espère « faire plier S. Lecornu à peu de frais », estime Alexandre Chauveau",
+     "source": "Europe 1",
+     "url": "https://www.dailymotion.com/video/xc3xhnq",
+     "dailymotion_id": "xc3xhnq",
+     "views": 13282,
+     "date": "2026-12-09",
+     "context": "Un analyste accuse Marine Le Pen de vouloir faire plier le Premier ministre sur les retraites à moindre coût."
     },
     {
-     "type": "article",
-     "title": "Présidentielle 2027 : Marine Le Pen temporise sur l’organisation de son référendum constitutionnel",
-     "source": "Le Monde.fr",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVmRSbUZfMUs0SWVJSnRsUnBDXzFOWTBBQ1BkY19RRXVxYUI2MnFRMjBuZS02dG04eGZHbGNVMjBtWmpYVjJKWGRjQ04wekRsV2FKXzhNeUVieEFwelp4THMyMGM0ZDlaaHM5MlJuZlFNVW85N1NXRXc3b1h3TGVkaHZYOWY2dFR5YXJzUmJVSW9ic3VzLXQ5NWZUNVVsYnpXbFdaQlI4alY2SFJFWjF4Q3hxUWVkbWRyNVBUUzV6QUx0N3NlOF9YVWJjRFQ4V0FGWnh4X1RURmRXSldBU1YyLWVPVll2YUNqYmtvUkFvdUN5c2JxdW93dEM1dlE?oc=5",
-     "date": "2026-12-10",
-     "context": "Elle reporte ou temporise sur l'organisation de son référendum constitutionnel, ce qui peut être perçu comme un recul."
+     "type": "video",
+     "title": "Marine Le Pen à La Réunion : un dépôt de gerbe en hommage aux esclaves provoque de vives tensions",
+     "source": "Réunion la 1ère",
+     "url": "https://www.youtube.com/watch?v=ewwE1tk0I3I",
+     "youtube_id": "ewwE1tk0I3I",
+     "published": "il y a 6 h",
+     "views": 3951,
+     "context": "Un dépôt de gerbe en hommage aux esclaves provoque de vives tensions lors de son déplacement."
     },
     {
      "type": "article",
@@ -82,20 +74,18 @@
      "source": "Libération",
      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPYmZ0WV9mMHAxQUlBX0JIdERwYTM2MDNmVTBZWXNOMGhGVUpRanFVekpiMEZET0g4eFdvT2RoVWpKR1RoRm1GUzdGYm4xbS1mN05xZllVeUlDWEFCX3BsNFJTb1BfVjRlWm44RmN1YXBrbnpmV2VTMGFyb0ZDSzZpZ0NfTXVQVTdOSWhwZENjOVB0aGRkVTljVWpuRml4dnNiaHg4eExCc0JLbkxkbmxYRi0zaG92WW9PdWdYTmp4YXhRc1Zkck5Hc0g2NFBueVcwMVFiY2haSVVwMlVRQ0c2emtBMDV3VXZCY1daMG42bFZ5U0RSWUI5VElyM3FPVU1MN2hYSDMzTDVxbFhvSWdNRGpYaTM?oc=5",
      "date": "2026-12-10",
-     "context": "Sa bataille autour de l'article 11 de la Constitution est critiquée comme une menace de « coup d'État institutionnel »."
+     "context": "Sa bataille autour de l'article 11 est présentée comme une menace de « coup d'État institutionnel »."
+    },
+    {
+     "type": "article",
+     "title": "Le calcul judiciaire de Marine Le Pen qui oblige le RN à sortir du déni",
+     "source": "Le HuffPost",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd1RHTmJrY3BzMWttOE1LWnhOV09lMEZfVG4wTVd4WDFaOEZpMUJYS3lWdUpsT3pxSGVHTmg1THNOX2tFMzdsdG4tNG9Na0VUZU92RHZZQWZWNm8zdHRlLW9HVms2aXNYMTdoV0tMLUNXdGRQb0tGak9VSFQwekNMWWs1MTFKYzhybnd6WW1qNmlqdjJ0YkhNX0JjWlhIZW5CS2VWQWkzQVYyU2hLSkQtLXRkMXJTRV9tdnBkck00T3RKd0hnN0J4SldiYw?oc=5",
+     "date": "2026-12-11",
+     "context": "Analyse de la situation judiciaire de Marine Le Pen qui met le RN face à ses contradictions."
     }
    ],
    "positive": [
-    {
-     "type": "video",
-     "title": "EXCLUSIF. Marine Le Pen se livre comme jamais : famille, histoire, adversaires...",
-     "source": "BOURDIN MEDIA",
-     "url": "https://www.youtube.com/watch?v=1O6WOBTZny4",
-     "youtube_id": "1O6WOBTZny4",
-     "published": "il y a 6 j",
-     "views": 469695,
-     "context": "Entretien long présenté comme exclusif, où elle évoque sa famille, son parcours et ses adversaires."
-    },
     {
      "type": "video",
      "title": "Marine Le Pen remet les choses en place #actu #lepen #politique #rn #shorts #pourtoi",
@@ -103,18 +93,28 @@
      "url": "https://www.youtube.com/watch?v=XaaED2zC1ZE",
      "youtube_id": "XaaED2zC1ZE",
      "published": "il y a 2 j",
-     "views": 61621,
-     "context": "Une séquence courte de réplique de Marine Le Pen, diffusée sur les réseaux, est présentée comme une mise au point."
+     "views": 82199,
+     "context": "Extrait court largement diffusé sur les réseaux, où Marine Le Pen répond sèchement à une critique."
     },
     {
      "type": "video",
-     "title": "Marine Le Pen sur Lisnard : il veut donner la nationalité à tout le monde, sans aucun critère",
+     "title": "On supprime l'octroi de mer : 9 milliards rendus aux habitants | Marine Le Pen sur Antenne Réunion",
      "source": "Marine Le Pen",
-     "url": "https://www.youtube.com/watch?v=DvEm94CKp3I",
-     "youtube_id": "DvEm94CKp3I",
-     "published": "il y a 12 h",
-     "views": 46945,
-     "context": "Publication sur sa chaîne officielle attaquant David Lisnard sur la question de la nationalité."
+     "url": "https://www.youtube.com/watch?v=dScgSN5dij0",
+     "youtube_id": "dScgSN5dij0",
+     "published": "il y a 1 j",
+     "views": 55296,
+     "context": "Annonce de la suppression de l'octroi de mer, présentée comme un gain de 9 milliards pour les habitants, publiée sur ses comptes."
+    },
+    {
+     "type": "video",
+     "title": "Nous supprimerons l'octroi de mer | Marine Le Pen sur Réunion la 1ère",
+     "source": "Marine Le Pen",
+     "url": "https://www.youtube.com/watch?v=SoAtSdhho4Q",
+     "youtube_id": "SoAtSdhho4Q",
+     "published": "il y a 21 h",
+     "views": 33902,
+     "context": "Annonce sur sa suppression de l'octroi de mer, publiée sur ses propres comptes lors de son déplacement à La Réunion."
     },
     {
      "type": "video",
@@ -123,45 +123,27 @@
      "source": "Europe 1",
      "url": "https://www.dailymotion.com/video/xc4fo2y",
      "dailymotion_id": "xc4fo2y",
-     "views": 9318,
+     "views": 9322,
      "date": "2026-12-11",
-     "context": "Un responsable affirme que Marine Le Pen sera candidate à la présidentielle, annonce marquante pour son camp."
+     "context": "Le président du RN ou un cadre du parti affirme qu'elle sera candidate à la présidentielle, soutien à sa candidature."
     },
     {
      "type": "article",
-     "title": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
-     "source": "Le Grand Continent",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDd2TTZ6eGJjSDdzUU1zaUs5MWVrSFZiRFJobjNNRktrY0tqcWhEVGE0MWlqWng0S1dfTWJqelhUQXBlWXp4ekw2TG9DdDBma2JCSUROdWhSbDdpcEZxWTNOMFpqd3UtcnpTMV9wZThuSkhxR1pmMTBvU0EtWUU3WlZBeW9weXo3MXByV3hhNkVpZzJhWFdPM1BoY0o2R0xRcFA4NUdINlFmSDQ?oc=5",
-     "date": "2026-12-09",
-     "context": "Entretien exclusif présentant sa stratégie pour accéder à la présidence."
-    },
-    {
-     "type": "article",
-     "title": "Présidentielle 2027 : Marine Le Pen tiendra bien son deuxième grand meeting de campagne à Vannes",
-     "source": "Ouest-France",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWWlxVGJhVDFXWEN6QTNTLWRrRWNOS0hsY2xMQkd5VXhBazZITVEwZGwtU29YbXRQWUJxS0JfRldpRzBYMnNHeWZVcmZpdF9fbzJCQUNXbWdoXzEyWTRTd3k5N3hFVDJpckZRYXpzOHVtZFlZMGx0MUtzdlFaenFub1hwM0JUdnpaem80d2d4c1Y1Wk1vNXp6MG5XZi1UTFRDUVlqV3UwRHM3NmU1dXRPRTJaby1fU0xhNktKTmVCM1locExhenBUNnlUWF84allDOUZSVmRZSHpZOWppdExpdjV6X0FlWUVyVGtib3BWMDdKS3pBZEhDNUNYVHNWVWpid3R4b05UV0lOQWo3elo0Ug?oc=5",
-     "date": "2026-12-15",
-     "context": "Le deuxième grand meeting de campagne à Vannes est confirmé après des incertitudes."
+     "title": "Marine Le Pen inéligible en 2027 ? \"Il y a un monde où le Conseil constitutionnel ne la déclare pas candidate. Ce monde-là n'est probablement pas le nôtre\", juge le constitutionnaliste Benjamin Morel",
+     "source": "Franceinfo",
+     "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOcGd3UWhiTFljVjFQdFIxTU5mWjdhY2E5SUY0UTFZS1ZtQ1BPaldnMUFCVk5xSVVuWEZmbFhRLUlXSVpqQzlBNXRaQ21fVldfOUhuWTZSWTZMRHZDSHdjOG1GMC0zZUc4XzZlc1dnbnpOb29vT2p5QVJIQjhaTy1LTkx2Q3pOZ2hvdGI2bW9nUFJKOU54WU1vSUtZTHpma0lhUXFHMzhkd2VxeFNWcFh3WDZBN0t1aGxkdUxDclRPY0ROUms3ZGdXT1JneVNPRXJHOGRJVW1SRjV5eGY4R2xhZ2FwX1N6WU5uMmVOMVBIS3AwQVZiUGI2bW4ySkZ6YmEwd00yclZOdElzME1nWnZIR3d2emRsamFxZUtWNDZpTXZWc3hENFF4SjlVVXBJZmo4blhXSkEwV2RkbnhUcW1WQkdkcHRHSmtSbWlmRk16UUVmeF9HTF9aSzNXVW1KUVZFZDIzTTgwRkg4SHRUc3hzYk13?oc=5",
+     "date": "2026-12-16",
+     "context": "Un constitutionnaliste juge improbable que le Conseil constitutionnel l'empêche d'être candidate en 2027."
     },
     {
      "type": "video",
-     "title": "On supprime l'octroi de mer : 9 milliards rendus aux habitants | Marine Le Pen sur Antenne Réunion",
-     "source": "Marine Le Pen",
-     "url": "https://www.youtube.com/watch?v=dScgSN5dij0",
-     "youtube_id": "dScgSN5dij0",
-     "published": "il y a 17 h",
-     "views": 42353,
-     "context": "Publication sur sa chaîne officielle annonçant la suppression de l'octroi de mer, à forte diffusion attendue."
-    },
-    {
-     "type": "video",
-     "title": "Nous supprimerons l'octroi de mer | Marine Le Pen sur Réunion la 1ère",
-     "source": "Marine Le Pen",
-     "url": "https://www.youtube.com/watch?v=SoAtSdhho4Q",
-     "youtube_id": "SoAtSdhho4Q",
-     "published": "il y a 6 h",
-     "views": 13395,
-     "context": "Publication sur sa chaîne officielle annonçant la suppression de l'octroi de mer en Réunion."
+     "title": "Marine Le Pen recadre sèchement les journalistes et règle ses comptes avec la presse !",
+     "source": "SeriActu",
+     "url": "https://www.youtube.com/watch?v=zRw6px68IJ0",
+     "youtube_id": "zRw6px68IJ0",
+     "published": "il y a 8 h",
+     "views": 1660,
+     "context": "Réplique virale de Marine Le Pen face aux journalistes, critiquée comme une attaque contre la presse."
     }
    ],
    "volume": 64
@@ -170,13 +152,14 @@
    "negative": [
     {
      "type": "video",
-     "title": "Jean-Luc Mélenchon répond à la mise en garde de Marine Tondelier sur la question de l'antisémitisme",
-     "source": "BFMTV",
-     "url": "https://www.youtube.com/watch?v=FSQmBVXPRlY",
-     "youtube_id": "FSQmBVXPRlY",
-     "published": "il y a 11 h",
-     "views": 28518,
-     "context": "Mélenchon répond à la mise en garde de Tondelier sur l'antisémitisme, dans la polémique en cours."
+     "platform": "dailymotion",
+     "title": "Pourquoi la percée de Lisnard bouscule la campagne de Mélenchon",
+     "source": "Le Parisien",
+     "url": "https://www.dailymotion.com/video/xc5u4m6",
+     "dailymotion_id": "xc5u4m6",
+     "views": 43557,
+     "date": "2026-12-16",
+     "context": "La progression de David Lisnard dans les sondages met la campagne de Mélenchon sous pression."
     },
     {
      "type": "video",
@@ -185,9 +168,9 @@
      "source": "Europe 1",
      "url": "https://www.dailymotion.com/video/xc46t76",
      "dailymotion_id": "xc46t76",
-     "views": 20078,
+     "views": 20086,
      "date": "2026-12-10",
-     "context": "Accusations d'antisémitisme après la diffusion de messages polémiques relayés sur ses réseaux sociaux."
+     "context": "Mélenchon est accusé d'antisémitisme après avoir relayé sur ses réseaux sociaux des messages jugés polémiques."
     },
     {
      "type": "video",
@@ -196,9 +179,33 @@
      "source": "Le Parisien",
      "url": "https://www.dailymotion.com/video/xc44usq",
      "dailymotion_id": "xc44usq",
-     "views": 17871,
+     "views": 17906,
      "date": "2026-12-10",
-     "context": "Messages antisémites repérés sur les comptes Facebook de Mélenchon, signalés par Le Parisien."
+     "context": "Des messages antisémites sont relevés sur les comptes Facebook de Mélenchon, ce qui suscite une polémique."
+    },
+    {
+     "type": "article",
+     "title": "« Mediapart » accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook, son équipe évoque des « erreurs »",
+     "source": "Le Monde.fr",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNd3B5VWNYQ2lVZEVDWjYyNXpkQ2RkYXZxa1BJNDdTNnZEMkhSajB4ZlpYNFg0em0wRGxlUFhwTFE4MmJUQVNNWWNjUlY3OXJwNGk3X0NOWFVPTkdpZmJfcm9PY2V1WTVWdzlLM1dORGJRU2dLYXdNa0FtLV9LOXE5VFNTYk9hVFhFMV9OZGN3MG5FRlVsc3gtRDQ0djZfOUlYQmNwejR3YXhKdWhkMXBIVUJ6Tlk0cFdvalVpSW8yS3JvNHAtVTdzRm5MMWpZa3puRWpDQ3VRZHJYUFNscUNRSWhzSFk3eE01VG1Db0IwSmJ5aDVRb2JoYV9wbjVudzZXQkRxUmgxUXZ6MXpHYTlhWUg0LU0wakY2QUE?oc=5",
+     "date": "2026-12-09",
+     "context": "Mediapart accuse Mélenchon d'avoir relayé des messages antisémites sur Facebook; son équipe évoque des « erreurs »."
+    },
+    {
+     "type": "article",
+     "title": "Présidentielle 2027 : les comptes Facebook de Jean-Luc Mélenchon épinglés par Mediapart pour des posts antisémites et complotistes",
+     "source": "Le Parisien",
+     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPVjhDZ3hrVk5wV25wYy1rdEFzRHo2N0N4NTRqYlFEam16ZGxzX1liRFRUa0Nyc3IyR1dMZ0V2VVNjdkZjMUpFeUZNbWtQZHFMdVFRSG1aLWVkWHRhQ3JsaHRxSXlkWERkSFdwZGM5aFF5OGJjdXBWc2xoWTNIallTa19ONDZxY0ZVaU0xNHg2eGhfRU41dlNUM29rRE9xS1lKdFVmVDhWTUVxMTVaZTRXZTZRX0dPWlhHeExvQWpmZnNKLXFLX1hzTUlqd0x6WE16T3dnYmVjdjR2T0k2WTdfR1U0X3RUQTZPYlFZMVVOLXVnMjlfcjBYQnY3YnFQSmswRWNsMXNZZlQ0d3BHOUVSenE1TmVVS3QxeFlxTmxWUmFMODY4MktDYlE4VlM0MFNGNUNUa1dwVUVHUldfUEVHWWFoNA?oc=5",
+     "date": "2026-12-09",
+     "context": "Les comptes Facebook de Mélenchon sont épinglés par Mediapart pour des posts antisémites et complotistes."
+    },
+    {
+     "type": "article",
+     "title": "Les comptes Facebook de Jean-Luc Mélenchon ont partagé des posts antisémites et complotistes",
+     "source": "Mediapart",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUJfcFd0S1htZkp4bjFHX09BR2xzREtHTHBuODU1bDVVbXFSRWR3U0xkOW1mMmZad3NSeGJodzBvbEl1ZDZqZ2ZhVFRpOFd1NzRSa3BuTW84SjlKdG9SR1FNb0ptSmtkQmZCdV83Y2RwblBkOVBsY0hmdVpmNzhJMlpjSnA2VE5feGJibjhaVVFIS1pNd0Nfem92b0MyaHdrVFRqRkZJa2szZUhGOUNncVlJYkQ3SFpPYXFCa0JmQkROTHVHcnhmUXp5MHJpSUlPV3czVk5CQ0lNQQ?oc=5",
+     "date": "2026-12-09",
+     "context": "Mediapart révèle que les comptes Facebook de Mélenchon ont partagé des posts antisémites et complotistes."
     },
     {
      "type": "video",
@@ -207,66 +214,23 @@
      "source": "Europe 1",
      "url": "https://www.dailymotion.com/video/xc4fd2u",
      "dailymotion_id": "xc4fd2u",
-     "views": 17005,
+     "views": 17017,
      "date": "2026-12-11",
-     "context": "Chroniqueur d'Europe 1 affirmant que Mélenchon serait en panique après le sondage sur David Lisnard."
+     "context": "Pascal Praud affirme que Mélenchon est en « panique totale » après un sondage favorable à Lisnard."
     },
     {
      "type": "video",
-     "title": "Messages de Jean-Luc Mélenchon : \"On ne s’allie pas avec l’antisémitisme, on le combat\" (P. Meyer)",
+     "platform": "dailymotion",
+     "title": "Ascension de David Lisnard : «C'est Jean-Luc Mélenchon qui est en danger», estime Mathias Leboeuf",
      "source": "Europe 1",
-     "url": "https://www.youtube.com/watch?v=gBwlwK9IXHc",
-     "youtube_id": "gBwlwK9IXHc",
-     "published": "il y a 5 j",
-     "views": 8451,
-     "context": "Réaction de Mélenchon aux accusations d'antisémitisme liées à des messages relayés sur ses réseaux sociaux."
-    },
-    {
-     "type": "article",
-     "title": "« Mediapart » accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook, son équipe évoque des « erreurs »",
-     "source": "Le Monde.fr",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNd3B5VWNYQ2lVZEVDWjYyNXpkQ2RkYXZxa1BJNDdTNnZEMkhSajB4ZlpYNFg0em0wRGxlUFhwTFE4MmJUQVNNWWNjUlY3OXJwNGk3X0NOWFVPTkdpZmJfcm9PY2V1WTVWdzlLM1dORGJRU2dLYXdNa0FtLV9LOXE5VFNTYk9hVFhFMV9OZGN3MG5FRlVsc3gtRDQ0djZfOUlYQmNwejR3YXhKdWhkMXBIVUJ6Tlk0cFdvalVpSW8yS3JvNHAtVTdzRm5MMWpZa3puRWpDQ3VRZHJYUFNscUNRSWhzSFk3eE01VG1Db0IwSmJ5aDVRb2JoYV9wbjVudzZXQkRxUmgxUXZ6MXpHYTlhWUg0LU0wakY2QUE?oc=5",
-     "date": "2026-12-09",
-     "context": "Mediapart accuse Jean-Luc Mélenchon de relayer des messages antisémites sur Facebook, son équipe parle d'« erreurs »."
-    },
-    {
-     "type": "article",
-     "title": "Présidentielle 2027 : les comptes Facebook de Jean-Luc Mélenchon épinglés par Mediapart pour des posts antisémites et complotistes",
-     "source": "Le Parisien",
-     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPVjhDZ3hrVk5wV25wYy1rdEFzRHo2N0N4NTRqYlFEam16ZGxzX1liRFRUa0Nyc3IyR1dMZ0V2VVNjdkZjMUpFeUZNbWtQZHFMdVFRSG1aLWVkWHRhQ3JsaHRxSXlkWERkSFdwZGM5aFF5OGJjdXBWc2xoWTNIallTa19ONDZxY0ZVaU0xNHg2eGhfRU41dlNUM29rRE9xS1lKdFVmVDhWTUVxMTVaZTRXZTZRX0dPWlhHeExvQWpmZnNKLXFLX1hzTUlqd0x6WE16T3dnYmVjdjR2T0k2WTdfR1U0X3RUQTZPYlFZMVVOLXVnMjlfcjBYQnY3YnFQSmswRWNsMXNZZlQ0d3BHOUVSenE1TmVVS3QxeFlxTmxWUmFMODY4MktDYlE4VlM0MFNGNUNUa1dwVUVHUldfUEVHWWFoNA?oc=5",
-     "date": "2026-12-09",
-     "context": "Mediapart révèle des posts antisémites et complotistes relayés sur les comptes Facebook de Mélenchon."
-    },
-    {
-     "type": "article",
-     "title": "Des posts antisémites et complotistes partagés par les comptes Facebook de Jean-Luc Mélenchon, révèle «Mediapart",
-     "source": "Libération",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPTU02Z2REc3FsbEpoN0JjLWduUkdqMzFWTTNBeTNMaVEyWDVZUkc2RUpMcTJ6aEphektvZGZMRjk5N2ozM19JczR2TU1yRUlOaHZxUklRdjVXTWlUSmMtR2dJdjI4Q19rTE1obkVFSmRNZUFNRW8yM0d5VjZxOXRfWjBmdUNsQ1E1Vm9icTF2dTZtQjRtRklGRVJXeVdLY0hWS2ZWczNtNXhmNFJOYWt5NmhnRDR0RDBKTHNIU1pFbTMyZTJUYWMwbHJmNTIxOWpHR0lwaFN4VGJ5QVhiVVRaYzZRdFBqTm9RTUV0WG9jSlozRk1fTDcyYm9KLUlKZ3hRYjdMMkhqdmI1WjVqTFJ3eg?oc=5",
-     "date": "2026-12-09",
-     "context": "Mediapart révèle des posts antisémites et complotistes partagés par les comptes Facebook de Mélenchon."
+     "url": "https://www.dailymotion.com/video/xc4k1gi",
+     "dailymotion_id": "xc4k1gi",
+     "views": 16815,
+     "date": "2026-12-11",
+     "context": "Mathias Leboeuf estime que c'est Mélenchon qui est en danger après l'ascension de Lisnard."
     }
    ],
    "positive": [
-    {
-     "type": "video",
-     "title": "IL Y A 5 MINUTES : MÉLENCHON A DÉTRUIT BFMTV EN DIRECT !",
-     "source": "Tribunal Franco  et Forcé LFI",
-     "url": "https://www.youtube.com/watch?v=vbbpGT93pLY",
-     "youtube_id": "vbbpGT93pLY",
-     "published": "il y a 6 j",
-     "views": 329917,
-     "context": "Vidéo militante affirmant que Mélenchon aurait « détruit » un journaliste de BFMTV en direct."
-    },
-    {
-     "type": "video",
-     "title": "Les meilleures punchlines de Jean-Luc Mélenchon",
-     "source": "Le Contre-Plateau",
-     "url": "https://www.youtube.com/watch?v=r5iTfftHsEU",
-     "youtube_id": "r5iTfftHsEU",
-     "published": "il y a 6 j",
-     "views": 126020,
-     "context": "Compilation de répliques remarquées de Mélenchon diffusée sur YouTube."
-    },
     {
      "type": "video",
      "title": "Jean-Luc Mélenchon reçoit un accueil chaleureux aux Antilles",
@@ -274,8 +238,28 @@
      "url": "https://www.youtube.com/watch?v=uzZAcDMvdEw",
      "youtube_id": "uzZAcDMvdEw",
      "published": "il y a 3 j",
-     "views": 71538,
-     "context": "Accueil chaleureux de Mélenchon lors de son déplacement aux Antilles, relayé par franceinfo."
+     "views": 71872,
+     "context": "Jean-Luc Mélenchon reçoit un accueil chaleureux lors de son déplacement aux Antilles."
+    },
+    {
+     "type": "video",
+     "title": "2027 : les Écologistes disent oui à Jean-Luc Mélenchon",
+     "source": "Journal l'Humanité",
+     "url": "https://www.youtube.com/watch?v=0DKJ0tUAShQ",
+     "youtube_id": "0DKJ0tUAShQ",
+     "published": "il y a 2 j",
+     "views": 54934,
+     "context": "Les Écologistes disent oui à Jean-Luc Mélenchon pour 2027, ralliement annoncé et relayé."
+    },
+    {
+     "type": "video",
+     "title": "Premier meeting de Marine Tondelier pour la coalition autour de Jean-Luc Mélenchon et LFI à Lille !",
+     "source": "Les Écologistes et Marine Tondelier",
+     "url": "https://www.youtube.com/watch?v=6teD9uCh18o",
+     "youtube_id": "6teD9uCh18o",
+     "published": "il y a 20 h",
+     "views": 51433,
+     "context": "Premier meeting de Marine Tondelier pour la coalition autour de Jean-Luc Mélenchon et LFI, publié par les Écologistes."
     },
     {
      "type": "video",
@@ -284,9 +268,9 @@
      "source": "LeHuffPost",
      "url": "https://www.dailymotion.com/video/xc50x7a",
      "dailymotion_id": "xc50x7a",
-     "views": 13880,
+     "views": 14015,
      "date": "2026-12-13",
-     "context": "Ralliement officiel de Marine Tondelier à la candidature de Mélenchon pour 2027, soutien marquant."
+     "context": "Marine Tondelier rejoint officiellement Jean-Luc Mélenchon en vue de la présidentielle 2027, ce qui constitue un soutien."
     },
     {
      "type": "video",
@@ -295,25 +279,17 @@
      "source": "Le Parisien",
      "url": "https://www.dailymotion.com/video/xc58ppq",
      "dailymotion_id": "xc58ppq",
-     "views": 12065,
+     "views": 12307,
      "date": "2026-12-14",
-     "context": "Lors d'un meeting en Martinique, Mélenchon adresse un « 0/20 » à David Lisnard, une réplique relayée par Le Parisien."
-    },
-    {
-     "type": "article",
-     "title": "Une campagne unitaire de soutien à la candidature de Jean-Luc Mélenchon, c’est possible !",
-     "source": "Le Club de Mediapart",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTkwtQVRSNlZhSGI3eDhiMmUzVlpzTEZ6bWl6bFFyZnhBSGU3bUk0d29xMnRFZC1YaTVEVDhJQ2dKMnlvWWNscjdtbzBpOWJUNUtvdXBDckpmajAwT1UtSE5MOVhMd3BhRGF5MEZxTmsxWTVzU2g5bFBVVnhveVNRNG1GN2pyekxCRnVhemo1N1pDYlZKMzJpVXhQWHA1N09VZTUwSmVTOXpUSVJtcG16M2I4Q083YUlaMEVBcXNMWjBMOWY0YTY5LXdEUnlhOWVzV3ZpQ2FpU1hUUEd4QUFZZXNsSQ?oc=5",
-     "date": "2026-12-11",
-     "context": "Tribune appelant à une campagne unitaire de soutien à la candidature de Mélenchon."
+     "context": "Lors d'un meeting en Martinique, Mélenchon attribue un « 0/20 » à David Lisnard, une réplique à son adversaire."
     },
     {
      "type": "article",
      "title": "Jean-Luc Mélenchon, aux Antilles pour mobiliser en vue de la présidentielle, souhaite bonne chance à Emmanuel Macron \"pour sa tournée d'excuses\"",
-     "source": "franceinfo",
+     "source": "Franceinfo",
      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQQmxoZWxaWHdIWVVaQkVpdGlDamlMcklMbks2OFlrYUZoS2R5eWp5TzlqRDUyQ3dLSzlLNUs1S1BQeFhHYzljdEFCOXRhOWxYNFB2djZTNXBKbFcxYUhPNFQ2dFdycVF4RlVyTkxROEhGdE9uRUxVWVBrQTNVRFNzd0RGZW52MUNQeTJXWjRFTjlfa3ViX1JqTERSal80eVBuLW9MS1FuN3JUWW84bzlEazJFQ2tCSVU2RENPTjNCZFJidVhMd21HdXg1NGdFLXNZNGVjWjVrWTFvRXFYd3hCVDZ0Y0F3clQ2TVkwQ2VKcFJNZUxiSDgtRFVZX2Y4VUdKMG8zd0R1VWF2LWJwcmlrTkNkRW5sbHp0SWZaRWQzTWI3S1pxWUE?oc=5",
      "date": "2026-12-12",
-     "context": "Jean-Luc Mélenchon ironise sur la « tournée d'excuses » d'Emmanuel Macron lors d'un déplacement aux Antilles."
+     "context": "Lors de son déplacement aux Antilles, Mélenchon tacle Emmanuel Macron sur sa « tournée d'excuses »."
     },
     {
      "type": "article",
@@ -321,10 +297,18 @@
      "source": "Outre-mer La 1ère",
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU3lVcXY0N2IxRmFaMHJpc1Ayc21rMG8wcU5tNHlwWmdxcU5jZmw5YkNVYm05eGxia0pnUG9oN0xpYVJLOTZtM05WS2pPQnRodlJHc2hnV2pqTnBFTDNWem1WWVpPRjRTcHBxSGVuSjV1eWpSQnkyWVhZaGpWMFVZb3FvU2Z3U0plOGlhUTh2blF5UHpEMndJbzFDZHQyMXg5SHFENFhiVlpYeHhMdkZVTkJraTdxb2RpX0FpSU56YXVPem9ISmVBb1llM1hfMnowLXhZcGJ5UmROa0RfdjZmQTh1SWtMYTNFSEM4cGwxYjM0eUFwRGs4QkVwWFN6RjIwbWx5WW8yV2o?oc=5",
      "date": "2026-12-12",
-     "context": "Jean-Luc Mélenchon est accueilli par un bain de foule en Martinique et tacle Emmanuel Macron dès son arrivée."
+     "context": "Bain de foule de Mélenchon en Martinique, avec une attaque contre Emmanuel Macron dès son arrivée."
+    },
+    {
+     "type": "article",
+     "title": "« Je ne pense pas que Jean-Luc Mélenchon soit antisémite » : Marine Tondelier défend son alliance avec LFI",
+     "source": "Public Sénat",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR2FPMk1rakotMUFXVnZnVWlSY0VjN3pzc0ZZTWJRc3ZTVWRQM0NQTjhXZjlPUWc3a2VscE12cEZlZ3lPdVg0eHVCTXh4Y0NhYzJ0VjZsUzhwSkdwb0xGR3gybkZPTnY0RHZKMXVKZ3N1eWxpZ2J5M0lYQm1XT282ekdIbVF3LTAzOVIzbXI3SVdFX3pGdUxQOG9ucFVFY2d1MnJkZkMtR3lBQ21HU3NRNXgyQ3hMS19WNHh6WnBxTEJkbC1fY3RGZG1qWHVTSk1uS0FYSVBIekxEQlJ5RW9yNVF3?oc=5",
+     "date": "2026-12-13",
+     "context": "La cheffe des écologistes Marine Tondelier défend publiquement l'alliance avec LFI et dit ne pas croire Mélenchon antisémite."
     }
    ],
-   "volume": 62
+   "volume": 60
   },
   "philippe": {
    "negative": [
@@ -335,8 +319,8 @@
      "url": "https://www.youtube.com/watch?v=GIjbszsC8eo",
      "youtube_id": "GIjbszsC8eo",
      "published": "il y a 5 j",
-     "views": 62468,
-     "context": "Une vidéo critique le financement de sa campagne."
+     "views": 63473,
+     "context": "Vidéo critique sur le financement de sa campagne."
     },
     {
      "type": "video",
@@ -345,9 +329,19 @@
      "source": "Jeanmarcmorandini.com",
      "url": "https://www.dailymotion.com/video/xc3t7u6",
      "dailymotion_id": "xc3t7u6",
-     "views": 16736,
+     "views": 16756,
      "date": "2026-12-09",
-     "context": "Échange tendu sur BFMTV avec Apolline de Malherbe sur le financement de sa campagne, jugé agressif."
+     "context": "Il devient agressif envers Apolline de Malherbe lors d'un entretien sur BFMTV consacré à l'argent de sa campagne."
+    },
+    {
+     "type": "video",
+     "title": "David Lisnard ou Edouard Philippe ? Pourquoi aucun des deux ne tient la route - Arnaud Stephan",
+     "source": "Ligne Droite • La matinale de Radio Courtoisie",
+     "url": "https://www.youtube.com/watch?v=ItpBkQ72RyQ",
+     "youtube_id": "ItpBkQ72RyQ",
+     "published": "il y a 5 h",
+     "views": 15901,
+     "context": "Critique d'une émission estimant qu'aucun des deux candidats, Lisnard ou Philippe, ne tient la route."
     },
     {
      "type": "video",
@@ -356,8 +350,8 @@
      "url": "https://www.youtube.com/watch?v=BHNgl1NC8XI",
      "youtube_id": "BHNgl1NC8XI",
      "published": "il y a 6 j",
-     "views": 6851,
-     "context": "Interrogé en direct sur le financement de sa campagne sur BFMTV, il s'emporte, séquence largement relayée."
+     "views": 6853,
+     "context": "Il s'emporte en direct sur BFMTV lorsqu'il est interrogé sur le financement de sa campagne."
     },
     {
      "type": "video",
@@ -368,17 +362,7 @@
      "dailymotion_id": "xc46a7u",
      "views": 2232,
      "date": "2026-12-10",
-     "context": "Accrochage avec la journaliste Apolline de Malherbe lors d'une séquence sur sa candidature pour 2027."
-    },
-    {
-     "type": "video",
-     "title": "Édouard Philippe a fait un prêt de 10 millions d'€ pour 2027",
-     "source": "L'Est Républicain",
-     "url": "https://www.youtube.com/watch?v=9tkDWAD0Efw",
-     "youtube_id": "9tkDWAD0Efw",
-     "published": "il y a 6 j",
-     "views": 2003,
-     "context": "Révélation d'un prêt de 10 M€ destiné à financer sa future campagne, qui suscite des questions sur ses moyens financiers."
+     "context": "Il se heurte à Apolline de Malherbe lors d'un échange sur sa candidature pour 2027."
     },
     {
      "type": "article",
@@ -386,45 +370,35 @@
      "source": "RTL",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY21ES2oyNUc5R2ZHcmdJUGFybzU2Z1pKdVZlYVdUbUFQN2VZYTRlc2RtY0JDWFloejhreXlpczdRYV9xOV9xaDJqTi00S3QxME51d214SEZrdF80dVlTa1FFYllVaFc2UTRHMkdTcmhvajE1eU5jSThnWl9TdWFiN3Q1WmZfNXVNWnZBazZLX0V5RkE5clM4OURDR1haY2c2VC1KV2djQ1pjcFJqSF9vZVNYTjMtQjFHTVY4d0dmY3FsY1dBMW05T2JFSVpkZmszNkZz?oc=5",
      "date": "2026-12-09",
-     "context": "Questions sur le financement de sa campagne après la révélation d'un prêt personnel."
+     "context": "Interrogations sur le financement de sa campagne liées à son prêt personnel."
     },
     {
      "type": "article",
-     "title": "Présidentielle 2027: Edouard Philippe, en baisse dans les sondages, peut-il espérer un \"modèle à la Jacques Chirac en 1995\"?",
-     "source": "RMC",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNd19zbnRpUGFCNU1ra0NxQU9tLTAzOE5UZmF5OGxnLUhaYUZHNHdHVVNQVXhVUDNETnRXSE1ROHJfMGxTMGlCNDItd1hTckJfMWJvSXB5TDFYOTZHMjVEeUYtczM3a1FwMzd2RUt2ajZwN3FXMDk0NjZXei1SVFdSTDNNUFpLNGhOSmhCYjBUWWVVdVdJeDJ4cFlxNzdydUVTVXdyLXczU2lrU0gyZ2p3SmczQmtpY0tjSG5JTEhRX01FTWJwdEU3SDdMajBIanAyUFc5SGNDM05NRnhFV3hiQkdxcWlrS2hYUWVNWnFrbHNTM3NVNFcyR184U1I3WXpFYUJRVmh3YTJ1VzdoLVJV?oc=5",
+     "title": "\"Le 20.27\" - Présidentielle 2027: Édouard Philippe, un candidat déjà KO?",
+     "source": "BFM",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVEt4Q0RLWUpNTTZGQ2dRX3AwWmlWaVFQem90dWFRZUhpLWlFaDNHc3FXNU9TTjNXY2V0WFNSLUt2aUlVM3Nwb0Z6WG5XQUp4bGxqTjd3WkNWbWNMSXc3cVU1SkxNOVM0OHpITHoxQ1pRWW5qdURsOXdNd2xPTENlN2pIWXpyM3lFckprVndoMDBpNXdOVkRsb1QyY29yOGxCV2JxOUgtTTJDVkdMSXZPdmwyYlloeUx5T2V2bnFkQzlrLTlSSjZ3VWFYM3BvQQ?oc=5",
      "date": "2026-12-09",
-     "context": "Baisse dans les sondages et interrogation sur une possible remontée à la manière de Jacques Chirac en 1995."
+     "context": "Analyse présentant le candidat comme déjà en difficulté à quelques années de la présidentielle."
     },
     {
      "type": "article",
-     "title": "“Ça ne prend pas”: la stratégie d'Édouard Philippe crispe ses soutiens face à la percée de David Lisnard",
-     "source": "RMC",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTVV3XzRmWlpLZTlzM012YWxTcERVLXNyRDVsRXpJYVFsSlA2amk1STE2UWFMTURWVFUzTTQwb29SMHIzMU9yUUs3bEUxSDR6Y0NsSHM3cHJweWVYMldkX0xoOGpkajZ1Wk1LRV95SXdxdGk4bHRiNk1oRjBZQk8xNlBMbFktRHBuaGpPbzd1OHladFZmem9RaTJHUk16RjIybGlRT1FjSkpkTHhfMXZ0UEE2SUpxZnotaXBZcHVfaXh2R080djlYVEF1cUZnY0ZrNF9Kb0Z6Rm5zc09IUGNuc0F2blNLUmNTZjhCQ2I1TnFZTE5RV25sdw?oc=5",
-     "date": "2026-12-09",
-     "context": "Soutiens crispés par sa stratégie face à la progression de David Lisnard."
+     "title": "Présidentielle 2027 : que sait-on du prêt contracté par Édouard Philippe pour sa campagne ?",
+     "source": "Orange Actualités",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTW5MVG8tdk9fTlN5eTg2T21rU0hmZzA5dG5mMGVSN3NJNExwQU5CSnM4Sm5rUkFGOGlhbEZuZmRBbmpQbkU3RHJIbDNRUDNZMXhITF82LXM3cHdhR2FwejNieGdGa1lNamR1QklLWGJMcmxNX3JPUkx2R2VRYndGMFBaU2U4Q0JZQURIWk9sR3NGVGtTc1NJVllRZ0JGcDMyTEc4cWt1UjdGSmxTQTRneGJtQ3RjdXowTG5Lc1Q4alZOcDJLblZiQUxjWmpaZ3F0eldvcWJTNTN0SzhkbzlNcTlES3RhbFdQc1h3U2ppYVA2aGhC?oc=5",
+     "date": "2026-12-10",
+     "context": "Détails du prêt contracté pour financer sa campagne, objet de questionnements."
     }
    ],
    "positive": [
-    {
-     "type": "video",
-     "title": "Édouard Philippe répond à David Lisnard qu''un débat entre candidats\" n'est pas \"la Star Ac'\"",
-     "source": "BFMTV",
-     "url": "https://www.youtube.com/watch?v=gQmcRNfRsKA",
-     "youtube_id": "gQmcRNfRsKA",
-     "published": "il y a 4 j",
-     "views": 23801,
-     "context": "Réplique à David Lisnard sur l'organisation d'un débat entre candidats à droite."
-    },
     {
      "type": "video",
      "title": "« Édouard Philippe est le candidat le plus sérieux pour incarner une alternative» : Mathieu Lefèvre",
      "source": "CNEWS",
      "url": "https://www.youtube.com/watch?v=4Mqh1hbx4dU",
      "youtube_id": "4Mqh1hbx4dU",
-     "published": "il y a 17 h",
-     "views": 1425,
-     "context": "Le député Mathieu Lefèvre le présente comme le candidat le plus sérieux pour incarner une alternative."
+     "published": "il y a 1 j",
+     "views": 2233,
+     "context": "Soutien d'un responsable politique qui le juge le candidat le plus sérieux pour incarner une alternative."
     },
     {
      "type": "video",
@@ -432,17 +406,9 @@
      "source": "Contrepoids — Histoires d’actualité",
      "url": "https://www.youtube.com/watch?v=v8m3F7NOjA0",
      "youtube_id": "v8m3F7NOjA0",
-     "published": "il y a 18 h",
-     "views": 1322,
-     "context": "Il affirme avoir subi des pressions concernant l'article 16 et lance un défi à Marine Le Pen."
-    },
-    {
-     "type": "article",
-     "title": "Il veut relever progressivement l'âge légal à 65 ans: Édouard Philippe veut mettre en place sa réforme des retraites \"très rapidement\"",
-     "source": "BFM",
-     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVmpCUkh3Xzd3NWRxQ05MUzFGWWNvUW5KM2dDazNYWVNmdDhyRHgzczEwRVhYZ3YzTXdvd2pNZkJQOWVuSTZ6X3lyaHc0bjVTYUI1Z3RibjBoZ1duV1VSeTV4Nzh6MWdsMi02OG90LXBMUFdqMmlnMkVpSDhvR2hERW5xLXF4N2pHQzZNRlhITnA3aUlPQnBral82SVU5RENHRU1KUTVBR3hSYWdoczhFR2loSzZjR2hrN1FVdTVUSFNOWDVXb2JmTnJydWh5dWVTLU1LMmZKR3ZUTGpKNWlHVmpmdnJ5VlljN2RNWXhmekhlcTR0UUEtaUVucXJycGlTVE9MLS1NVDB3dEpQN1FjdjZtMXpINjRRekUwaWJyOEkyaFdqNGxRTzNvOA?oc=5",
-     "date": "2026-12-09",
-     "context": "Annonce d'une réforme visant à relever progressivement l'âge légal de départ à la retraite à 65 ans."
+     "published": "il y a 1 j",
+     "views": 1507,
+     "context": "Il révèle des pressions autour de l'article 16 et s'en prend publiquement à Marine Le Pen."
     },
     {
      "type": "article",
@@ -450,7 +416,15 @@
      "source": "Le Point",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd292U0VGVUFieHpUcGtRRmJ1TjRKNi1GbDZVOXQ5RzRfVDNSNE5oWmpuRVhYeElVcmowWDNCb0hwTHVpRlRjRXVMNVJObG9HcmU3OXQ2MWh6UVdNVkk2NnNmV1ZlNzdiR0JIYk4tNW9vSVRQUGxqZ3g0VXJKUjRUNEJKNjJaZTBIdGRzQm1PUHF1cVIydzFJZGdJbWhHR2U3eEVIcUZmRk9Oc0NlR3FSN3BNMjF5VTlkN0lJUENMWm9QWmMxeDY4OXpwTFV2Zw?oc=5",
      "date": "2026-12-10",
-     "context": "Sortie d'un livre présenté comme un outil pour relancer sa candidature."
+     "context": "Sortie d'un livre présentée comme un moyen de relancer sa campagne."
+    },
+    {
+     "type": "article",
+     "title": "Est-il vrai qu'Édouard Philippe est le seul Premier ministre à avoir maintenu le déficit à 3% du PIB ou moins en 20 ans ?",
+     "source": "franceinfo",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNWm91eEI1RFNCV3dRODQ2Z3RXZTMteWFzd1VhNDVqQTJWaXVhTkxORmhWbkpqY24tVEtPLVh0TVFWNnFyR1NnczFtOV9OTDRmQW1aNW1wRDRsbU9Td0tsODdNNWRiR2dnODR5QjBmMUZKNWJkeUdEX2xuaVhzUEJrTERiU25DWHZOMjhXcDMzb2V4MktXZ2hqZzVOX2xadkc0STIxRXE2RzFFSEktTkdwcTYtSGZ3My1SNGZaWnNDTnk3ZjJSdjh6YlluVFloZ2phUzZnNTh2Q2ZBemNfYUNOaGE5aFppaTV5QVFha0FlZlltLU1KTEVNMEZVeUdibS1JcmYzRDBEc1oxS3pZVmJzNUZmdHdxTGV2aDJxeHhYekUyRUxxYWc?oc=5",
+     "date": "2026-12-10",
+     "context": "Vérification de ses affirmations sur le bilan budgétaire, en sa faveur."
     },
     {
      "type": "article",
@@ -458,15 +432,7 @@
      "source": "ici.fr",
      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPWkJ4X1lYY3dzM0I2RVJjOFg5TTVCTE5SdG9nWUE3d2FYR3V5QzNmUWQ5YUphcU9zOVNjSFdzVm5UQ2RpQjkwZGFmZVhkYzhlU210VlAyVjB2cXQ3U0phWENxaGtVbkM0LXBzWmVYaWhudUlQWHJtNGZoNFZ3SGV5aXRHUWJ4TV90ZlBFUU1uaHNkVGRzTUx1aUVYZlh6blhWMUVneDV1VDlKVzJhdGZJeWlUaVo5cGtMTldKOWJOMXhiSGVNSFVTeVpjRkRVN1lWSC0taWpNQ2tYWVdyY1FTR1YyUXVuRXlrMVZGTjByNC1fNHFUX3ZwWnhjbG9mUGdfZkFaM0lSdks2cF9lNW5VQlR1LVl2Rnp2eE5EaGNBLTg5a0p1c2c?oc=5",
      "date": "2026-12-10",
-     "context": "Retrouvailles avec Christelle Morançais, qui avait pris ses distances, lors d'un déplacement en Mayenne."
-    },
-    {
-     "type": "article",
-     "title": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
-     "source": "Le Grand Continent",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQclNyOG1ZT1BpSzUya0czMFZkby1aT0ZNQ19PSC1fR1VfQldreEh0SGk2YTFHZzN3RnhkWmFmWkdYaEIyY2h2b0tZeVZGNnpzQms5Z29aMnYycEFQSnJfWnU0c1hySHgyekVRRmhpNHROMnVMSzh5TjNYU1lBdlA3bDNVeHZQNTlVY0RlRXpEMXpQQzBfeVJjcVVMS3lTQkVJNDYtNg?oc=5",
-     "date": "2026-12-11",
-     "context": "Entretien exclusif dans lequel il expose sa vision pour la présidentielle de 2027."
+     "context": "Retrouvailles avec Christelle Morançais après une prise de distance, lors d'une visite en Mayenne."
     },
     {
      "type": "article",
@@ -474,7 +440,23 @@
      "source": "BFM",
      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUk1BM0RVLVVIVTBPRkItLXpPY0pYTl8yR2xCV1BfSzRvWnRVejk5QnpJbWpFemRWMTRSQWFWOWVRN1RUdkkxRHlUVG43WUlHRlJWQzlLVHhVNk1nZDQyMEp1b2Y4ZHBNQjZJQTBpdXRyMWJ3RXFjanhPMUlrSEV6YU8xUmRsY0VUTUxQbjJnQWFtdkpUYXhOSG1IUlVWcEhSRHlPZFM0WG51UkI5c2hJenNkWC1pNTB5NWMxWXNJdldRNC1zTUlYV0YzbWE1RGdlOGc5bmlFbHcxNE8yYjNDakdWRlVld3VmcF81SW14bXotXzNzWm9TbzJjZFMxSE9IY1NvREdvZw?oc=5",
      "date": "2026-12-11",
-     "context": "Réplique à David Lisnard sur l'idée d'un débat entre candidats, comparé à une émission de télé-crochet."
+     "context": "Réplique à David Lisnard sur l'idée d'un débat entre candidats."
+    },
+    {
+     "type": "article",
+     "title": "\"Disposé à débattre\", Édouard Philippe répond à David Lisnard qu\"un débat entre des candidats à l'élection présidentielle, ce n'est pas la Star Ac'\"",
+     "source": "BFM",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQUDBkblRVZXZzX0Q2anloT0Z1SkI5X040QWFRMmpFMHVMS1B2cW5ZcF94ZEYzdlFmRlRQYWtVbnpRZzlOMkZJTU1JekV6a29GdF9yX205cTF4OTE5MGU4SEpFdlRCRFRMaWZ0clNqZHVHZzl0YzFzRkJMQldSc0tkT2w4MHNBMmVydXlqcDBPX1hBc1VVM1UxSjdadFF6RkJsZUYzaTFQOTZvWFh6TVM3aDBfNXpnTFZKWkdVRTNlejBuN2xZU0Y5aTN4bkIxUkdBVjNWYkxwV0g2MjNXT3RNWFo1QXNhX2MxUVNHTjlJOUJiRHN6LVJlTDNxVnZSWFQ4VUpjUUhZRzJrem9ILTV0dnAtN1VFS0RiOTJ1Y2wwN0JGcXRQblN5MXIxcmFhdmJhQlRPOHVkd3Nsb0lDVGZfUXhLOFFiUG5mc2c?oc=5",
+     "date": "2026-12-11",
+     "context": "Il se dit disposé à débattre et répond à David Lisnard sur l'idée d'un débat à la « Star Ac' »."
+    },
+    {
+     "type": "article",
+     "title": "Édouard Philippe répond à David Lisnard qu''un débat entre candidats\" n'est pas \"la Star Ac'\"",
+     "source": "BFM",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNWNmZ245SnBvZGhvdmFLYnBWYWx6eGFQM3J3R2dCd2pjWF9OVk1rd3RiVm5vcnZ3REZvOXA4MjBFNHV6RG85VGtCSHFpb2t4RlBaWDVFVnVGbElCcE9RX0ZGbmZwcEJYUjJYTW9HZjFLbWpTOFlqcF9ha0ZkVWdvSzBvMG02Q1lPd0ZCSVY5VllwamJqRXRzb3dsU1lhSGtlTFdCSG5Wd2RwV29LX0lPMWxFTUhDbkhkS21QRDQteVlpWHR3U0g3b25USFR2eFJNVHdtUnhfakVsVmhZdVlMTXZ2OHE3LXA1RzFPbVEtM2NCZmtnUjZvRUItQUFlZ2xsUGc?oc=5",
+     "date": "2026-12-11",
+     "context": "Réplique à David Lisnard sur l'idée d'un débat à la « Star Ac' »."
     }
    ],
    "volume": 65
@@ -483,57 +465,13 @@
    "negative": [
     {
      "type": "video",
-     "title": "NAULLEAU RAILLE GLUCKSMANN SUR LES ANNÉES MITTERRAND !",
-     "source": "On n'est pas couché",
-     "url": "https://www.youtube.com/watch?v=xtIx9dtdmIU",
-     "youtube_id": "xtIx9dtdmIU",
-     "published": "il y a 6 j",
-     "views": 451753,
-     "context": "Thierry Naulleau le raille au sujet de son bilan lié aux années Mitterrand, dans une émission très regardée."
-    },
-    {
-     "type": "video",
      "title": "\"Fureur contre fureur\" : la faute politique de Raphaël Glucksmann",
      "source": "Clément Viktorovitch",
      "url": "https://www.youtube.com/watch?v=5QzDiLkING0",
      "youtube_id": "5QzDiLkING0",
      "published": "il y a 2 j",
-     "views": 393244,
-     "context": "Analyse critique d'un commentateur qui qualifie de faute politique sa réaction de colère (« fureur »)."
-    },
-    {
-     "type": "video",
-     "title": "\"Fureur contre Führer\" : la faute de Raphaël Glucksmann ? - Stream du 09/12/2026",
-     "source": "ClemovitchReplay",
-     "url": "https://www.youtube.com/watch?v=LaZb6LKzi_k",
-     "youtube_id": "LaZb6LKzi_k",
-     "published": "il y a 5 j",
-     "views": 85648,
-     "context": "Vidéo critique reprenant la polémique sur sa « fureur », avec une comparaison jugée provocante."
-    },
-    {
-     "type": "article",
-     "title": "Budget 2027 : la motion de censure divise les députés PS et crée des tensions avec Raphaël Glucksmann",
-     "source": "Le Monde.fr",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUU9MenJ1RnhpdUM1cFB4RmlCQ3lRdHF6THdHMHczRUVUTW5NRjFYTTFUQTlwNTBoV25oMjhhSTVOREtoeGVWYzdwSDFoYVVsRV92ZE5CeGYzdkZrMHR4WWZ3UFc3eWVJM0IzYkdIRkxYZ2xsVWhRUDNkV1F6aUtoOXBfdVlpcWxsOUdDVDJmUWtDV2pQVDNOeVZPdUFpemVVRFU0YVRBNmM4SzZqVnVDMzVyQlhrR1FNMWJvZmotdTVLZXZiZi1jWHN5YTF5YWNjT1dFN3BDb2Qxdm5xeEEyNHFLQ3U3UWtLMG42cGJTa1pvejh4cXA4NzlHcFpnLXlw?oc=5",
-     "date": "2026-12-09",
-     "context": "La motion de censure divise les députés PS et crée des tensions avec Glucksmann."
-    },
-    {
-     "type": "article",
-     "title": "Censure : Faure rappelle à Glucksmann qu’il doit respecter la position du parti qui finance sa campagne",
-     "source": "Libération",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMlRqaXljMkUxbVZMZU9qMlM3aUNNLTJCMU1VWWg0aURZXy14eUdiZlFHN0VuWWFmbjI1Y2FxZWpDcmZxLW1UZDZDaVEyOS1mVlVmc01YNzRnd2UxNEQyeGItdTdpQVlXdlptckFOVmcxbHhoM0VWZVA1bS15QjVQUEdRSWIzUUo1cE9rTTZGZ1J4UjRBRFlWV0pheW85ZmRBcjduOUhMUF9MUUIxcWVFbDh4VEhvUE9PSTlwNjRDSkhVNUV6SFZJYlZtaW1xc25vdWtvTl8ybTIxcEFFQ3o3NV9CbDk5SnFBclY4eEpLWURLWGNNT1cxeXJFQmhVUGg4dnMw?oc=5",
-     "date": "2026-12-09",
-     "context": "Le premier secrétaire du PS, Olivier Faure, lui rappelle qu'il doit respecter la position du parti sur la censure, ce qui révèle une tension interne."
-    },
-    {
-     "type": "article",
-     "title": "Olivier Faure coupé au meeting de Raphaël Glucksmann : le SMS de Lamia El Aaraje pour s’expliquer",
-     "source": "La Tribune",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNcWhaWlRtdzNueDhkOWNGb2hYVGtTTWJYT2dzU3gtWW5lR2x5Tm1PWTVfY3pkTmg3ajE2YzAwVVlmR1ppbkdKSjdQNUs2MXEzV1g0aUhtUTJOM3NJVi0wbVJBd09XWk4tdFNudGV4a1BHV1JMVGpyMzY0R0ZKT2JFSnZKUVNDNEU4MTEtRHN6QzhPWVdoMGN5bGxvbFZmdG5JSHlmQkVYUGtibWlMUzZtcms2TGpfZ0oxdThqRm5GUHlUMk9mSkNYTVBpMkZiZ1ZzQjBrN0JScDBhRXBMYUIxZ1ZVSmdoUHppUmx1amZnU3RBMUV2X3RNME55bXJsLU9CcTZwUW51M0RiVzhZVjZJejB4UTg5U00?oc=5",
-     "date": "2026-12-10",
-     "context": "Olivier Faure a été coupé lors du meeting de Glucksmann, ce qui a provoqué des tensions au sein du PS."
+     "views": 409425,
+     "context": "Analyse critique qualifiant de faute politique sa réaction de « fureur contre fureur »."
     },
     {
      "type": "video",
@@ -541,9 +479,9 @@
      "source": "Europe 1",
      "url": "https://www.youtube.com/watch?v=OD5qX8XuFdg",
      "youtube_id": "OD5qX8XuFdg",
-     "published": "il y a 4 j",
-     "views": 19096,
-     "context": "Question posée à l'antenne sur sa crédibilité (« vous le trouvez convaincant ? »), suivie d'un silence critique."
+     "published": "il y a 5 j",
+     "views": 19147,
+     "context": "Question embarrassée d'un journaliste sur sa capacité à convaincre, suivie d'un silence à l'antenne."
     },
     {
      "type": "video",
@@ -552,20 +490,75 @@
      "url": "https://www.youtube.com/watch?v=LgfD-dV5yvE",
      "youtube_id": "LgfD-dV5yvE",
      "published": "il y a 2 j",
-     "views": 16379,
-     "context": "Le refus de soutenir la censure, sur fond de remarque de Faure sur le financement de sa campagne par le PS, est relayé comme une divergence."
+     "views": 16489,
+     "context": "Glucksmann refuse la censure, et Olivier Faure lui rappelle que le PS le finance."
+    },
+    {
+     "type": "article",
+     "title": "Raphaël Glucksmann et le piège de la censure : en coulisses, une réunion explosive au PS",
+     "source": "L'Express",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSWczZ1p3Y29JY3RndElHOVVGY3FDSzFJR200eFB6dUt4WGlCaWVkMWdMLXBRM1V5VHpwUU9IRlNVa2JIcVctWmpKdjNxV3lLY2xrNHJWOGRFWk1GUUNJcHpWb05RSjgtbk8wUmtLSGNfcTVkcFdEb0JUZE85QjdOcm1aZmJkV0VSbGNRYTd6Z3duX1RNdU9WN0FRWWpCN3dvSExHU2hyeW9xVGdkV0xhSzhoTlJJdFhGOTRSMmd1WDhhdkFzUl9ZZ2wwcUowRHJVZG45bHBua3g2TExTVHpIejJBYUs?oc=5",
+     "date": "2026-12-10",
+     "context": "Révélations sur une réunion interne tendue au PS autour de la question de la censure budgétaire."
+    },
+    {
+     "type": "article",
+     "title": "Olivier Faure coupé au meeting de Raphaël Glucksmann : le SMS de Lamia El Aaraje pour s’expliquer",
+     "source": "La Tribune",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNcWhaWlRtdzNueDhkOWNGb2hYVGtTTWJYT2dzU3gtWW5lR2x5Tm1PWTVfY3pkTmg3ajE2YzAwVVlmR1ppbkdKSjdQNUs2MXEzV1g0aUhtUTJOM3NJVi0wbVJBd09XWk4tdFNudGV4a1BHV1JMVGpyMzY0R0ZKT2JFSnZKUVNDNEU4MTEtRHN6QzhPWVdoMGN5bGxvbFZmdG5JSHlmQkVYUGtibWlMUzZtcms2TGpfZ0oxdThqRm5GUHlUMk9mSkNYTVBpMkZiZ1ZzQjBrN0JScDBhRXBMYUIxZ1ZVSmdoUHppUmx1amZnU3RBMUV2X3RNME55bXJsLU9CcTZwUW51M0RiVzhZVjZJejB4UTg5U00?oc=5",
+     "date": "2026-12-10",
+     "context": "Incident lors du meeting, Olivier Faure ayant été coupé, avec une explication publique nécessaire."
+    },
+    {
+     "type": "article",
+     "title": "Budget 2027 : face à des députés socialistes divisés sur la censure, Raphaël Glucksmann préfère rester au sec",
+     "source": "Libération",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOd0JrcFVfckV1eGNQYWdFUF9TOVJWNWR0cHFSWDR3ME12OW9IRGY5MlBBcklldzlqbDBWOFNIcWdReHJNUjhZVUc0MDFsRE80THZraEZrenJ5ZDhGcm02NmtiYm5SRW9MaHc0dTRKYmp4S1dmTm1zaHJIUk9zcXk3VEx6NkRHZDZ1WU5mbVJrVW90NkJtVzQ5QXJKa0RhQktXemJpeEdjb1Vkdi02OHExSU1OT1ZaZ1NyVHRpUk1rVUxOakljUmdCUUVsenhaazI1NnlYV3FkMkVrNGp4cFB0TGo2eHZSNzQ5dnI4Yl9VVERPaWhjMmlTUzZsX2RBSWJCV2ZsMkctcw?oc=5",
+     "date": "2026-12-10",
+     "context": "Position perçue comme attentiste sur la censure, face à des députés socialistes divisés."
+    },
+    {
+     "type": "video",
+     "title": "Raphaël Glucksmann : \"Il apparaît comme un homme d'appareil, très parisien\" (G-W. Goldnadel)",
+     "source": "Europe 1",
+     "url": "https://www.youtube.com/watch?v=VbwSGz8_wyQ",
+     "youtube_id": "VbwSGz8_wyQ",
+     "published": "il y a 4 j",
+     "views": 7999,
+     "context": "Critique de Gilles-William Goldnadel le présentant comme un homme d'appareil très parisien."
+    },
+    {
+     "type": "video",
+     "title": "Le patron du PS recadre GLUCKSMANN… « c'est nous qui le finançons »",
+     "source": "Pop-Corn Politique",
+     "url": "https://www.youtube.com/watch?v=0GzWf9ivcvA",
+     "youtube_id": "0GzWf9ivcvA",
+     "published": "il y a 3 j",
+     "views": 3253,
+     "context": "Le premier secrétaire du PS, Olivier Faure, le recadre sur le financement du parti."
     }
    ],
    "positive": [
     {
      "type": "video",
-     "title": "Pourquoi Raphaël Glucksmann se voit à l'Élysée, il se livre à Marc-Olivier Fogiel dans Les Aspirants",
-     "source": "RTL  ",
-     "url": "https://www.youtube.com/watch?v=ZbE2DQIJBB8",
-     "youtube_id": "ZbE2DQIJBB8",
-     "published": "il y a 1 j",
-     "views": 13587,
-     "context": "Entretien sur RTL dans lequel il expose pourquoi il se voit à l'Élysée."
+     "platform": "dailymotion",
+     "title": "\"Les conquêtes sociales, c'est la gauche démocratique qui les met en œuvre\", assure Yannick jadot, soutien de Raphaël Glucksmann",
+     "source": "BFM",
+     "url": "https://www.dailymotion.com/video/xc533um",
+     "dailymotion_id": "xc533um",
+     "views": 1931,
+     "date": "2026-12-13",
+     "context": "Yannick Jadot, soutien de Glucksmann, défend la gauche démocratique comme porteuse des conquêtes sociales."
+    },
+    {
+     "type": "video",
+     "title": "Manuel Valls : \"J'aime la clarté de Raphaël Glucksmann vis-à-vis de LFI\" • FRANCE 24",
+     "source": "FRANCE 24",
+     "url": "https://www.youtube.com/watch?v=KDr_pBYDKio",
+     "youtube_id": "KDr_pBYDKio",
+     "published": "il y a 2 h",
+     "views": 1761,
+     "context": "Manuel Valls salue la clarté de Glucksmann face à LFI."
     },
     {
      "type": "video",
@@ -574,9 +567,9 @@
      "source": "BFM",
      "url": "https://www.dailymotion.com/video/xc533d6",
      "dailymotion_id": "xc533d6",
-     "views": 1517,
+     "views": 1520,
      "date": "2026-12-13",
-     "context": "Yannick Jadot, son soutien, souhaite publiquement un second tour face à David Lisnard."
+     "context": "Yannick Jadot, soutien de Glucksmann, évoque un second tour Glucksmann-Lisnard comme une bonne nouvelle."
     },
     {
      "type": "video",
@@ -587,39 +580,23 @@
      "dailymotion_id": "xc53cte",
      "views": 1205,
      "date": "2026-12-13",
-     "context": "Yannick Jadot, son soutien, salue sa proposition de faire contribuer les plus aisés."
+     "context": "Yannick Jadot, soutien de Glucksmann, salue sa proposition de faire contribuer davantage les plus aisés."
     },
     {
      "type": "article",
-     "title": "Raphaël Glucksmann, la victoire d'un gêneur",
-     "source": "franceinfo",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHJGSHAzWXVTZnMxM1l3em51Y3JBNnJzWWh0LVNoZUNRd0xVN0tRaUZRSk5DUHhERmw1bE5FeUR1b0Q2MDdpdHRENEtKR0xmSXlRMmZTT1AwM21oV0NLRFhCS2Q1cHRkdl9zTmdyOXJYOW5tTDVWNkZFTHpzR0hHelhnSXFQbWRubnJMd0dQOWcySG9QZjRPU1ZIa2JycXhmdmdFSVZGUE1CTlJGUHZv?oc=5",
-     "date": "2026-12-09",
-     "context": "Le titre met en avant sa victoire à la primaire, présentée comme celle d'un candidat qui dérange."
-    },
-    {
-     "type": "article",
-     "title": "Présidentielle 2027 : le cinéaste Michel Hazanavicius affirme son soutien à Raphaël Glucksmann, « celui qui nous correspond le plus",
-     "source": "Le Parisien",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZmVQZTBpemtvdW0wM0R0OUNoZC00dFFoTGxJbklMblhSVGZrYVlCdzdLYkJBSEdnazh2cHRHU0pGcEdkSHZLM21iZV9uUmFkZVdickFwSWNxWXlSXzB3Sm8tcnVmQWFFQ3dXcWZYa1Q4eEVqN0FKV3FhaHlONW1INnFkM0tVcUZJZ01yMHJGeUc3MWhPbzNNcjZRQXk3ME4xQ1BDZjlOWEtPODlGZUNqZ29jOExhQVlTQUZVeF9vQk1sMFZiaVdZOXRYQ3VDa3RnYmktMVhNUDhkWEV6akU2Nkx6N0tMTkhZNVBzX0JEazRldjM1SWJzcQ?oc=5",
-     "date": "2026-12-09",
-     "context": "Le cinéaste Michel Hazanavicius annonce publiquement son soutien à sa candidature."
-    },
-    {
-     "type": "article",
-     "title": "Raphaël Glucksmann \"s'adressera à tout le peuple de gauche\" soutient Boris Vallaud, président du groupe socialiste à l'Assemblée nationale",
+     "title": "Raphaël Glucksmann enfariné après sa victoire à la primaire de la gauche sociale-démocrate",
      "source": "Franceinfo",
-     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOdkRHYzhwTUppdXBZVmVZdTBHVjdOSzUzdWhHclZpbVBDZEttelYxUWVkUHIyQlQ3ZjBfaDQtTng4TkhJY0ozc3lOR3ExWW1YcHZDcWpxRlVXNEhUdFh3VTdNcHVNeUJ1QXRKQzVzc3hrNmpFZlNsTXZoMjhUMWdzTnJPWkozRXRYb1lNOTd5Slk0NnB0VzhrTExTQ2NaWW1WNDBYS2RNbnBnaUNYSzFSYzk1S0YwUWlMTFhxVml4WG11N21Bb2sxc1MyN2VHYlc0b3Zsa0FNc1B1Zzl6YzhUdTI3Zy1ZQnJPaHc0dXF4VE1BQ3RTY0wteWI2TU1pclZKSGhtNmpxR1dudnBnaDc1UU45dnFBallYWGQ1QU11N2NZNm5PODBZUUNENTE2UQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdDVCcUNkSnNhQUZaVjlKcVI2Yl82UTNpejhjNm1GdVhadGZjeUpVR1o4a3Yyc1RZc2RpM21BcjlpUUprQXJIMUZYaWYxSG80NC1peVNydTV2cnRrMFFKT0Q3US1CcWV6NDRIN1YzN01GZ1lwR2lWbnpCamVsZWdSNl9QcEtQc0tlRENXZ3pYazB4cXZvQkY0WmhLM2N0eWFROGthaUFEMV9MeE1udTV3UWhSRjRNZF9IbEVUMEY5dXlkRW9WNWg3NDdTS1FlcDdaaEYwbHBkTEpuRjFTd2VIZjRDajVTX201NHA2QTBORQ?oc=5",
      "date": "2026-12-10",
-     "context": "Boris Vallaud, président du groupe socialiste à l'Assemblée, apporte son soutien à Glucksmann."
+     "context": "Victoire à la primaire de la gauche sociale-démocrate, suivie d'un incident où il a été enfariné."
     },
     {
      "type": "article",
-     "title": "Glucksmann à Lisnard: \"il n'y a pas de Français en période d'essai\"",
-     "source": "tv5monde",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaFE4bUktNjlGT0EwT1JMRDM2UWpERnNVczdHQ3MxM1pzWmNENmE3MURhYmpSZXYtLUxkMW1oWWI4ZUFSOUVKTkdFelJJSDBnWFhVd0c2dTNMTzVZZGtfU2g4ZzZqNWNILVpUQTdXNUROTkJGLWdTWTBTc2oza3dZbHBKeERkODFDWlJ2YU5TUzFiVXRDWi1DbXRqQlIyRlM0SEJYcHZVSjNPUQ?oc=5",
-     "date": "2026-12-11",
-     "context": "Réplique tranchante à Lisnard (LR) sur la question de l'essai donné aux Français, relayée dans les médias."
+     "title": "Michel Hazanavicius assume son soutien à Raphaël Glucksmann bien qu’il « ne soit pas parfait »",
+     "source": "Le Figaro",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM0luX3M2LU05dTFqUUkxcksxTmZHdXlUTDFoM3NJSVFueTdwRVg4TzdaMG9FV1ZIaW5keHQtYUdRdEJpVmNTYlQzLURpN3JxcUdKcjBxdUFsVmMtTlo5eFNlOC1tUHRZV1BodlphSk5mQVA2dlRGUzlSWnJkX2pvellVUEttbjhwM3dQOHh5QUh3Rmt3QzFWcmhuZU1OcTR4UlQwZC1LLUZXUUNya1FJUUR3cDFZdUNOT0VSY2pHc0JyTTlKYVF0Smx3?oc=5",
+     "date": "2026-12-10",
+     "context": "Soutien du cinéaste Michel Hazanavicius, qui reconnaît qu'il n'est « pas parfait »."
     },
     {
      "type": "article",
@@ -627,10 +604,18 @@
      "source": "Ouest-France",
      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOYlhCbWtqNVJGVFV6RW8tNFJIYWdiUjhCWm1WbFpqNHNHY01BNXpjU0tyS3BYa2drSnphbGItZTRkZmNsWWFlbjhkWm51V09xSDduZDBCbTlhYTNVV09vZmFvM2ZjNGJZLWJxaFROOExNd09yNG91MHZTWVdJaWczUk5HQ2w0aFVNbEQ0T09OSWM0aTBxclRReEFQSE1rQ2ZOdXJCU1ZlbGVncU9qTkpHRU1kXzZfV1BFVVI3TlhTd0NLTVlkY0czYzBJc3NGZFdTdVc5dmRHS2dSRWdWaENaZ1FGS0VwMW5VSUpfeEIzbzFuRXQ1Nld4WjhFYmhhX05jYzF4bFhFc0ZFdzdKc3VxZGEyNW43b19KazZET25hRVduLXJiakE?oc=5",
      "date": "2026-12-11",
-     "context": "Un comité de soutien est lancé en Ille-et-Vilaine pour porter sa candidature."
+     "context": "Lancement d'un comité de soutien local en Ille-et-Vilaine."
+    },
+    {
+     "type": "article",
+     "title": "Glucksmann à Lisnard: \"il n'y a pas de Français en période d'essai\"",
+     "source": "tv5monde",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaFE4bUktNjlGT0EwT1JMRDM2UWpERnNVczdHQ3MxM1pzWmNENmE3MURhYmpSZXYtLUxkMW1oWWI4ZUFSOUVKTkdFelJJSDBnWFhVd0c2dTNMTzVZZGtfU2g4ZzZqNWNILVpUQTdXNUROTkJGLWdTWTBTc2oza3dZbHBKeERkODFDWlJ2YU5TUzFiVXRDWi1DbXRqQlIyRlM0SEJYcHZVSjNPUQ?oc=5",
+     "date": "2026-12-11",
+     "context": "Réplique de Glucksmann à Lisnard (LR) sur la question de l'expérience gouvernementale."
     }
    ],
-   "volume": 63
+   "volume": 60
   },
   "lisnard": {
    "negative": [
@@ -640,51 +625,19 @@
      "source": "ClemovitchReplay",
      "url": "https://www.youtube.com/watch?v=TuhOBY4LsH0",
      "youtube_id": "TuhOBY4LsH0",
-     "published": "il y a 13 h",
-     "views": 78821,
-     "context": "Stream critique intitulé « le masque tombe » visant son discours."
-    },
-    {
-     "type": "video",
-     "platform": "dailymotion",
-     "title": "On a tenté de savoir qui étaient les soutiens de David Lisnard et ça a viré à la galère",
-     "source": "LeHuffPost",
-     "url": "https://www.dailymotion.com/video/xc54o0u",
-     "dailymotion_id": "xc54o0u",
-     "views": 57280,
-     "date": "2026-12-13",
-     "context": "Enquête sur ses soutiens qui met en avant les difficultés rencontrées pour les identifier."
-    },
-    {
-     "type": "video",
-     "platform": "dailymotion",
-     "title": "Ce qui se cache derrière le « bon sens » revendiqué par David Lisnard",
-     "source": "LeHuffPost",
-     "url": "https://www.dailymotion.com/video/xc4jnh2",
-     "dailymotion_id": "xc4jnh2",
-     "views": 47537,
-     "date": "2026-12-11",
-     "context": "Analyse critique du « bon sens » qu'il revendique, présenté comme un discours à décrypter."
-    },
-    {
-     "type": "video",
-     "title": "David Lisnard et l’extrême droite : révélations sur son équipe de campagne",
-     "source": "Journal l'Humanité",
-     "url": "https://www.youtube.com/watch?v=AqDpIhn8Nz0",
-     "youtube_id": "AqDpIhn8Nz0",
-     "published": "il y a 11 h",
-     "views": 46736,
-     "context": "L'Humanité publie des révélations sur des liens de son équipe de campagne avec l'extrême droite."
-    },
-    {
-     "type": "video",
-     "title": "Libéral, autoritaire, très à droite : ce qu'il faut retenir du meeting de Lisnard",
-     "source": "Journal l'Humanité",
-     "url": "https://www.youtube.com/watch?v=t93dP0TLMBg",
-     "youtube_id": "t93dP0TLMBg",
      "published": "il y a 1 j",
-     "views": 46681,
-     "context": "L'Humanité qualifie le meeting de libéral, autoritaire et très à droite, dans une analyse critique."
+     "views": 120027,
+     "context": "Vidéo virale au titre accusateur (« le masque tombe ») mettant en cause sa stratégie."
+    },
+    {
+     "type": "video",
+     "title": "HOMMAGE À QUENTIN DERANQUE : CE N’ÉTAIT PAS UN DÉRAPAGE DE DAVID LISNARD",
+     "source": "Le Média",
+     "url": "https://www.youtube.com/watch?v=YbPqEzsa25g",
+     "youtube_id": "YbPqEzsa25g",
+     "published": "il y a 19 h",
+     "views": 108638,
+     "context": "Il défend ses propos après une polémique liée à un hommage à Quentin Deranque, qu'il refuse de qualifier de dérapage."
     },
     {
      "type": "video",
@@ -693,9 +646,41 @@
      "source": "Le Tribunal Du Net",
      "url": "https://www.dailymotion.com/video/xc5mdse",
      "dailymotion_id": "xc5mdse",
-     "views": 30546,
+     "views": 71228,
      "date": "2026-12-15",
-     "context": "Polémique mineure après que des lycéens ont réclamé un mot d'excuse à Lisnard pour une absence en cours."
+     "context": "Des lycéens demandent des excuses à David Lisnard après une polémique liée à un cours séché."
+    },
+    {
+     "type": "video",
+     "title": "David Lisnard et l’extrême droite : révélations sur son équipe de campagne",
+     "source": "Journal l'Humanité",
+     "url": "https://www.youtube.com/watch?v=AqDpIhn8Nz0",
+     "youtube_id": "AqDpIhn8Nz0",
+     "published": "il y a 1 j",
+     "views": 60565,
+     "context": "Révélations sur des liens entre son équipe de campagne et l'extrême droite, relayées par L'Humanité."
+    },
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "On a tenté de savoir qui étaient les soutiens de David Lisnard et ça a viré à la galère",
+     "source": "LeHuffPost",
+     "url": "https://www.dailymotion.com/video/xc54o0u",
+     "dailymotion_id": "xc54o0u",
+     "views": 58251,
+     "date": "2026-12-13",
+     "context": "Enquête sur ses soutiens présentée comme ayant rencontré des difficultés, ce qui met en lumière son entourage."
+    },
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Ce qui se cache derrière le « bon sens » revendiqué par David Lisnard",
+     "source": "LeHuffPost",
+     "url": "https://www.dailymotion.com/video/xc4jnh2",
+     "dailymotion_id": "xc4jnh2",
+     "views": 47851,
+     "date": "2026-12-11",
+     "context": "Analyse critique de la notion de « bon sens » qu'il revendique dans son discours."
     },
     {
      "type": "article",
@@ -703,58 +688,50 @@
      "source": "LCP-Assemblée nationale",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTTZTSzNxQ2x1Rk5PS0ZYZERvREoweTVwMVFuelpEVU5XRlFHbEczMFF2aHFxTFN3eDh1b1lDcl83b0o4MDdkbjBzSHVPY0JlbWtkc0dzRFN4NlprcEx6YjV5ZnJob0VNdE5nNURUeC15QTdYN21fZXFOaURoRkNuTTY2dWZ5aFZNbGVVRjNkLVZhYzQ5Z1pUTVZzeTQ4YXFZNllZT21BX2xTU1FHaHZZSlZ3?oc=5",
      "date": "2026-12-10",
-     "context": "Interrogation sur une possible privatisation de la Sécurité sociale, sujet polémique."
+     "context": "Interrogations sur sa position réelle concernant la privatisation de la Sécurité sociale, sujet sensible."
     },
     {
      "type": "article",
-     "title": "Fonction publique : David Lisnard vise “12 % de postes bureaucratiques en moins” et fustige les appels à candidatures pour les recrutements",
-     "source": "Acteurs Publics",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUjc5YUpXUWxJUlgzUTlrU280SnVtQTFsYmVyUlNBaTAyRlN4SnRZRkdZVk45ZjlQS2Z6WWExV0VlQ1FjY1p1eWh4eGxUT2ZmcEM3cHpGanUyX2pYX3VhQXdySkZoeFlYdGxyend6UzdiMXJfZHBKX3ZpY2w3cEdTWEwxSkVlVVpLZHZZSmxaOEkzM3cxV2JYTlZYSjJUMVlpQ2k3SmFITWtmT1R2SkZDUUhXYVJ6SWZIWG0ybUY2NlhnUWhDdS1DRy1GVVROTkRQVUtDODhyNUdvZDZjUFVUMk44WlFwWmQ5eGlySUxLQnlmakdNaXRPaFYyWmlXQQ?oc=5",
+     "title": "David Lisnard, l’ami des patrons qui se la joue proche du peuple",
+     "source": "Libération",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVDdFbkZoWVRNZkRqbVZnU3N6dFlVQWhvR1gtMVRuUksyVU5IOTJNWERiQkc0RDlpMUpkQjM4OEZYMk5HSHlwSWRRdVFTUW9nRG96c1dmdTZmTC1nMmJMajlnUVQwaExoUmhOempMbnZVTWxHWDU3blNOVUNBODdZTlNqQk14dDlzWDRJckRDb0FkdHprN1ZnRG5QOGp6WmY0TTBLN09YU1hhRjFURGtCZ2FORkNlMmZqc3RZRFJYLV9YdUFRZDJPYVlpRDQ0Y01aeWNsZWxrcS00aG1BS3VFN0wyWWVZdw?oc=5",
      "date": "2026-12-11",
-     "context": "Objectif de réduction de 12 % des postes bureaucratiques et critique des appels à candidatures dans la fonction publique, sujet sensible."
+     "context": "Libération le présente comme l'ami des patrons, critique de son positionnement proche du peuple."
     }
    ],
    "positive": [
     {
      "type": "video",
-     "title": "Avec David Lisnard, LES MARCHÉS ONT ENFIN TROUVÉ LEUR CANDIDAT",
-     "source": "Pure Politique",
-     "url": "https://www.youtube.com/watch?v=eSI4gqVbZVs",
-     "youtube_id": "eSI4gqVbZVs",
-     "published": "il y a 1 j",
-     "views": 68542,
-     "context": "Vidéo au titre favorable présentant Lisnard comme le candidat trouvé par les marchés."
-    },
-    {
-     "type": "video",
-     "title": "David Lisnard’s Single-Contract Proposal: \"It’s an excellent idea!\" (Emmanuel Lechypre)",
-     "source": "BFM Business",
-     "url": "https://www.youtube.com/watch?v=n6-Cz9FFb4A",
-     "youtube_id": "n6-Cz9FFb4A",
-     "published": "il y a 1 j",
-     "views": 27156,
-     "context": "L'économiste Emmanuel Lechypre juge « excellente » sa proposition de contrat unique sur BFM Business."
+     "platform": "dailymotion",
+     "title": "T'as vu ? David Lisnard arrache son bouchon de bouteille",
+     "source": "Actu.fr",
+     "url": "https://www.dailymotion.com/video/xc5cwrq",
+     "dailymotion_id": "xc5cwrq",
+     "views": 438869,
+     "date": "2026-12-14",
+     "context": "Séquence légère et virale où il ouvre une bouteille en arrachant le bouchon."
     },
     {
      "type": "video",
      "platform": "dailymotion",
-     "title": "Revivez l'intégralité du premier grand meeting de campagne de David Lisnard, à Lyon",
-     "source": "CNEWS",
-     "url": "https://www.dailymotion.com/video/xc52u4y",
-     "dailymotion_id": "xc52u4y",
-     "views": 21867,
-     "date": "2026-12-13",
-     "context": "Diffusion intégrale de son premier grand meeting de campagne, à Lyon, par une chaîne d'information."
+     "title": "Pourquoi la course de Lisnard vers l'Elysée ne fait que commencer",
+     "source": "Le Parisien",
+     "url": "https://www.dailymotion.com/video/xc5n8ee",
+     "dailymotion_id": "xc5n8ee",
+     "views": 82493,
+     "date": "2026-12-15",
+     "context": "Analyse du Parisien présentant sa course vers l'Élysée comme en plein essor."
     },
     {
      "type": "video",
-     "title": "\"Je suis heureux pour David Lisnard, c'est l'homme qui réussit\" (Bruno Le Maire)",
-     "source": "Europe 1",
-     "url": "https://www.youtube.com/watch?v=u3ay1apDlnE",
-     "youtube_id": "u3ay1apDlnE",
-     "published": "il y a 1 j",
-     "views": 10894,
-     "context": "Soutien public de Bruno Le Maire, qui le décrit comme un homme qui réussit."
+     "platform": "dailymotion",
+     "title": "Pourquoi la percée de Lisnard bouscule la campagne de Mélenchon",
+     "source": "Le Parisien",
+     "url": "https://www.dailymotion.com/video/xc5u4m6",
+     "dailymotion_id": "xc5u4m6",
+     "views": 43669,
+     "date": "2026-12-16",
+     "context": "Le Parisien souligne que sa percée bouscule la campagne de Jean-Luc Mélenchon."
     },
     {
      "type": "article",
@@ -762,7 +739,7 @@
      "source": "franceinfo",
      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPNTBHVEdSVk5RRlVfZk1weDYzOFFwLUM5Z05fOGdveTF4Z2Rqd0NxMndPQk1uaEtpWjJMNkhPT2dyVkhWS3V3VktQanZmdk9aS211Q2NQcU9LUWUtS3ZOQXZxR3h6OUU1b0x0NVdlbUo3aXhCN2Q1eC10eVQ4clhWWGw3c0hJOS1TZWhfZ0ZxQ2NGM2FtVVNLb3RqaTRmZWcwNUJtZXNzRG16bnJPYzl2WmJSdUEwYldsNklXN05YYUpmN1VRV09VT3lfcEs0dGdqNnlaM2hvQlBIX0xuWmJzTW9RVUpBXzNWS0paZkpadEs0RHU3R3FrX0kxQ3dkZXdIS2V2d0xPeUlzZktfSG1JZzhfTzY2eUQxSEE?oc=5",
      "date": "2026-12-09",
-     "context": "Étude mettant en avant sa percée sur les réseaux sociaux."
+     "context": "Étude mettant en avant la mécanique de sa percée sur les réseaux sociaux."
     },
     {
      "type": "article",
@@ -770,7 +747,15 @@
      "source": "Le Monde.fr",
      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR3h2cXZOTWFDNE93NUhmYVM0eHNrUWp2bXQ2UDA5aVVXVGxMMGdWQ3Y4VEpXWC1haFhmSGk4QWdLZ0VnaEdDTTBObm14eGxYc0t4TXgyeUh5RUxPZnQzVHpHTWM4M0FUOW9pazRlS0IzVVJwbTYxc1FTZVRXZ2dabVlpdXA4U19SS1lNejNRTUZEMVpzZmRqNjVyWmpOdHo0bkJvUGQyTHEyQnFzaGljbmVuakdxT3VKQXV4OFhKdnBIVm1fU29TaEM0SUVlcWo4QjJWeFd6ZHNkLXJaeUlVWmtNTU5BZVVJdll5UUFwX2Q0UjhFWTY5RUZFYTRsMmZSY0xzR3U1dWNEemE5emppeg?oc=5",
      "date": "2026-12-11",
-     "context": "Sondages flatteurs pour lui, qui inquiètent l'entourage de Marine Le Pen."
+     "context": "Sondages favorables à sa candidature, alors que les proches de Marine Le Pen réagissent par des attaques."
+    },
+    {
+     "type": "article",
+     "title": "Comment David Lisnard a explosé sur les réseaux sociaux",
+     "source": "www.politico.eu",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDRCb0VYdFVNWFdRSXI1RWp3NktXazB6OHg3MU5nY2tkUzU2S3JzVW9PLUR2bEJ3enoya05mNUoxU2lHel9MeURFSGM3T0JmRHNKM29FSS0yaHNfU1pVNTFTWk9EZnBNbWFnOVZNMWxMTVllSzQ5bDh4aWdPYVFadGpkZ0NQbW40QzZlUk9yTExadw?oc=5",
+     "date": "2026-12-11",
+     "context": "Article sur sa forte progression et sa visibilité sur les réseaux sociaux."
     },
     {
      "type": "article",
@@ -778,7 +763,7 @@
      "source": "Public Sénat",
      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOcXJJbllWSy1xbjJLMHY5SXNlQlUxTFpNT0o4MXBGR1lFUGx2eDZPMUxfYUlLMTZnVFZDRmM1QWcyZzQxMlFSTDg2eXlFRTFzT3RVZGxaLUtPNVZjNXpjZGxTQlA4bVA5dU1sWEtYMmRESnRhNThFajdJYjRKQ2tITnVBVVIweURscnQ0dk5lUEYyZUdPWmRfcURXTG9jbTZlbkV6UmtGZ1NLSWpENzV3ejI0SlY5dmY4cl8yZEdaY2tCWkExdEI3RDBZSUFLc2FwdENoaWgyQ0Q1M21fX0dPR1NaUDBFeXFsVWxudjVNNFlYNlNsQW9WT0tFUmRQTExxWDhvYXdvTC1ocF9zTWNUb2pPUkpwTnZtRVdHNlBiQ1kwY3JzTUpuLWxka3lmeVdDR3BoZnJB?oc=5",
      "date": "2026-12-13",
-     "context": "Meeting de Lyon réunissant 15 000 personnes, avec une attaque contre l'extrême gauche."
+     "context": "Meeting de Lyon réunissant 15 000 personnes, où il dénonce la violence de l'extrême gauche et se présente comme « candidat du bon sens »."
     },
     {
      "type": "article",
@@ -786,7 +771,7 @@
      "source": "LCP-Assemblée nationale",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEtDZEFKZ0lOZjZSb3djaTRITHJPMF9CVVVjNnEyUHBOeDdGOVF6Q3YzclJaalJmc0llWTNUaUtaWG1vU28tbXRqcVNHLWt2VmlaemFTNnhCOVpPaG9mTlNZZzFGMDUwc0VOT0F5c3dpQlRzYUppUk5LRDZ1QVc3UFdncTJkNmdVYlBVaG1xSFl3cExMWi1YZFp0dE85QUZoMHlLLThPNkV5aVk3MUQyMHd3?oc=5",
      "date": "2026-12-13",
-     "context": "Meeting de Lyon présenté comme un succès avec une forte affluence."
+     "context": "Meeting de Lyon présenté comme un succès, avec un public nombreux et un discours de dynamique collective."
     }
    ],
    "volume": 65
@@ -795,13 +780,13 @@
    "negative": [
     {
      "type": "video",
-     "title": "Vrai ou faux ? Gabriel Attal, LCI",
-     "source": "Pesée",
-     "url": "https://www.youtube.com/watch?v=1ssR47aVI7k",
-     "youtube_id": "1ssR47aVI7k",
-     "published": "il y a 4 j",
-     "views": 1686,
-     "context": "Format « Vrai ou faux » sur une intervention de Gabriel Attal sur LCI, qui met en question ses affirmations."
+     "title": "Gabriel Attal recadré en direct par un militaire !",
+     "source": "Ataguiiz®️",
+     "url": "https://www.youtube.com/watch?v=-oGY4f4bNjE",
+     "youtube_id": "-oGY4f4bNjE",
+     "published": "il y a 1 h",
+     "views": 1634,
+     "context": "Vidéo virale montrant une remise en cause de Gabriel Attal en direct par un militaire."
     },
     {
      "type": "video",
@@ -809,9 +794,9 @@
      "source": "DAVIS TV",
      "url": "https://www.youtube.com/watch?v=vyj927KOUew",
      "youtube_id": "vyj927KOUew",
-     "published": "il y a 21 h",
-     "views": 1472,
-     "context": "Remix moqueur d'une séquence de BFMTV où Gabriel Attal est tourné en ridicule, avec une réaction de Marine Le Pen, diffusé comme contenu viral."
+     "published": "il y a 1 j",
+     "views": 1544,
+     "context": "Remix moqueur d'une séquence de BFMTV largement diffusé sur les réseaux, montrant Gabriel Attal se justifiant sur sa gorge."
     },
     {
      "type": "video",
@@ -822,17 +807,7 @@
      "dailymotion_id": "xc4h1em",
      "views": 559,
      "date": "2026-12-11",
-     "context": "Gabriel Attal est chahuté lors d'un déplacement à Granville, séquence largement relayée."
-    },
-    {
-     "type": "video",
-     "title": "Clash BFM TV : Gabriel Attal, « un problème d'égo » ?",
-     "source": "THREADY",
-     "url": "https://www.youtube.com/watch?v=g5t61453NPk",
-     "youtube_id": "g5t61453NPk",
-     "published": "il y a 5 j",
-     "views": 437,
-     "context": "Clash sur BFMTV où Gabriel Attal est présenté comme souffrant d'un « problème d'égo »."
+     "context": "Déplacement à Granville perturbé par des interpellations du public."
     },
     {
      "type": "video",
@@ -843,80 +818,23 @@
      "dailymotion_id": "xc4n51q",
      "views": 385,
      "date": "2026-12-11",
-     "context": "Attaque d'un responsable politique relayée par CNEWS, qui associe Raphaël Arnault à Gabriel Attal."
-    },
-    {
-     "type": "article",
-     "title": "Gabriel Attal et Bruno Retailleau en quête d’une porte de sortie, faute de primaire et d’hypothétiques débats",
-     "source": "Le HuffPost",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOS21PWldWVVRELVFyZkJ4V0lGMEl5dFlJWjFPYzdqRlREOGRpR1dmdGc1WWM2SExGbktZS2haMnR0N09faV9XaWgxUVlTSVVoenRzMkc0S1lzSjI3XzdIQmpBZ3BDYi0ybHozNXJZc1ZjdWpRa2E2NmtnUTI0aXo0ZVUzWWdvb2VZTHEyaUhmUDhlQ1pfU2pnT3lhSFItcUdVZnRVNE10MmNwUDctNXdtT0tKYTBaeVR5QUJEVGpQQnlSSVIzU2JEUHhReG5vU2RiYVZFakVhbi1wNzJIcmtOa3lMRnVLVm9PbzdBaE5wbEFnVEh0XzZCRHBodU8?oc=5",
-     "date": "2026-12-09",
-     "context": "Article présentant Attal et Retailleau sans issue claire après l'abandon de la primaire."
-    },
-    {
-     "type": "article",
-     "title": "Gabriel Attal en visite dans la Manche : un rassemblement contre la venue du candidat à la présidentielle organisé à Granville",
-     "source": "Ouest-France",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQlAzWFJxUjNUUzZTUF8xOG9xNHdJbGRiR1NvRTYtWkVrdXA1akk5ZVlDalZKUG1JbTRZWjJwLThiM0dqYnJ4dEpub0xTNldXcUNRRElwSlVveFVraWxQQ1NlM3VwdHRkM0FBX2x1TmNGcHBfQmx2MlJVOGtWenNpd2tFMGptRDJneU9xdm5OSllVN3oxc0hXY2VLcXZobG5mcGV1ZWoxQ2V4bFBRZkFGbkI3U2NtRV8tTFNZYXVac1NHNjhDNVNZYkd2ZG9qOWs5R0JZRXlxa2xJX1c3bUhVR0RHOTZtbkF2YkRGbkpsTlY5MkhmZXhud2h5em5HaWpnLXVCVVJpMkF4ckRpa2VpYko4eFlSUEhhMkEzU1VPN09nZEVrOWxORC1fMjBzVGlfV214RVVUWTY?oc=5",
-     "date": "2026-12-09",
-     "context": "Rassemblement d'opposants organisé à Granville contre sa venue."
-    },
-    {
-     "type": "article",
-     "title": "\"Rien ne me démotive\", assure Gabriel Attal face à la progression de David Lisnard dans les sondages",
-     "source": "BFM",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNYU5tOWV1MWNDZUt2TmkxU1NvcFc3RVRTdGl4dkxLVmJGSlNpeVI5QldMRENObGxXakFUd0FBcU9QbWk0S2s0cG1WdUd2aGV2czlIYWpuaEVYZkRyLWlLZDdDTG51c2FRRkJpWkc3enZjM0J3SVl6TzJSNGFtZTVhclFzUkU0NWU1LWVMTTk0MnM5dDZaLTBYelRoeHluY1F2RHdIQU5namNWMzN4QVJBek1McUJQZDA2UmlRcTBRSk5BdGJGRFozamFSSzFmSjdadUNGS0p6ME0yWU5WNXZoUDZKR2l1ZTYzM2RwSXJRRHhjb05PSTF3bU1uYzVpd1RzcUVFMmxjb2ZIUkpLVGc?oc=5",
-     "date": "2026-12-10",
-     "context": "Il réagit à la progression de David Lisnard dans les sondages."
+     "context": "Attaque d'un responsable politique qui établit un lien entre Gabriel Attal et Raphaël Arnault, relayée par CNEWS."
     }
    ],
    "positive": [
     {
      "type": "video",
-     "title": "Philippe CAVERIVIÈRE face à Gabriel ATTAL 🤣",
-     "source": "RTL   et Philippe Caverivière",
-     "url": "https://www.youtube.com/watch?v=4pJ37DpyeJw",
-     "youtube_id": "4pJ37DpyeJw",
-     "published": "il y a 17 h",
-     "views": 188849,
-     "context": "Séquence d'échange humoristique avec le journaliste Philippe Caverivière, très partagée."
-    },
-    {
-     "type": "video",
-     "title": "Gabriel Attal avait mal à la gorge. Ça aurait pu être pire... 😂",
-     "source": "Karine Dubernet",
-     "url": "https://www.youtube.com/watch?v=nvCsmm6LbF8",
-     "youtube_id": "nvCsmm6LbF8",
-     "published": "il y a 5 j",
-     "views": 103480,
-     "context": "Moment léger autour de sa voix enrouée, relayé avec humour."
-    },
-    {
-     "type": "article",
-     "title": "VIDÉO. «Oh mon dieu c’est Gabriel Attal !» : le candidat à la présidentielle 2027 a visité le Mont-Saint-Michel et les Tricots Saint James",
-     "source": "Ouest-France",
-     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPYzhkeVg5NnFMbUc3T0dfOEVfaHJzalBGanQxT3dsU0g4S3piSE9BNDdWU1J1WXIwbzNnS0trbEpoZlVza1c1dVE1dW1RMmZYUkd5eUp0cEc2MHZiaVV6NF8tZElycnBuSFY5LVJody03SnBlcTdOa0pOQjJpNTdBUElsQzU3R1ViOXZEeTl3TGJWS3dIc0ZjdktWNmtYeU1zNlV2YlpPRkpTb2FSWW94VXBabVhhRl9LenNtQWcyWkhCc1RUNzdpQmpBMWVWV3dZa2VoVTJjZ1NnZ0o3U3pUdTlwZ1ZTWXBfR1dLUm9USlozXzUxWnFMR2lZUGl4YWJPMkwzUkFoUXRmcGVGbWQ4TlFFQ1BnbXl5QzFIT0FET0JBMGJfajR4Y2RtVy13QVlXTXpwZVJkT2E4YUdld0dqdw?oc=5",
+     "platform": "dailymotion",
+     "title": "Campagne présidentielle : Gabriel Attal en déplacement dans la Manche promet des mesures sur les salaires",
+     "source": "BFM",
+     "url": "https://www.dailymotion.com/video/xc482ky",
+     "dailymotion_id": "xc482ky",
+     "views": 1510,
      "date": "2026-12-10",
-     "context": "Vidéo d'une visite au Mont-Saint-Michel où des passants le reconnaissent avec enthousiasme, séquence relayée."
-    },
-    {
-     "type": "article",
-     "title": "Granville : Gabriel Attal répond par un cœur aux militants d'extrême gauche venus le chahuter",
-     "source": "attalpresident.fr",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeHZFSktxT2JnRXBoQjhFYUtOSDhwT0dSQVFBX0hJZkN3WV9UQ2JVUGR1NjA2TDk1Vl9HbGpaQTJYaGVsUXNBZG1LSDJHT19heU96cW80SDQxVmw0TGJhM01wY1lyeExhU084VWJrbjFpR2tSMlVvaEU1MUVEUlJfbGc1ZkFqNEU4Tzh4Y0dfN0pabjVBYmc?oc=5",
-     "date": "2026-12-12",
-     "context": "Il répond par un cœur à des militants d'extrême gauche venus le chahuter, réplique relayée."
-    },
-    {
-     "type": "article",
-     "title": "« Je veux que le travail paie davantage et tout de suite » : le plan de Gabriel Attal pour les salaires",
-     "source": "attalpresident.fr",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54Z040c0hFN0FSa0k2b0RQeHJ4S0V0MnJybGZSbkVOWmNzWUdBUVpyTDdjbzFqdkZ6TzRqam5qYU1EZEZIQlA0NlE5Q05BSk81eE5xOG1ZTkJlX0JGNU56OThCOUk5SXlEc1lMODNIdWdkeXh5MldTQUVmb2k?oc=5",
-     "date": "2026-12-14",
-     "context": "Annonce d'un plan sur les salaires présenté comme prioritaire par le candidat."
+     "context": "Déplacement de campagne dans la Manche au cours duquel il promet des mesures sur les salaires."
     }
    ],
-   "volume": 65
+   "volume": 25
   },
   "retailleau": {
    "negative": [
@@ -927,167 +845,55 @@
      "url": "https://www.youtube.com/watch?v=Tjpw1yt_IG0",
      "youtube_id": "Tjpw1yt_IG0",
      "published": "il y a 2 j",
-     "views": 7281,
-     "context": "Une chroniqueuse de CNEWS affirme qu'il va se retirer pour soutenir David Lisnard, ce qui constitue une présentation de recul de sa candidature."
+     "views": 7875,
+     "context": "Une source évoque un possible retrait de Bruno Retailleau au profit de David Lisnard."
     },
     {
      "type": "video",
-     "title": "BRUNO RETAILLEAU : SON RAPPORT AUX CHEVAUX !",
-     "source": "Josselin Hazo | Journaliste",
-     "url": "https://www.youtube.com/watch?v=VTEeYi63-Zg",
-     "youtube_id": "VTEeYi63-Zg",
-     "published": "il y a 5 j",
-     "views": 1831,
-     "context": "Vidéo d'un journaliste qui s'intéresse à son rapport aux chevaux, sur un ton potentiellement critique."
-    },
-    {
-     "type": "article",
-     "title": "Gabriel Attal et Bruno Retailleau en quête d’une porte de sortie, faute de primaire et d’hypothétiques débats",
-     "source": "Le HuffPost",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOS21PWldWVVRELVFyZkJ4V0lGMEl5dFlJWjFPYzdqRlREOGRpR1dmdGc1WWM2SExGbktZS2haMnR0N09faV9XaWgxUVlTSVVoenRzMkc0S1lzSjI3XzdIQmpBZ3BDYi0ybHozNXJZc1ZjdWpRa2E2NmtnUTI0aXo0ZVUzWWdvb2VZTHEyaUhmUDhlQ1pfU2pnT3lhSFItcUdVZnRVNE10MmNwUDctNXdtT0tKYTBaeVR5QUJEVGpQQnlSSVIzU2JEUHhReG5vU2RiYVZFakVhbi1wNzJIcmtOa3lMRnVLVm9PbzdBaE5wbEFnVEh0XzZCRHBodU8?oc=5",
-     "date": "2026-12-09",
-     "context": "Article présentant Retailleau et Attal en quête d'une sortie, faute de primaire et de débats."
-    },
-    {
-     "type": "article",
-     "title": "Audiences chaînes info : Laurence Ferrari et David Doukhan en forme, Bruno Retailleau déçoit sur LCI",
-     "source": "www.cg-tv.com",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObUxBZ3gtUkNLZm54c2RKeVlwalZhNGRTOWloOUV2cGNYVkVITGk2QlE5WXR3N2JVRHN4MWpBSmpSVzlRMkRLRW10VU91MDk2RjdXM0JiTkJIYkJtbnNJZlNaaXgyN1gtUThYanpWMlJuS21mYnhGMURma0RSMGdrWXVaZWZVZGlORUsyM2g0RFYzUi1jWUtfRUxfNFR1UEZZLXBzYzN2Q3NqN0VCZ0J5bmVLcWRWdTBpSFVHY2lYZU9DXzNTd1E0?oc=5",
+     "platform": "dailymotion",
+     "title": "David Lisnard : «Le ralliement de Bruno Retailleau est certain», estime Yoann Usaï",
+     "source": "Europe 1",
+     "url": "https://www.dailymotion.com/video/xc440hu",
+     "dailymotion_id": "xc440hu",
+     "views": 3363,
      "date": "2026-12-10",
-     "context": "Audience jugée décevante sur LCI, selon un classement des audiences des chaînes info."
-    },
-    {
-     "type": "article",
-     "title": "Élysée 2027 La question du retrait de Bruno Retailleau au profit de David Lisnard fait son chemin",
-     "source": "La Lettre",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaDlJMEg2OHY4eEVPUVk0OUxydjRsd3BFejRKdGQ4LUpvZlhJWUEyUGlmTl9YbWhEUFhxdnlWRUQyWndPNWxnajZlVzFHM1VRVGxjYXhRUGc5dThCU1JHWFh4SzRYckg2TDllR3VRSnhGNC10ZjhtMEIwVTdFUDhpalNGQmFNclp6S0FleDlaY0k4WGlkMGExMWp6dFVzTzNENWxnQU9ZTjVJWkpjTFV0bTZrSGZOTXEyRVU2dV9CWVh2TVRQYlUza0NKaG5remJRalMzNmtoMTJKV0N0S1dZYy1rZzBzSlZDMGJkWTlhLVdNa1Njc043bUdNTQ?oc=5",
-     "date": "2026-12-10",
-     "context": "La Lettre rapporte que l'hypothèse d'un retrait de Bruno Retailleau au profit de David Lisnard progresse."
-    },
-    {
-     "type": "article",
-     "title": "« Nous sommes désolés de devoir repousser » : Bruno Retailleau, candidat Les Républicains à la présidentielle, annule sa venue en Mayenne",
-     "source": "Ouest-France",
-     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQdC1RTWo0bWhfRTdaNWYtS2dEeEpWWnpDcXVKMG04SnRPZXlGXzlES1FlRmoyWmM4dlhySDNsQ2NvNjJXSkRMRXdwTDRmdGRfbWN6Qzh6bGJDWEhWdkVIaDNFeURySkVoeGFtSDZFTmNSQVdfbk5BR2dsNW1Ud3RuNklHR194RkttZUhIRzBLeUswcU56MGZ6VmhuTEtUUHduelJyMTBtLWV5Q3Nmb1JTVGUtQmpBRms3NXRtVkdNS0Z3U2xueEYxaWJ0Z25PNHByejVZMHY3Q3FZU3lPcmI2VWhXTXByRGwzbmFrelhpRmZtb1lJMklyUXpiTUNDc29WN0VOR3dQN0doemluZjhQcmxvX2xtdEpFMDNDUy1xTjM1RkpVRllVQlk1MTI5UWlMdmxXbFVfa1l2eS1ydTZwNw?oc=5",
-     "date": "2026-12-10",
-     "context": "Bruno Retailleau annule une venue en Mayenne et doit reporter son déplacement."
-    },
-    {
-     "type": "article",
-     "title": "Élection présidentielle 2027 : Bruno Retailleau, le président Les Républicains, annule sa venue à Nuillé-sur-Vicoin",
-     "source": "ici.fr",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOS0EybEh4dV8wS2JYTUpSVWVyNEE2eFh6SjBWRVpDckpZVEVTLXl0QmlxaWtSUl83MWZ6NkEtTWc1YnNCcm8ySXhrLUtGb1JpMDIyUU9qTk1VS1BnTER2OERrVXk4T0NpcFI3WnQ5eWxwazFuTDU5NnZmVXBBa2R4TTZQbkRKR3k5X2V5RmEwMDVsY1g2UFJjeFRWOXhVT1BqeUkyZU0zdW50Sm1iOU1lem14bS1kTkFUSnJXYmJ0Z3plZkZKa1RfVHpwcmk3VTRJbTBRWFdqckx3SUNPTzdFREhWTFpTSlMtU1M4clJOZkZDSEpGUlR2clVGaXk5QkxBM1NLQ0I4TTlXSjFtSVhnWmdR?oc=5",
-     "date": "2026-12-11",
-     "context": "Annulation de son déplacement à Nuillé-sur-Vicoin."
+     "context": "Un responsable affirme que Bruno Retailleau se ralliera à David Lisnard, ce qui suggère un abandon de sa candidature."
     }
    ],
-   "positive": [
-    {
-     "type": "video",
-     "title": "Présidentielle : François-Xavier Bellamy (LR) maintient son soutien à Bruno Retailleau",
-     "source": "BFMTV",
-     "url": "https://www.youtube.com/watch?v=Zy9WfLXbjXk",
-     "youtube_id": "Zy9WfLXbjXk",
-     "published": "il y a 2 j",
-     "views": 15995,
-     "context": "François-Xavier Bellamy réaffirme publiquement son soutien à Bruno Retailleau pour la présidentielle."
-    },
-    {
-     "type": "video",
-     "title": "Bruno Retailleau face à Darius Rochebin sur LCI",
-     "source": "Bruno Retailleau",
-     "url": "https://www.youtube.com/watch?v=e3ytDdNExe4",
-     "youtube_id": "e3ytDdNExe4",
-     "published": "il y a 6 j",
-     "views": 12510,
-     "context": "Bruno Retailleau relaie sur sa propre chaîne son interview face à Darius Rochebin sur LCI."
-    },
-    {
-     "type": "video",
-     "title": "\"Nous avons besoin d’un candidat unique et Bruno Retailleau est la bonne personne\" (Othman Nasrou)",
-     "source": "franceinfo",
-     "url": "https://www.youtube.com/watch?v=ffOdUG-t8KA",
-     "youtube_id": "ffOdUG-t8KA",
-     "published": "il y a 2 j",
-     "views": 10770,
-     "context": "Othman Nasrou affirme que Bruno Retailleau est la bonne personne pour être le candidat unique de la droite."
-    },
-    {
-     "type": "article",
-     "title": "Présidentielle : « Les Français ont le droit de connaître les propositions concrètes, pas seulement les images, des uns et des autres », lance Bruno Retailleau",
-     "source": "Public Sénat",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPYk9qVXdNRWhqT0ZaZlNyYndPcGlSMEM0ZVFMcGdQWjhRM0t3QmtOTkhlUGpYQmdPVEJpQzBRQkdqVmNVdU9ueFZrTUs0c0h1Y2pRV3pSNnI1ckl2eHByY3ZVb2FSNTZkUHd1RzVSTHhYbmd3a2wwbVZKQjd6ckRXUUdfQzdnMmRqQ3BRQkZnQ0M5S0dWTUZYWVJxRlAyYm1PUWNzaHFLdy1yRFNnNG1KSlFfY0x4RGY1cWhlZWpuQ1A4YTJNRm02aW1YU0dCQ011YnBsdWtPdzRtQUZVVVU4OWJ5b18tZTB1MDJsRG53cV9iMGlaLWJ1TFpoWkRXcGNvcC1zOTQzcTY2NTMwcjVycVh1QjZDVjRfaTc4bU52S0taQXFf?oc=5",
-     "date": "2026-12-09",
-     "context": "Critique des adversaires qui privilégient les images plutôt que les propositions concrètes."
-    },
-    {
-     "type": "article",
-     "title": "Le Grand Entretien du mercredi 9 décembre 2026 : Bruno Retailleau",
-     "source": "TF1 Info",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVzFiYll5cFdEc0k4ckhnQ3ktcG5md0ZCTi1ybU5pRWRvS1VqaV9YUGh0Z1ZZODRvUlRSYkpLREVjSzdMcWdmdlEwN1R1WnN5cldUMWRua1MwTGx4VTlaSGlUVjA1WlN0cDNhc0JQa25SdHlWZEc4aWdQZzl5QTFzdnVEaVRkNTA4V0Q1TEt0VWI0MWpRTWVFRVN2cm8ydU1rSlZhWU15M0l2QkJSeFpkQWdCUFR5Y1NuUkF3VUNmSFQ?oc=5",
-     "date": "2026-12-10",
-     "context": "Bruno Retailleau est l'invité du Grand Entretien de TF1 Info, une séquence d'interview à forte visibilité."
-    },
-    {
-     "type": "article",
-     "title": "Présidentielle 2027 : François-Xavier Bellamy assure que Bruno Retailleau et David Lisnard «ne seront pas candidats l’un contre l’autre»",
-     "source": "lejdd.fr",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQa01tMHE0emdFNmFuTFlUVmZuZVItaDBWZFFDS1pHT0xJNXVBRFRFcDBaWWloTTI5ZDR4bHJ6cUNNMlViaDAtSFVkQ25NcU5CU1luQjVJckFYOEVxRGx3OU91ZnR0N1VtTzA0dmxfOFI2YUdreGZQVW80Vjl1WHhQZ3Y3XzVHbGJWMTVGbkJ2WENBQzhLR1pUNUllRHk5OFNqc09Memc5QzkwcDZjUGl5NnVHSktlQ0NqZE55R2M3YkpqeGdzWS1WTlJqenRDbk9FNGlIa2ZrYlBucEVJWVhkd2I3cm51a2tTUXBYMnZVWUVSRGV1WXN4YUZ5U3o?oc=5",
-     "date": "2026-12-13",
-     "context": "François-Xavier Bellamy affirme que Bruno Retailleau et David Lisnard ne seront pas candidats l'un contre l'autre, ce qui écarte une division à droite."
-    },
-    {
-     "type": "video",
-     "title": "Bruno Retailleau tacline David Lisnard : parti, mais à jour de cotisation",
-     "source": "Droite TV",
-     "url": "https://www.youtube.com/watch?v=KzPo-_vjSZ4",
-     "youtube_id": "KzPo-_vjSZ4",
-     "published": "il y a 4 j",
-     "views": 17,
-     "context": "Pique de Bruno Retailleau envers David Lisnard, relayée par une chaîne de droite."
-    },
-    {
-     "type": "article",
-     "title": "Présidentielle : François-Xavier Bellamy (LR) maintient son soutien à Bruno Retailleau",
-     "source": "BFM",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWDN4bmZvNkFRRWVKNURUeXc0WTltdXRncEpDUXlLcUNWbHk1UTZmaGk3UzNiR2Z1TFRKQ3kzZ3hId1BhTG9KV2l3QnVJX3ZfLVRDTVlDb2UtZjcwRGhDNWNZYW9jcXVRWHlWRUw2M3JPdXIxU1psNjFhN084cjl4S0VESGpzWGx2X3VpWUtBMFYzb3JmcGZNUWdDcUgyUW1kbWt3NkwxZEhNVmhMRDhqZm9EbDZLTjRzY0RHVE1aRGpFOEs4Y0VNSmFqVnVVTzhONGdlUEc4NXlqRE9YTnRnZWdma3NpQ1dvYVpKb1pIWjFvUmZTS3pZOUJB?oc=5",
-     "date": "2026-12-13",
-     "context": "François-Xavier Bellamy réaffirme publiquement son soutien à Bruno Retailleau pour la présidentielle."
-    }
-   ],
-   "volume": 54
+   "positive": [],
+   "volume": 8
   },
   "riner": {
    "negative": [
     {
      "type": "video",
-     "title": "Teddy Riner présidentielle 2027 : ce qu'il a quitté 17 jours avant",
-     "source": "Capté",
-     "url": "https://www.youtube.com/watch?v=Cu1QLa_Tq8c",
-     "youtube_id": "Cu1QLa_Tq8c",
+     "title": "\"Vous avez des nouvelles de Teddy Riner ?\" : Robert Ménard su RTL",
+     "source": "RTL  ",
+     "url": "https://www.youtube.com/watch?v=dweGReN3Pw0",
+     "youtube_id": "dweGReN3Pw0",
      "published": "il y a 6 j",
-     "views": 61232,
-     "context": "Vidéo revenant sur ce que Teddy Riner a quitté peu avant l'annonce de sa candidature, sujet d'interrogation."
+     "views": 134195,
+     "context": "Robert Ménard ironise sur l'absence de nouvelles de Teddy Riner sur RTL."
     },
     {
      "type": "video",
-     "title": "Teddy Riner, Nicolas Sarkozy, Bolloré… Jean-Marc se lâche ! | PROUT #3",
-     "source": "Jeff Panacloc",
-     "url": "https://www.youtube.com/watch?v=9Dnz1wksWsY",
-     "youtube_id": "9Dnz1wksWsY",
-     "published": "il y a 2 j",
-     "views": 56755,
-     "context": "Vidéo satirique qui le moque aux côtés d'autres personnalités médiatiques."
+     "title": "Mon message pour Teddy Riner  #humour #humoristefrancais #standup #drôle #chronique #franceinter",
+     "source": "Rodrigue",
+     "url": "https://www.youtube.com/watch?v=Bkwl02JJtOE",
+     "youtube_id": "Bkwl02JJtOE",
+     "published": "il y a 3 j",
+     "views": 62705,
+     "context": "Chronique humoristique sur France Inter qui tourne en dérision sa candidature."
     },
     {
      "type": "video",
-     "title": "TEDDY RINER : NOUVEAU FIASCO EN DIRECT !",
-     "source": "Logos Facts",
-     "url": "https://www.youtube.com/watch?v=QQSlJQJNSvM",
-     "youtube_id": "QQSlJQJNSvM",
-     "published": "il y a 2 j",
-     "views": 21870,
-     "context": "Vidéo qui qualifie une séquence en direct de nouveau fiasco."
+     "title": "TEDDY RINER AND THE CAMPAIGN OF THE RIDICULOUS",
+     "source": "La Fabrique du Progrès (ex Fou Allié)",
+     "url": "https://www.youtube.com/watch?v=a5XXjcS_4XM",
+     "youtube_id": "a5XXjcS_4XM",
+     "published": "il y a 23 h",
+     "views": 16005,
+     "context": "Vidéo critique qui qualifie sa candidature de « campagne du ridicule »."
     },
     {
      "type": "video",
@@ -1096,9 +902,9 @@
      "source": "Europe 1",
      "url": "https://www.dailymotion.com/video/xc4kf6q",
      "dailymotion_id": "xc4kf6q",
-     "views": 4433,
+     "views": 4434,
      "date": "2026-12-11",
-     "context": "Raillerie de Ménard sur le silence de Teddy Riner, qui ne répond plus aux sollicitations."
+     "context": "Robert Ménard s'amuse sur Europe 1 du silence de Teddy Riner."
     },
     {
      "type": "video",
@@ -1107,9 +913,9 @@
      "source": "BFM",
      "url": "https://www.dailymotion.com/video/xc4vppu",
      "dailymotion_id": "xc4vppu",
-     "views": 86,
+     "views": 87,
      "date": "2026-12-12",
-     "context": "Analyse d'un conseiller écologiste critiquant l'absence de récit de sa campagne."
+     "context": "Analyse critique d'un conseiller des Écologistes de Paris, qui pointe une « absence totale de récit »."
     },
     {
      "type": "video",
@@ -1120,26 +926,30 @@
      "dailymotion_id": "xc4vplq",
      "views": 73,
      "date": "2026-12-12",
-     "context": "Critique d'une ancienne députée européenne LR pointant un problème de corpus idéologique de sa candidature."
+     "context": "Critique de l'ancienne députée européenne LR Laurence Sailliet, qui pointe un « problème de corpus idéologique »."
     },
     {
-     "type": "article",
-     "title": "Teddy Riner : Tatami et patatras",
-     "source": "Franc-Tireur",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGUHRoS19LTjZPUFBJQnJyd3cxcGlMeEx4Z2ZGR2dvLXNHZ3dXWnlOUVo5S1NHTDVNbnN4WTFPWFV6Z04yWTVxUjFHNkpsUWstcm13S3RQalRXbE5JSm5LR09WOTN5OENtNkE?oc=5",
-     "date": "2026-12-09",
-     "context": "Article au ton moqueur qui présente sa candidature comme un fiasco."
-    },
-    {
-     "type": "article",
-     "title": "Présidentielle 2027: Robert Ménard n'a \"aucune nouvelle\" de Teddy Riner après avoir conditionné son parrainage à un déplacement en Ukraine",
-     "source": "BFM",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPZUc3TnBfRDkxQ2ZjUWhWNzB1cEY2VW5LRldmNllaeXptdUZhZnBqS2VRSFp4bVVZQXFDSEtCbVBiRVF4U3FzLVNrbjJIYzhqdDBiOE5Qa3JQYmRWNjlWT0doXzJrQnFEa3ZBR3J3WDFvdUtVMmlGZkdpV1ZKbHJQT0QyNGVZRE1IMlBTZm1GVEJZUy1SRDl6SHlrOTR0aVFENk1KTlNtOV91X1YtSjBLa2RHRjVsOEh5WW5pbC1fWGZlMzhseGJHemxobnpLZ01IaWo3TDMtMDZ1bEdrWW5YcVo3enFGbWZ2SjRxU0hOT3FQTERiblNhSnN3VFZlTjZpM2ZFN2xaNkVzTy1hQ3ZIOHl2N3ZZbldhS2lTLVJ4ckhFRGRqZkthMnBpbXg3NUtkQTNQbHo5eEg?oc=5",
-     "date": "2026-12-10",
-     "context": "Robert Ménard dit n'avoir aucune nouvelle de Teddy Riner, après avoir conditionné son parrainage à un déplacement en Ukraine."
+     "type": "video",
+     "title": "TEDDY DU RIF : VÉNUS ET QUELQUES PETITS Problèmes ! #SylvainDurif #TeddyRiner #Presidentielle2027",
+     "source": "LeCerveauFondu",
+     "url": "https://www.youtube.com/watch?v=ImwdUeDkW4k",
+     "youtube_id": "ImwdUeDkW4k",
+     "published": "il y a 6 j",
+     "views": 1535,
+     "context": "Parodie humoristique qui moque sa candidature et ses supposés « problèmes »."
     }
    ],
    "positive": [
+    {
+     "type": "video",
+     "title": "Teddy Riner and David Douillet: The Story of a Passing of the Torch",
+     "source": "C à vous - France Télévisions",
+     "url": "https://www.youtube.com/watch?v=dZCaEQ8oIeM",
+     "youtube_id": "dZCaEQ8oIeM",
+     "published": "il y a 3 j",
+     "views": 33276,
+     "context": "Séquence de C à vous sur France Télévisions présentant un « passage de témoin » avec David Douillet."
+    },
     {
      "type": "video",
      "platform": "dailymotion",
@@ -1147,19 +957,30 @@
      "source": "Ode",
      "url": "https://www.dailymotion.com/video/xc4vuyy",
      "dailymotion_id": "xc4vuyy",
-     "views": 9900,
+     "views": 9904,
      "date": "2026-12-12",
-     "context": "Retour sur le terrain à Épernay avec un bain de foule au marché, largement relayé."
+     "context": "Retour sur le terrain à Épernay avec un bain de foule au marché, relayé par Ode."
     },
     {
      "type": "video",
-     "title": "Avant de viser l'Élysée, il a gagné 154 combats d'affilée 🥋 #teddyriner  #judo  #culturegenerale",
-     "source": "Tic",
-     "url": "https://www.youtube.com/watch?v=MjOcHV2dOLI",
-     "youtube_id": "MjOcHV2dOLI",
-     "published": "il y a 5 j",
-     "views": 8028,
-     "context": "Mise en avant de son palmarès sportif (154 combats d'affilée) sur un compte à forte audience jeune."
+     "title": "Teddy Riner in Toulouse: Supporting Cachou Lajaunie, he advocates for Made in France",
+     "source": "La Dépêche du Midi",
+     "url": "https://www.youtube.com/watch?v=7sqiMJYw_pM",
+     "youtube_id": "7sqiMJYw_pM",
+     "published": "il y a 5 h",
+     "views": 1207,
+     "context": "Déplacement à Toulouse aux côtés de Cachou Lajaunie, avec un message sur le « Made in France »."
+    },
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Présidentielle : Teddy Riner en campagne au marché couvert de la halle Saint-Thibault à Épernay",
+     "source": "BFM",
+     "url": "https://www.dailymotion.com/video/xc4s4pa",
+     "dailymotion_id": "xc4s4pa",
+     "views": 992,
+     "date": "2026-12-12",
+     "context": "Campagne au marché couvert de la halle Saint-Thibault à Épernay, couverte par BFM."
     },
     {
      "type": "video",
@@ -1170,53 +991,42 @@
      "dailymotion_id": "xc4sigq",
      "views": 598,
      "date": "2026-12-12",
-     "context": "Annonce d'un déplacement sur l'Outre-mer en janvier dans le cadre de sa campagne."
+     "context": "Annonce d'un déplacement sur l'Outre-mer en janvier."
+    },
+    {
+     "type": "video",
+     "title": "Tu voteras pour Teddy Riner Président après cette vidéo",
+     "source": "Romain Faure",
+     "url": "https://www.youtube.com/watch?v=l_GE_WHnkz4",
+     "youtube_id": "l_GE_WHnkz4",
+     "published": "il y a 1 j",
+     "views": 584,
+     "context": "Vidéo d'un créateur de contenu qui appelle explicitement à voter pour lui."
     },
     {
      "type": "video",
      "platform": "dailymotion",
-     "title": "Riner brise le silence, Lisnard sous pression",
-     "source": "rtl.fr",
-     "url": "https://www.dailymotion.com/video/xc4aj2u",
-     "dailymotion_id": "xc4aj2u",
-     "views": 114,
-     "date": "2026-12-10",
-     "context": "Prise de parole de Teddy Riner après un silence, qui met la pression sur Lisnard."
+     "title": "Teddy Riner en visite à Toulouse",
+     "source": "Actu.fr",
+     "url": "https://www.dailymotion.com/video/xc5v5z2",
+     "dailymotion_id": "xc5v5z2",
+     "views": 466,
+     "date": "2026-12-16",
+     "context": "Visite à Toulouse relayée par Actu.fr."
     },
     {
-     "type": "article",
-     "title": "« Pour qui dois-je voter », curiosité en hausse pour David Lisnard et Teddy Riner : l’élection présidentielle de 2027 s’invite sur Google",
-     "source": "Ouest-France",
-     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPTkhxbmhYUFNuc1ZTWWc5MFFIa1Bzc0lOb0NyTHVkZGFHeUlac1ExRUh2VHhJSDliZ2VKRmpZcW5JX0hNN1hsdl9kZWV0ZnY4aWJ4RHByWngyMEhvdHhqV2FrM3dfOElpVUlTWjlmMkZNeTVOZTZwaUc2N2ZiemxHUzJTcm14MW1YdVhMUWs0UXMzVUM5UF9PNDVPSGgyUWJqTldVdmNWUDlxb3hObVF3b3BxVGlpU2UySmhVRVY4YzFUbVo3MTFLSXlDdEJ3UXk1NU5MV3VNVFlCU1djTkFsZnhWNm55Sk5IUDE5ejZiLUxuX2VvZk9PU0RXS1haWkRmVXJjOVdLTWZQT0hIWXdpM0xfSmU1UmRrYzYyNUM3U2pySFJvVm91MnlLSWlBd2h2WDFIc1BMa080YlpkUGtz?oc=5",
-     "date": "2026-12-09",
-     "context": "Hausse des recherches Google sur son nom dans le cadre de la présidentielle 2027."
-    },
-    {
-     "type": "article",
-     "title": "« #LeMondeIlEstMéchant » : Teddy Riner réagit aux propos de Vladimir Poutine sur la guerre en Ukraine",
-     "source": "l'Opinion",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNzhhakZnTGxFLVgxbHVuVnpHZTJ6TnB4UDlxS2RKc1FOU2F3T3k2YVpQcWtmZ0ZKVmkwRTJ0dTkydzhyMWlNZEFMVVpQV0JyYmZfMzR4cjNfOEtUczVlZ3hTQkZvS2lfb2ZMSS15a1FVcEhZYmRBV1ZPOWRaMEZObWhRMlJNYWZKSnZkZ3JkOVlXT0pOUkhrdlYydFNFYmQtVHBtUlNRRm4wNWNKSGhrMVFuNkw3bUpBT0VUUXJNZDNjMERqa2VF?oc=5",
-     "date": "2026-12-10",
-     "context": "Teddy Riner réagit aux propos de Vladimir Poutine sur la guerre en Ukraine, avec un hashtag relayé."
-    },
-    {
-     "type": "article",
-     "title": "Présidentielle 2027 : #LeMondeIlEstMéchant… Teddy Riner réapparaît après plusieurs jours de silence pour répondre à Vladimir Poutine",
-     "source": "Midi Libre",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQ0RvR3lqUGJ4UW11a3Z2akU2WkxENC1DWnUzZF9iUTNEajJmUHNvMUNTOEFLS01peDItWDRhNjFiTy1Nc1BtRTBPSVBKU1U4bVozQ21YNlFxMGszWXJBc2JjZldFeld5RF9ld3Bib3ZvWTFPcjFkUkhzcmxiLVo1MU9tV0dROXlwb3Awb0J3OGxWYnFzeF8zSzFuQl80RFpFZGdYSVhBV250QS1jMkVfdVgzRlI2Rm9GNThfTGRfMUZmSjBZcVAxb3BKbG5lMGY4QkNwVFllNUFiOEdYZmNucmRVQjB6S1VMWFN6dzFIc3FSc3V6ck1FWjE3dGZnekFaN095d014cWU?oc=5",
-     "date": "2026-12-11",
-     "context": "Après plusieurs jours de silence, Teddy Riner répond publiquement à Vladimir Poutine avec le hashtag #LeMondeIlEstMéchant."
-    },
-    {
-     "type": "article",
-     "title": "Teddy Riner de retour sur le terrain à Épernay, à 145 km de Paris : le champion olympique s'offre un bain de foule au marché",
-     "source": "Purepeople",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdEtzMVU2bFA1Q3pIcGhaUVlpQ1VXdFpPQmlySTRzdjBmUmFGcjlHVnlBVDR1UERreEVOU0R5OUlBN2xDLUFEYjd0SDNvSThrZS15cXN3cnR1a194S3ZiNC1pOTNLcGkzMDEtdGZvUE1lS2xtSndPcWs2MmJuTnZRZDJwSTgzTEx2NUZTSmlSN01ENlZ4X01lSGNFNzREbnN4WDFWOUp5RzJ0QUVmZkR5MUt5YVlkVl9sc1M1QjNMZ1lWcGpsSFJUalBNMkVweUZ1Q2c3MHNMUVVQUE80QVM1ZTk5OEV1LVJ3UWRhdTNINlZTeWpNdHA4TA?oc=5",
-     "date": "2026-12-12",
-     "context": "Bain de foule au marché d'Épernay, relayé par la presse people, lors de son retour sur le terrain."
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Discret depuis plusieurs semaines, Teddy Riner était à Toulouse ce mercredi pour défendre l'industrie française",
+     "source": "BFM",
+     "url": "https://www.dailymotion.com/video/xc5uq3a",
+     "dailymotion_id": "xc5uq3a",
+     "views": 216,
+     "date": "2026-12-16",
+     "context": "Retour remarqué après plusieurs semaines de discrétion, en déplacement à Toulouse pour défendre l'industrie française."
     }
    ],
-   "volume": 64
+   "volume": 25
   },
   "zemmour": {
    "negative": [
@@ -1227,8 +1037,8 @@
      "url": "https://www.youtube.com/watch?v=SQkwOmE4aEU",
      "youtube_id": "SQkwOmE4aEU",
      "published": "il y a 3 j",
-     "views": 50227,
-     "context": "Vidéo ancienne largement relayée dans laquelle Jean-Luc Mélenchon critique vivement Éric Zemmour."
+     "views": 50466,
+     "context": "Extrait ancien d'une confrontation avec Jean-Luc Mélenchon, relayé comme critique de Zemmour."
     },
     {
      "type": "video",
@@ -1236,57 +1046,9 @@
      "source": "Rokhaya Diallo",
      "url": "https://www.youtube.com/watch?v=YAddAeQtngk",
      "youtube_id": "YAddAeQtngk",
-     "published": "il y a 6 j",
-     "views": 22481,
-     "context": "Vidéo virale de Rokhaya Diallo qualifiant Éric Zemmour de délinquant multicondamné."
-    },
-    {
-     "type": "article",
-     "title": "«On avait le sentiment qu'il cherchait à faire le buzz» : Nuñez accusé de minimiser une agression contre Zemmour",
-     "source": "lejdd.fr",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOEJXM0ltakpGYUI3WlFmejE5SzdnR0NqNFg3YzZiV1ZmNVhldTVfYUx6bW9Lb2FFcHdJY1VBTk56aU42dThUT3RZRnlpdTdlWENaYzQ2Mk9FamNOM242Xzh2a3p0cUtpcmx1WTFPaWVHT0hVZnl5Z25qMFNDeFFFYVhwU1lBZmdRenVqeDNKSnZTdWNDRTl2dWhMTi16MFZ4ZXdjM0FQbVVmd3c5OEhnYjk0VlU4RDVweW1adDBkeTRqRHJBdWVGMVJOWlFJWWI4WVNHTHhuemVBSFZGWGc?oc=5",
-     "date": "2026-12-09",
-     "context": "Le ministre Nuñez est accusé de minimiser une agression contre Zemmour et lui reproche d'avoir cherché le buzz, ce qui alimente la polémique."
-    },
-    {
-     "type": "article",
-     "title": "Éric Zemmour agressé, Nuñez lui reproche d’avoir voulu « faire le buzz »",
-     "source": "Boulevard Voltaire",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUjZHamx5dl9SRURkcEtMZlRmMHJNenhTZkdaRlVmMmxDNEwybTJCZHlubFdvYVd6d09idmUzendkalpsNnVnNV96NHRmcjVZZU1QMGMwdDlUVDFCc19UUndqS3BnRWlISVZGdU44eGlHR1hHYWhXMk1MelJOeWJlVDNBZm11aDBaZ3BaREgxSVdlbklNMEZn?oc=5",
-     "date": "2026-12-09",
-     "context": "Après une agression dont il a été victime, le ministre Nuñez lui reproche d'avoir voulu faire le buzz, ce qui lance une polémique."
-    },
-    {
-     "type": "article",
-     "title": "Présidentielle 2027 : Éric Zemmour à la peine pour réunir ses parrainages",
-     "source": "Valeurs actuelles",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON2dfLUcwbkd4OVZnd2NEZXpveGViRWlVZjFBeGtsM2RaUHJ2a01PN3pzZkJmbkNIWXl5OGhkWEw5ZEY1UmI1T3hNQlQwWTZSWVJHZkZ0cnZMdUQycHJhekZGdng3ejdBYUEyN3FOXzc2TGxOSE1IdWNWTXktWWdJdDZjQVhfVjZyTXRpTHBFUWEwY3pzRjFvMEI5QUZoR1huZlJRX0FlbVBkRHVjUk1sRjc4VzV0c2dRQ2pId2FBRHREUDdSZjhMU3F5YUQ0ZzZSbV9tSmYzOVZ4N1I0TG1xX1cwUmZGQl9a?oc=5",
-     "date": "2026-12-10",
-     "context": "Le titre souligne la difficulté de sa candidature à réunir les parrainages nécessaires."
-    },
-    {
-     "type": "article",
-     "title": "«On me fabrique un monstre» : Éric Zemmour dénonce la réduction de son temps de parole médiatique",
-     "source": "lejdd.fr",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOczlhb1VlMG9sRGlLZzZnLUt2QUFmYS1uNGdidVhyRGdROEhUV2VOQ0YwVTNSdHZNYkdoUm5YVTNia1J3eGc5dGFEak94Z3VMU3psRk1xZC1zRGZXcXd6d1llOU9LTmR2RExpT0JLRkVKanhveld1NkhMZkc2cGhqM20yMDY4NWFuM0xKcmxLckJvaGpxMTlhUjVmWTRSWnFObWg5aWYwSFAwUEJxc2IzTGJFU2FIX2U1N1RMT1RQVkp4OHZsZU04M1Zpbw?oc=5",
-     "date": "2026-12-12",
-     "context": "Il dénonce la réduction de son temps de parole dans les médias, sujet de polémique."
-    },
-    {
-     "type": "article",
-     "title": "Après avoir choisi Zemmour en 2022, l’ancien député du Cher Franck Thomas-Richard soutient Lisnard pour la présidentielle",
-     "source": "Le Berry Républicain",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYW0zOUJhNjdOWmVoOEFpa2lmbGJxZUJtSFd1R1RRLU83VDdPdmU3cko2REhvZEMxRFE3TngwUDBNanpfTE0zXzI5c3FJZ2YydEZ0czhSTjAyYUQ1cm5VRFdqeVROblc1anVKUzVzcE9odHhTdWVlV2YtWDV6cVlWOUVvRTVhdVM3dnBnaTE1V3lJeEJQU1g4aE9lQVcxeWVhTzN2NF9JTVY3ZkszRDJvbGExLV9QbzF2bS1WNUY4Mk80QW93a3lpLTU0c2ZGRFZPQWNaRXA4ZVFHOFZJajlBbVUtVnpXZ05Ta2NoN3RMN2VyUGhJTkplcXA2MUF6RVJRdHZjOTgyOVY?oc=5",
-     "date": "2026-12-12",
-     "context": "Franck Thomas-Richard, qui avait soutenu Éric Zemmour en 2022, rejoint David Lisnard pour la présidentielle."
-    },
-    {
-     "type": "article",
-     "title": "\"Je ne l'accepte pas\" : tancée pour avoir loué sa salle à Éric Zemmour, la patronne de la Grande Poste sort du silence",
-     "source": "Actu.fr",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOY0E1aEhVZVpnWTU3cTV1NnJKV1R0OVBBQlBKcWJTTzNvZ1NYZklNSWFoMTFaYUNtNF9kbXhyUjZUMUpSZWdwUEF1MVVUTTdHSzFWWUhvM2JNS0t1Y3M3OGpPLUFtajZZbEdveU5ETm9YNmNqMWYzT1JPLUJSdlNDelpkUFFmd3AtM29YeHpTN3FFR2FhMmROWUpfQUNnV1htYUxnalp0Ym1kSTJIeU51c1JiZWN4RjlKSS1HdjhWMllndk5lUWlvS21QQzVUWEtkb192THA3ZWZFSmNpWk1KMHk0d3I1aXpKTDczZE5ORFRlblpkY0RYb0ItcWJDSGhY?oc=5",
-     "date": "2026-12-13",
-     "context": "La gérante de la Grande Poste est critiquée pour avoir loué sa salle à Zemmour, ce qui suscite une controverse."
+     "published": "il y a 7 j",
+     "views": 22526,
+     "context": "Vidéo d'une figure de la gauche qui attaque Zemmour sur ses condamnations judiciaires."
     }
    ],
    "positive": [
@@ -1297,69 +1059,34 @@
      "url": "https://www.youtube.com/watch?v=-n_vnjeOxcA",
      "youtube_id": "-n_vnjeOxcA",
      "published": "il y a 2 j",
-     "views": 52062,
-     "context": "Éric Zemmour répond aux Français lors d'un déplacement à Colmar avec une formule sur le RSA très relayée."
+     "views": 55012,
+     "context": "Proposition sur le RSA présentée lors d'un déplacement à Colmar, reprise dans une vidéo au titre accrocheur."
     },
     {
      "type": "video",
-     "title": "Zemmour répond à une dame qui veut le Frexit : « On est en train de gagner sur tous les sujets »",
-     "source": "Plein Vif",
-     "url": "https://www.youtube.com/watch?v=1DDlXfDK3_w",
-     "youtube_id": "1DDlXfDK3_w",
-     "published": "il y a 1 j",
-     "views": 11835,
-     "context": "Éric Zemmour répond à une électrice favorable au Frexit en affirmant que son camp gagne sur tous les sujets."
-    },
-    {
-     "type": "video",
-     "title": "Zemmour : « 2 millions d'immigrés en moins »",
-     "source": "Emilie L.F.",
-     "url": "https://www.youtube.com/watch?v=Nyo2yiGjo58",
-     "youtube_id": "Nyo2yiGjo58",
-     "published": "il y a 1 j",
-     "views": 1794,
-     "context": "Proposition chiffrée sur l'immigration reprise dans une vidéo relayée sur les réseaux."
-    },
-    {
-     "type": "article",
-     "title": "Accusations d’antisémitisme contre Jordan Bardella : Éric Zemmour « ne croit pas vraiment » aux dénégations du président du RN",
-     "source": "Sud Ouest",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxObDh3T1BEVDNGdDhlOWhlZkhLMXJ2Vk9iU0NfbkFMSzAxVDM5SVBQdlFkZ1laejhZd1FoQUEzS1dVWFU5MWZIbVZhMUx3a2pMT1dST3JiR0pBTFlKWFEyRl9DcWlIcW04UHFPZE1TREkxTTdReXFWOWY4QnlxNzViQ1J3enFJSkNrY181RGg4YVpoaW1JU1R3Q09BTHpCTklCRmhwcTNYWUotc3RiUjdNUm9UaWpyckJCSnpWMFdQMlRUVUJ1Y3g0Q2lQWmotVElXSW00bUxGbENVYW5JZzBUdVZSTHFWeXVXUGpOb3B1Z1YzTkJXZEJ5Y0NWdnpNNDB0ZHJMN2pzNWlzZ1ZMNWw1Tw?oc=5",
-     "date": "2026-12-10",
-     "context": "Il met en doute les dénégations de Jordan Bardella face aux accusations d'antisémitisme, une prise de parole largement relayée."
-    },
-    {
-     "type": "article",
-     "title": "«On me fabrique un monstre, ce n’est pas moi», Éric Zemmour se confie dans «Empreintes»",
-     "source": "Le Figaro",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaFdVb2dNMDFreTlCemhIZTZhcUpfR2U1N2pDN3BPNEFiRTFxalgxa3pBWEM3d011X3JIV0s5aTVxRnBORkRpalZ1Y0N6YkdGZ1BScjRwTThLVmFXSHhQTEVlVkh4QnBlMy0wbFVaUW9yTThobmZWZ0RJYm1JX2ltbU5jTjFSNjRmLUFHdnNsbFoxa2J6aDlSSmpreHNobUdBdzVIRUVxbUlpSWJVN2h1bHBJOGE?oc=5",
-     "date": "2026-12-11",
-     "context": "Il se présente longuement dans l'émission Empreintes, en réponse à l'image qui lui est associée."
-    },
-    {
-     "type": "video",
-     "title": "Éric Zemmour repart pour l'Élysée",
-     "source": "Justine_Presi_2027",
-     "url": "https://www.youtube.com/watch?v=hpYISHuuK0E",
-     "youtube_id": "hpYISHuuK0E",
-     "published": "il y a 6 j",
-     "views": 1,
-     "context": "Annonce d'une nouvelle candidature à la présidentielle de 2027 relayée sur les réseaux."
+     "platform": "dailymotion",
+     "title": "Pourquoi la réplique d'Éric Zemmour sur les saucisses amuse-t-elle l'équipe ?",
+     "source": "Europe 1",
+     "url": "https://www.dailymotion.com/video/xc5om0u",
+     "dailymotion_id": "xc5om0u",
+     "views": 3720,
+     "date": "2026-12-15",
+     "context": "Réplique de Zemmour sur les saucisses, jugée amusante et largement reprise."
     }
    ],
-   "volume": 54
+   "volume": 13
   },
   "bardella": {
    "negative": [
     {
      "type": "video",
-     "title": "Yanns répond après la dédicace de Bardella : « Je suis peut-être ami »",
-     "source": "reactualise",
-     "url": "https://www.youtube.com/watch?v=D0s8d0j8WlE",
-     "youtube_id": "D0s8d0j8WlE",
-     "published": "il y a 1 j",
-     "views": 111975,
-     "context": "Le rappeur Yanns répond à la polémique après la dédicace de Jordan Bardella."
+     "title": "Yanns aperçu à une dédicace de Jordan Bardella   la vidéo qui divise les internautes",
+     "source": "Le Murmure",
+     "url": "https://www.youtube.com/watch?v=IN9uoTZMaVg",
+     "youtube_id": "IN9uoTZMaVg",
+     "published": "il y a 2 j",
+     "views": 77872,
+     "context": "La présence de Yanns à une dédicace de Bardella divise les internautes."
     },
     {
      "type": "video",
@@ -1368,18 +1095,18 @@
      "url": "https://www.youtube.com/watch?v=5KDuhDk7HMQ",
      "youtube_id": "5KDuhDk7HMQ",
      "published": "il y a 1 j",
-     "views": 73102,
-     "context": "Le rappeur Yanns réagit après avoir été vu aux côtés de Jordan Bardella lors d'une dédicace."
+     "views": 77035,
+     "context": "Le rappeur Yanns doit répondre après avoir été aperçu avec Bardella lors d'une dédicace, ce qui suscite une polémique."
     },
     {
      "type": "video",
-     "title": "Yanns filmé à une dédicace de Jordan Bardella : la vidéo qui divise",
-     "source": "reactualise",
-     "url": "https://www.youtube.com/watch?v=XSdWgflB8sg",
-     "youtube_id": "XSdWgflB8sg",
-     "published": "il y a 2 j",
-     "views": 49871,
-     "context": "Vidéo d'une présence de Yanns à une dédicace de Jordan Bardella, qui divise les réactions."
+     "title": "LE PEN LÂCHE BARDELLA : PAS DE MATIGNON POUR JORDAN ?",
+     "source": "leopold",
+     "url": "https://www.youtube.com/watch?v=Q6FMb4LspyE",
+     "youtube_id": "Q6FMb4LspyE",
+     "published": "il y a 5 j",
+     "views": 67956,
+     "context": "Spéculation médiatique sur un désaveu de Marine Le Pen à l'égard de Bardella concernant Matignon."
     },
     {
      "type": "video",
@@ -1388,20 +1115,9 @@
      "source": "Jeanmarcmorandini.com",
      "url": "https://www.dailymotion.com/video/xc59p0m",
      "dailymotion_id": "xc59p0m",
-     "views": 5771,
+     "views": 5799,
      "date": "2026-12-14",
-     "context": "Le chanteur Yanns est critiqué pour sa présence à une séance de dédicaces de Jordan Bardella et doit se justifier."
-    },
-    {
-     "type": "video",
-     "platform": "dailymotion",
-     "title": "Le chanteur Yanns assume sa rencontre avec Jordan Bardella et répond à l’extrême gauche",
-     "source": "Europe 1",
-     "url": "https://www.dailymotion.com/video/xc582b6",
-     "dailymotion_id": "xc582b6",
-     "views": 3426,
-     "date": "2026-12-14",
-     "context": "Yanns répond aux critiques de l'extrême gauche concernant sa rencontre avec Jordan Bardella."
+     "context": "Le chanteur Yanns se défend après avoir assisté à une séance de dédicaces de Bardella, en réponse à des critiques."
     },
     {
      "type": "video",
@@ -1412,35 +1128,51 @@
      "dailymotion_id": "xc53iai",
      "views": 911,
      "date": "2026-12-13",
-     "context": "Selon Robert Ménard, Bardella serait inquiet de la progression de David Lisnard dans les sondages."
+     "context": "Robert Ménard affirme que Bardella s'inquiète de la montée de David Lisnard dans les sondages."
     },
     {
-     "type": "article",
-     "title": "Après la révélation des propos antisémites de Jordan Bardella, le RN doute de sa défense : « S’il a tort, c’est très grave et il s’est suicidé »",
-     "source": "Le Monde.fr",
-     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxORl91eGFWTVdjeGRiSTkzbVVIV0hxaURSQlBIMXlmZks4Q25BazRBbkUxUFFWbFZEblhwa0FKUHZrcXdCc0d2M3d0djlMVWRydVJ4NHpRSi13WFkzX0I0eG1ZQ3lwRTM3aU5SbEhRN3dmWmVVVVhaVGJaVTBTNkJ2VkNWYlpwSENWbnQ1Y2VtckpzeF9WNjlTV0UwbFRvNU1hV3laUzcyLVZvakR3RUdqR25aTGpwb01uLXJmU0g4VkdVV1Q0Qk5PNzZBWGpsR3FsbWlTR2pOTVA0alBDV2RWY3FwaVczclR3dGlyd0p3LXpTbmYyODZvU20teFdRNm9fLWR0OHF0X0Q1dnpjdGtUOGxCNzJoVjdjTm41X2tvM1Vrb2RJNFZ2T3d1TnNJMWxQOVE?oc=5",
-     "date": "2026-12-09",
-     "context": "Propos antisémites attribués à Jordan Bardella révélés, avec des doutes au sein du RN sur sa défense."
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Jordan Bardella : un ancien fan de Soral pour défendre Israël ? SIAMO TUTTI 🙌",
+     "source": "L'Humanité",
+     "url": "https://www.dailymotion.com/video/xc4itme",
+     "dailymotion_id": "xc4itme",
+     "views": 801,
+     "date": "2026-12-13",
+     "context": "L'Humanité relève un passé de admiration pour Alain Soral, mis en regard de sa défense d'Israël."
     },
     {
-     "type": "article",
-     "title": "150 personnes manifestent contre la venue de Jordan Bardella à Sens",
-     "source": "L'Yonne Républicaine",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVzNHNjRNU3RkSmU1b0ZhOVVQMzB1SUtjLXdrcGoxVjYwek5USkhWNUp5UWc5b252UElvM2ZYZjJJRzF2Z2MzSk40WFVueWNoUDZVWHh6c1dBa1FvMUlPeDJObDhVM1E2ZWxLWlZBSGo0MVl5cnhiai1oYTdGbzJGMlVNOW1ZSGZ3cTB5ZzNUYVAwV1hGNjlIQUVYbmMzVE5xWVRsSUdRejZhbkQ1UGE1QXRZN0oxcjVJUE9CTUxxZ3o?oc=5",
-     "date": "2026-12-09",
-     "context": "Environ 150 personnes manifestent contre la venue de Jordan Bardella à Sens."
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Ménard : \"Bardella s'inquiète de la montée de Lisnard\" - 13/12",
+     "source": "BFM",
+     "url": "https://www.dailymotion.com/video/xc54b0y",
+     "dailymotion_id": "xc54b0y",
+     "views": 775,
+     "date": "2026-12-13",
+     "context": "Robert Ménard affirme que Bardella s'inquiète de la montée de David Lisnard."
     }
    ],
    "positive": [
+    {
+     "type": "video",
+     "title": "JORDAN BARDELLA PULVÉRISE UNE GAUCHISTE SUR L’IMMIGRATION ! 🔥",
+     "source": "LA FRANCE FACE À FACE et Dossier france",
+     "url": "https://www.youtube.com/watch?v=TaarQNDXCVI",
+     "youtube_id": "TaarQNDXCVI",
+     "published": "il y a 4 j",
+     "views": 94099,
+     "context": "Vidéo partisane présentant Bardella répondant à une opposante de gauche sur l'immigration."
+    },
     {
      "type": "video",
      "title": "Jordan Bardella destroys a leftist on immigration",
      "source": "L'IDR",
      "url": "https://www.youtube.com/watch?v=QKoyD2K-IEg",
      "youtube_id": "QKoyD2K-IEg",
-     "published": "il y a 4 j",
-     "views": 81034,
-     "context": "Vidéo partisane montrant Jordan Bardella répondant à un gauchiste sur l'immigration."
+     "published": "il y a 5 j",
+     "views": 84173,
+     "context": "Vidéo mettant en scène Bardella répondant à une militante de gauche sur l'immigration."
     },
     {
      "type": "video",
@@ -1448,68 +1180,53 @@
      "source": "L'IDR",
      "url": "https://www.youtube.com/watch?v=rTD6PnrOYR4",
      "youtube_id": "rTD6PnrOYR4",
-     "published": "il y a 2 j",
-     "views": 63970,
-     "context": "Vidéo partisane largement diffusée montrant Jordan Bardella répondant à un opposant sur l'immigration."
-    },
-    {
-     "type": "video",
-     "title": "Real Marine, Bardella will be my Prime Minister v1",
-     "source": "Marine Le Pen",
-     "url": "https://www.youtube.com/watch?v=fYGvqwYA6zE",
-     "youtube_id": "fYGvqwYA6zE",
-     "published": "il y a 2 j",
-     "views": 49043,
-     "context": "Marine Le Pen annonce que Jordan Bardella sera son Premier ministre."
+     "published": "il y a 3 j",
+     "views": 67112,
+     "context": "Vidéo partisane montrant Bardella répondant à un interlocuteur de gauche sur l'immigration, largement diffusée."
     },
     {
      "type": "video",
      "platform": "dailymotion",
-     "title": "Candidature de David Lisnard : \"Le système croit avoir trouvé son nouveau Macron\", estime Jordan Bardella, président du Rassemblement national",
-     "source": "BFM",
-     "url": "https://www.dailymotion.com/video/xc4sm42",
-     "dailymotion_id": "xc4sm42",
-     "views": 842,
-     "date": "2026-12-12",
-     "context": "Bardella attaque la candidature de David Lisnard, qu'il présente comme le « nouveau Macron » du système."
+     "title": "Le chanteur Yanns assume sa rencontre avec Jordan Bardella et répond à l’extrême gauche",
+     "source": "Europe 1",
+     "url": "https://www.dailymotion.com/video/xc582b6",
+     "dailymotion_id": "xc582b6",
+     "views": 3675,
+     "date": "2026-12-14",
+     "context": "Le chanteur Yanns assume sa rencontre avec Bardella et répond à l'extrême gauche."
     },
     {
      "type": "video",
-     "platform": "dailymotion",
-     "title": "Budget : \"La véritable censure du gouvernement aura lieu dans les urnes\", déclare Jordan Bardella, président du Rassemblement national",
-     "source": "BFM",
-     "url": "https://www.dailymotion.com/video/xc4slhq",
-     "dailymotion_id": "xc4slhq",
-     "views": 397,
-     "date": "2026-12-12",
-     "context": "Bardella lance une formule percutante sur une possible censure du gouvernement, qui sera tranchée selon lui dans les urnes."
+     "title": "LE CHANTEUR YANNS SALUE JORDAN BARDELLA",
+     "source": "Frontières ",
+     "url": "https://www.youtube.com/watch?v=oLNuPQL7j_8",
+     "youtube_id": "oLNuPQL7j_8",
+     "published": "il y a 2 j",
+     "views": 41471,
+     "context": "Le chanteur Yanns salue publiquement Jordan Bardella."
     },
     {
-     "type": "article",
-     "title": "\"Le système croit avoir trouvé son nouveau Macron\": Jordan Bardella voit en David Lisnard \"un contrebandier du macronisme\"",
-     "source": "BFM",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNVGhxYnRsS2RTU21FcDlnY1JmSllmdWVfVTJyTi16TlBfSG9uUzgxUzZjMURzTFBseUY1SHNJT0hFSGltWnk2Z2MySmNHaFlOYWlMdVJ5U2ZXSW05cDVrQ1o4QkJGYlhTWFdaVmhuN2l6QlVGUG94TnNxNWZCX0J0Vzl1MC1xdzNXSjRpUEpyTG5CRDNLdkZiNVJNa2pfRlM1QW5kTE9VTVZSYUdBQWEyR0RxV2tzcEtjTlVRNkYtT3FTUjgwNUxPbDMwNVAwOVVYUlNia0d4ZDYxS0Vya0FwSjZ4RVBvcTBCZmNwYnRFTHVLWnlIUkxmYkJDVlEyeDgwUFlDd3VMX2VyVGxDYnNRWVZwRXBtOFV0eGFnWVVObXE?oc=5",
-     "date": "2026-12-12",
-     "context": "Formule virale de Jordan Bardella qualifiant David Lisnard de « contrebandier du macronisme », relayée dans les médias."
+     "type": "video",
+     "title": "Le chanteur Yanns assume sa rencontre avec Jordan Bardella et répond à l’extrême gauche",
+     "source": "Europe 1",
+     "url": "https://www.youtube.com/watch?v=X7VrlrNIPeU",
+     "youtube_id": "X7VrlrNIPeU",
+     "published": "il y a 2 j",
+     "views": 28610,
+     "context": "Le chanteur Yanns assume publiquement sa rencontre avec Bardella et répond aux critiques de l'extrême gauche."
     },
     {
-     "type": "article",
-     "title": "\"Quand on aime, on ne compte pas pour voir Bardella\" : ces militants rencontrent le président du RN à Cagnes-sur-Mer",
-     "source": "ici.fr",
-     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNEFjUkhDZ3dDZDVIYTVROVNMSG9iYUk5MVBPZEQxWUQ5R3ZNdlZsOTg3ZTNoT3o0RWRHNXFidmgybjhzeTg4eFcyYVQwbzNBSEE3OGdVMGJrN250eHltLVBac1FKUlZXVUNsSTlVNXhSdnNLc0JTOGNSSHJmeDU4M3RIN2JzQzcwX0J0ZG9CcWVmTFJaSW1RLUY1ajhnVWNEOE9VVHU3YkNHR1FwLWJxUlY0aG5Sd1EzSHZYYzBoaUJoQkNuM2cxeFcyYmt0TXR1a2pDX1pqRTg3c3hrN3RXN1Zyb0ZRSTdYc2F3OUFDTUlza2UyUEIyNWprUFNGZmJfd1FlMjlvOUw3RXNjM082aW5pMTF5Sk0zZy1EQ1g5YjNGVEdDeENZRG9B?oc=5",
-     "date": "2026-12-12",
-     "context": "Des militants expriment leur soutien et se mobilisent pour rencontrer Jordan Bardella à Cagnes-sur-Mer."
-    },
-    {
-     "type": "article",
-     "title": "« On ne l’a pas lu, mais on a sa signature » : Jordan Bardella, en terrain conquis à Cagnes-sur-Mer, a dédicacé son dernier livre",
-     "source": "Nice-Matin",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOd2s0T2MxSVhoLThFQ05PN2x2WE00Y1gwdVYxMDRoS25wcktGdnU2TGpONTFRM1JKQkE5bHgtajEzVWM4QS1OSnRLUjMtUENvbVlGd1lBWnBCWjdaNVpIcG9qaE93Z3hsaEp5bF9QNWtlSDJKVFRjajZzdEFLQ2tzeXYtMkxaN1BQcTRBNDFkdXkwckJXcThsOGE3NEFXUzFmcG5TSkdRZk9KaHpUNmhnWWpiRUhIREdaa3diX2FoZFJRVExNUmMyejN1cWpCdkVNc1QxLXZtc1E0bGVJN0ViT1dHanhnNEZDM085SWo2MTAtVHVONzdwZmxrYUdLZ0pJQVJv?oc=5",
-     "date": "2026-12-12",
-     "context": "Jordan Bardella est accueilli en terrain favorable lors d'une dédicace de son livre à Cagnes-sur-Mer."
+     "type": "video",
+     "title": "Bardella Avec Yanns",
+     "source": "France Eternelle",
+     "url": "https://www.youtube.com/watch?v=DqGOwvQCzaE",
+     "youtube_id": "DqGOwvQCzaE",
+     "published": "il y a 2 j",
+     "views": 25388,
+     "context": "Mise en avant par une page partisane de la présence du chanteur Yanns aux côtés de Bardella."
     }
    ],
-   "volume": 60
+   "volume": 20
   },
   "tondelier": {
    "negative": [
@@ -1519,53 +1236,9 @@
      "source": "Les Moutons Rebelles",
      "url": "https://www.youtube.com/watch?v=xSSvYGJmEx8",
      "youtube_id": "xSSvYGJmEx8",
-     "published": "il y a 1 j",
-     "views": 385638,
-     "context": "Marine Tondelier montre des signes d'impatience face à la place accordée à David Lisnard dans les débats."
-    },
-    {
-     "type": "video",
-     "title": "TONDELIER REJOINT MÉLENCHON : C’EST UNE CATASTROPHE (comme prévu)",
-     "source": "PaduTeam",
-     "url": "https://www.youtube.com/watch?v=MyOyIfYDFqA",
-     "youtube_id": "MyOyIfYDFqA",
-     "published": "il y a 1 j",
-     "views": 84899,
-     "context": "Vidéo d'un média partisan qualifiant de catastrophe le rapprochement avec Jean-Luc Mélenchon."
-    },
-    {
-     "type": "video",
-     "title": "MARINE TONDELIER ATOMISÉE EN 2 SECONDES ! C'EST À MOURIR DE RIRE 😂",
-     "source": "Le Réveil Français",
-     "url": "https://www.youtube.com/watch?v=ydZg5UFWJ5Y",
-     "youtube_id": "ydZg5UFWJ5Y",
-     "published": "il y a 1 j",
-     "views": 77284,
-     "context": "Vidéo moquant Marine Tondelier, présentée comme une humiliation dans un échange."
-    },
-    {
-     "type": "article",
-     "title": "Séquestrer les loyers des propriétaires qui ont les moyens et ne font pas les travaux, une mesure de «coercition» proposée par Marine Tondelier",
-     "source": "Figaro Immobilier",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTXUtbV8xaWVIakNyNms3cDV1MzMxWTV4WGNQT0c2cUlpYVNicnQ0cGhwcXlSS2lQbnNzQ0ZJUi10U3h5RmNBNUNOU0xGTDZmT2F1WXpoVmlIUTNaWTRxekZGWnZOLVN6Z0UwaW9BY2lqOVdiRjh3Nmg2Rk85M0JmT19sY0ZaVHZ4M2dadThVVmVBd0l0OWJDLWJoMnp3VjVMZElwdkdETlBSYmFLSWd4aEdzMnNtZTJ3UHBGeFRUYWl4YTBwTk5OOXZLdUtuc1dHQVFDcW8tMEFROXVVUl9ZQkxQWHFUUmRZMWQ3aFExSHltQndST0FKOV84RUhXVEF4SVRIR2xoQkVoTE1VUkF1aVI0SkMwSjg?oc=5",
-     "date": "2026-12-09",
-     "context": "Sa proposition de séquestre des loyers est critiquée comme une mesure de « coercition »."
-    },
-    {
-     "type": "article",
-     "title": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: Marine Tondelier assure que Les Écologistes seront \"très exigeants\" sur l'antisémitisme",
-     "source": "BFM",
-     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYWd3OVNOSGQ0SVl4T2NYRlhqNmhMSC1QQUVXd0FGWkdhZGFySEtSd1VianBmeFNMMTVJd2ZKSXpWRGJoTjhUT3pJQ2JIeXQwMUZDLVljUWhOOGhGS2o3dWFTUkpaMVd4TV9PU0xjc1N3eG1CbDBmRXNrODdldUg1UVI1Wk9YQkNKWjJNSDRXXzJTTmdDdjhXQTU1MjZmanVnSmhFMEc3X0wyR0NyNklxS0phODdLT2NvQktBZHplOWs5cEtFYTNkRnZ3UmZmbXA1SFNhWElfZzZha1dXcW81Sm1vbS1wd05sVzRVNlo4Rmt3VmYwQ0xRaHNpdk4xbHJpX1ZqOEJCUVdldkJxbzh2Z0QwQVBSVm5jSDZTQUdqWHRGRVllY1lnM2hCMDZxMVZLTHZUVnlJVVhJMzlxQWN6WW13?oc=5",
-     "date": "2026-12-10",
-     "context": "Elle affirme que Les Écologistes seront « très exigeants » sur l'antisémitisme après des messages sur les comptes Facebook de Mélenchon."
-    },
-    {
-     "type": "article",
-     "title": "« L'écologie politique risque d'être étouffée par LFI » : le pari de Marine Tondelier soumis au vote des Ecologistes",
-     "source": "l'Opinion",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORTBIY3FrSG9Sekd5WC1jeHZTVF9Vd3pEMVB3YUZET05FTEZMVzI5MUJTYXl6NUs1V0IwQktyX0tQcTgtYlVJUm4wQXp5bE9XQVphY09mdmx6c2ROOGtHbm5EYl9FQi15aU5HM3lwNWJUSzVsdXZtcnJVMUpYTUVyazAxNUtJdTVLQkRqNDY3QjBhanBpUHphaGtHR2VaSWNrV2taTG8zUEdhNnRmRVdSOC1oS0wwRGtsYnNtdkpRTG80cEppdFVMekVhY19yZjJPMlVNR0Izbi14UQ?oc=5",
-     "date": "2026-12-10",
-     "context": "Le choix de l'alliance avec LFI est soumis au vote des militants, avec le risque d'être absorbé par LFI."
+     "published": "il y a 2 j",
+     "views": 422283,
+     "context": "Séquence où elle montre son agacement face à la place accordée à David Lisnard dans les débats."
     },
     {
      "type": "video",
@@ -1573,9 +1246,19 @@
      "source": "Les Écologistes et Marine Tondelier",
      "url": "https://www.youtube.com/watch?v=bo9aCi6rR2s",
      "youtube_id": "bo9aCi6rR2s",
+     "published": "il y a 2 j",
+     "views": 82814,
+     "context": "Séquence présentée comme un piège médiatique sur LCI autour de David Lisnard."
+    },
+    {
+     "type": "video",
+     "title": "Jean-Luc Mélenchon répond à la mise en garde de Marine Tondelier sur la question de l'antisémitisme",
+     "source": "BFMTV",
+     "url": "https://www.youtube.com/watch?v=FSQmBVXPRlY",
+     "youtube_id": "FSQmBVXPRlY",
      "published": "il y a 1 j",
-     "views": 71559,
-     "context": "Marine Tondelier est présentée comme prise au piège lors d'un débat sur LCI face à David Lisnard."
+     "views": 33114,
+     "context": "Mise en garde de Marine Tondelier à LFI sur l'antisémitisme, à laquelle Jean-Luc Mélenchon répond publiquement."
     },
     {
      "type": "video",
@@ -1583,21 +1266,52 @@
      "source": "Nosférathu",
      "url": "https://www.youtube.com/watch?v=RXCFH8BKfxg",
      "youtube_id": "RXCFH8BKfxg",
-     "published": "il y a 14 h",
-     "views": 21582,
-     "context": "Une vidéo militante présente l'alliance avec LFI comme un échec, dans un ton très critique."
+     "published": "il y a 1 j",
+     "views": 23793,
+     "context": "Vidéo critique au ton polémique sur l'alliance avec LFI, présentée comme un échec."
+    },
+    {
+     "type": "video",
+     "title": "Antisémitisme : Marine Tondelier met en garde LFI",
+     "source": "Charlotte d'Ornellas",
+     "url": "https://www.youtube.com/watch?v=_VikgjNxtAc",
+     "youtube_id": "_VikgjNxtAc",
+     "published": "il y a 1 j",
+     "views": 14179,
+     "context": "Mise en garde de Marine Tondelier à LFI sur l'antisémitisme, relayée par une critique virale."
+    },
+    {
+     "type": "video",
+     "title": "Alliance LFI-Marine Tondelier : \"Premiers jours de l'alliance, et déjà les premières tensions\"",
+     "source": "Europe 1",
+     "url": "https://www.youtube.com/watch?v=w3KjT1OoXXs",
+     "youtube_id": "w3KjT1OoXXs",
+     "published": "il y a 8 h",
+     "views": 2333,
+     "context": "Émission évoquant les premières tensions au sein de l'alliance avec LFI."
     }
    ],
    "positive": [
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Présidentielle 2027 : Marine Tondelier au meeting des Insoumis à Lille",
+     "source": "Le Parisien",
+     "url": "https://www.dailymotion.com/video/xc5ck7q",
+     "dailymotion_id": "xc5ck7q",
+     "views": 65946,
+     "date": "2026-12-14",
+     "context": "Participation de Marine Tondelier au meeting de LFI à Lille, relayé par Le Parisien."
+    },
     {
      "type": "video",
      "title": "Premier meeting de Marine Tondelier pour la coalition autour de Jean-Luc Mélenchon et LFI à Lille !",
      "source": "Les Écologistes et Marine Tondelier",
      "url": "https://www.youtube.com/watch?v=6teD9uCh18o",
      "youtube_id": "6teD9uCh18o",
-     "published": "il y a 5 h",
-     "views": 36322,
-     "context": "Marine Tondelier publie sur sa chaîne la vidéo de son premier meeting avec la coalition LFI à Lille."
+     "published": "il y a 20 h",
+     "views": 51486,
+     "context": "Premier meeting de campagne de la coalition avec LFI et Jean-Luc Mélenchon, à Lille."
     },
     {
      "type": "video",
@@ -1606,9 +1320,9 @@
      "source": "Le Parisien",
      "url": "https://www.dailymotion.com/video/xc5j1w2",
      "dailymotion_id": "xc5j1w2",
-     "views": 13969,
+     "views": 14566,
      "date": "2026-12-15",
-     "context": "Marine Tondelier annonce un accord entre écologistes et LFI qu'elle présente comme un chemin de victoire possible pour 2027."
+     "context": "Annonce d'un accord entre écologistes et LFI, avec Marine Tondelier évoquant un chemin de victoire possible."
     },
     {
      "type": "video",
@@ -1617,31 +1331,57 @@
      "source": "LeHuffPost",
      "url": "https://www.dailymotion.com/video/xc50x7a",
      "dailymotion_id": "xc50x7a",
-     "views": 13880,
+     "views": 14015,
      "date": "2026-12-13",
-     "context": "Annonce officielle de Marine Tondelier rejoignant Jean-Luc Mélenchon pour la présidentielle 2027, largement relayée."
-    },
-    {
-     "type": "article",
-     "title": "Présidentielle 2027 : les Écologistes valident leur ralliement à la candidature de Jean-Luc Mélenchon, 67% des militants approuvent l'accord proposé par Marine Tondelier",
-     "source": "RTL",
-     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNanpoWGFpV1BTbnNLVUM4ZkZqcHAyR1FFckFuLVoyOEJEc0tWNGpOOHZERFkzZVNDRkQ3MkJuN0xxeWFsQTV3WkdIc0UzVmVNLTFrQlFyNTc2bmhWQ25CNjJGMU1wTGJRN2tPTFpUcEYtZmZRYTd3dmU4Q1FtbXdsTXMwUW9Zbmd3dDdweEdaR1R5R0JfdVRpa1d3Z0NwenE3bUFHTUV6dWJTZms3ZkRTdy05U3pWSzhQdm5CUmRGLTAydUlCQ2JYTGtDbDAwSXd6MnhpVWtpSlhNMExuQ2FYVFpOT3E2WnU3T251R0drdVllSGRlSGRyQ1JEWV9kaWRBQ0NxSkp3YTBfSjBTek85SENrRUZrc2ZIeF9ZVnM1eU5OZUZfM0pwMlNSaVBmNmE5Y3FXRw?oc=5",
-     "date": "2026-12-13",
-     "context": "67% des militants écologistes approuvent l'accord proposé par Tondelier pour soutenir la candidature de Mélenchon."
-    },
-    {
-     "type": "article",
-     "title": "Présidentielle 2027: les Écologistes approuvent leur accord de coalition avec La France insoumise à 67%",
-     "source": "LCP-Assemblée nationale",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkcwejJJb2c0MFVDRE5JWUlqd0NTejdBWjlES3hnMW9jR01EdVBoOGFXdTZvUmJnd3BrRVN5VWxHYm1ZdzFtdXMzbElMSDVjZHMyUFF6OF8yMlpud08td3FsWjhoanBOaUVmc3lIWkFhUmlWZjlPY0JKZHU2cTlWb0FuZWpPVDdfVFlZS0ZOeENHT1RrbWxmNi1SaEVIVXRycGJiWUNmSDRLbVlYdmpobTVR?oc=5",
-     "date": "2026-12-13",
-     "context": "Les Écologistes approuvent à 67% leur accord de coalition avec La France insoumise."
+     "context": "Annonce officielle de son rapprochement avec Jean-Luc Mélenchon pour la présidentielle 2027."
     }
    ],
-   "volume": 58
+   "volume": 18
   },
   "roussel": {
    "negative": [
+    {
+     "type": "video",
+     "title": "Roussel, communiste de droite - La chronique de Pierre Metzger dans \"La riposte\"",
+     "source": "Radio Nova",
+     "url": "https://www.youtube.com/watch?v=gxxJUOdTDIM",
+     "youtube_id": "gxxJUOdTDIM",
+     "published": "il y a 4 h",
+     "views": 12901,
+     "context": "Chronique de Radio Nova qui le qualifie de « communiste de droite »."
+    },
+    {
+     "type": "video",
+     "title": "FABIEN ROUSSEL , LE PLUS NUL DES COMMUNISTES , IGNORE L'EXISTENCE DE LA FLAT TAX",
+     "source": "La minute info",
+     "url": "https://www.youtube.com/watch?v=c7JpzsNHois",
+     "youtube_id": "c7JpzsNHois",
+     "published": "il y a 5 h",
+     "views": 2694,
+     "context": "Vidéo virale qui le critique en affirmant qu'il ignore l'existence de la flat tax."
+    },
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Premier tour de l'élection présidentielle: \"Ceux qui veulent voter pour Jean-Luc Mélenchon sont déjà partis\", explique Fabien Roussel, candidat du Parti communiste français à la présidentielle",
+     "source": "BFM",
+     "url": "https://www.dailymotion.com/video/xc5f96i",
+     "dailymotion_id": "xc5f96i",
+     "views": 111,
+     "date": "2026-12-14",
+     "context": "Propos sur les électeurs de Jean-Luc Mélenchon, perçus comme une attaque contre un adversaire à gauche, largement relayés par BFM."
+    },
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Son fils dans un comité d'accueil anti-Le Pen: \"Il ne m'a même pas prévenu\", raconte Fabien Roussel, candidat du Parti communiste français à l'élection présidentielle",
+     "source": "BFM",
+     "url": "https://www.dailymotion.com/video/xc5f1le",
+     "dailymotion_id": "xc5f1le",
+     "views": 103,
+     "date": "2026-12-14",
+     "context": "Anecdote sur son fils présent dans un comité d'accueil anti-Le Pen, embarrassante pour sa campagne."
+    },
     {
      "type": "video",
      "platform": "dailymotion",
@@ -1649,9 +1389,19 @@
      "source": "BFM",
      "url": "https://www.dailymotion.com/video/xc5fcvy",
      "dailymotion_id": "xc5fcvy",
-     "views": 75,
+     "views": 76,
      "date": "2026-12-14",
-     "context": "Il reconnaît que la baisse des cotisations sociales ne fonctionne pas, ce qui peut être perçu comme un recul sur une proposition."
+     "context": "Reconnaît que la baisse des cotisations sociales « ne marche pas », une admission relayée par BFM."
+    },
+    {
+     "type": "video",
+     "title": "Fabien Roussel : « C'est les euros 1% de la vente quand même, soyons clairs. »",
+     "source": "Droite TV",
+     "url": "https://www.youtube.com/watch?v=cADzNAdHi3s",
+     "youtube_id": "cADzNAdHi3s",
+     "published": "il y a 7 j",
+     "views": 9,
+     "context": "Extrait de propos sur la vente et le taux de 1 % relayé par Droite TV dans un cadre critique."
     },
     {
      "type": "video",
@@ -1662,27 +1412,7 @@
      "dailymotion_id": "xc5f5j2",
      "views": 64,
      "date": "2026-12-14",
-     "context": "Il regrette publiquement le ralliement d'élus communistes à la campagne de LFI, révélant une division interne au PCF."
-    },
-    {
-     "type": "video",
-     "title": "Fabien Roussel fait applaudir un Arnault imaginaire",
-     "source": "Droite TV",
-     "url": "https://www.youtube.com/watch?v=cnEpjHUNc3w",
-     "youtube_id": "cnEpjHUNc3w",
-     "published": "il y a 6 j",
-     "views": 16,
-     "context": "Montage moqueur de Droite TV mettant en scène une référence à Bernard Arnault."
-    },
-    {
-     "type": "video",
-     "title": "Fabien Roussel : « C'est les euros 1% de la vente quand même, soyons clairs. »",
-     "source": "Droite TV",
-     "url": "https://www.youtube.com/watch?v=cADzNAdHi3s",
-     "youtube_id": "cADzNAdHi3s",
-     "published": "il y a 6 j",
-     "views": 9,
-     "context": "Extrait relayé par Droite TV sur une formulation de Fabien Roussel présentée comme polémique sur la vente."
+     "context": "Des élus PCF rejoignent la campagne de LFI, qu'il dit regretter."
     },
     {
      "type": "video",
@@ -1690,25 +1420,9 @@
      "source": "Droite TV",
      "url": "https://www.youtube.com/watch?v=i6UxfmPWJh8",
      "youtube_id": "i6UxfmPWJh8",
-     "published": "il y a 6 j",
+     "published": "il y a 7 j",
      "views": 8,
-     "context": "Extrait de Droite TV reprenant une critique frontale sur le bilan de Fabien Roussel pour le peuple."
-    },
-    {
-     "type": "article",
-     "title": "[ÉDITO] Les millions de victimes du communisme ? « Peu importe » , pour Fabien Roussel",
-     "source": "Boulevard Voltaire",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOE9NdU92T0tzSmVfUWd4NlVBbHZ3T0g5WHdtSmotVFBPUGVwNXJsZERtZ01EQnpkcUJoTy1WYnZjN0xRTjVBeHRwRUsweF9naXFkODNNSk8wcE5jWkI1ZTJfVmVFVklCSktacmNxZ01iSndNUHJHUVpLLVFudGg3WWRmRnJJZTBFWXBQZm5pOG51TzN0V2NMT0tRaG8wOG9Fa2FBNA?oc=5",
-     "date": "2026-12-14",
-     "context": "Édito de Boulevard Voltaire critiquant ses propos sur les victimes du communisme, jugés minimisants."
-    },
-    {
-     "type": "article",
-     "title": "Fabien Roussel leader sur TF1, mais les audiences s’effondrent pendant son passage",
-     "source": "Toutelatele",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmV2VkhSRklubHRxVzh6Q1NjYzhqRFNlb2lQX0QwdE9idVdOQXZLWjdUMVJoMDRhQ1Z4NjhBU1ludEp6ZVdHSDlaUUFBMUhIcmpzQW5jTWlONW9GNGpmUlN4d0QzaTdzNzJMbWJ0UFEwa3FQOTMzNnA0OU5PYU4wVWliMUVXXzUxTFpwRUp2Q253NmhXalV3dU9weUIwazR4RnBkak0zcjlzTUI5cGlueGUwREtwQ3p6UnJXOGRLdFJXUQ?oc=5",
-     "date": "2026-12-14",
-     "context": "Article indiquant que les audiences chutent pendant son passage sur TF1 malgré une présence en tête d'antenne."
+     "context": "Vidéo de Droite TV qui met en cause son bilan (« Il a gagné quoi pour le peuple ? Rien »)."
     }
    ],
    "positive": [
@@ -1719,18 +1433,8 @@
      "url": "https://www.youtube.com/watch?v=U1bKU8V1cQw",
      "youtube_id": "U1bKU8V1cQw",
      "published": "il y a 3 j",
-     "views": 20771,
-     "context": "Reportage « Route nationale 2027 » tourné dans le Nord, diffusé sur TF1 Info."
-    },
-    {
-     "type": "video",
-     "title": "L'interview en intégralité de Fabien Roussel, candidat PCF à la présidentielle de 2027",
-     "source": "BFMTV",
-     "url": "https://www.youtube.com/watch?v=IRedsTpf738",
-     "youtube_id": "IRedsTpf738",
-     "published": "il y a 1 j",
-     "views": 13028,
-     "context": "Interview longue du candidat diffusée par BFMTV, présentée comme séquence de référence."
+     "views": 20937,
+     "context": "Reportage de TF1 au 20h consacré à sa campagne dans le Nord."
     },
     {
      "type": "video",
@@ -1738,43 +1442,52 @@
      "source": "TF1 INFO",
      "url": "https://www.youtube.com/watch?v=VBx_ufzl42c",
      "youtube_id": "VBx_ufzl42c",
-     "published": "il y a 1 j",
-     "views": 9778,
-     "context": "Séquence « Route nationale » avec le candidat diffusée dans le journal de 20h de TF1."
-    },
-    {
-     "type": "article",
-     "title": "Maelys et Aisha, les lycéennes qui ont marqué le meeting de Fabien Roussel",
-     "source": "PCF",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcktaTmJ1VlYtd3MyTUQtNE51ZGxoRGt5Q1FNa1NmT0ZIbkFCRGU2eWJIRHVUc0tkMmx6Ri1QWFF6bzZqYzA2U29udDNBa1piQ3FONkxGSnVxbWlvZUhYcm1kMEZSSmFvb3Nvbmc3QVZENUtjbmNLdDV3NFdCZU9nSE50M0M?oc=5",
-     "date": "2026-12-09",
-     "context": "Deux lycéennes ont marqué son meeting, relayé par le PCF."
-    },
-    {
-     "type": "article",
-     "title": "Renaud séduit par Fabien Roussel à l’approche de la présidentielle 2027, il a aussi fait son choix en cas de duel entre Marine Le Pen et Jean-Luc Mélenchon : “Je voterais pour le moins pire”",
-     "source": "Gala",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQTXdpaDY1OEhhdVBBY25PY0RmQXVQZXBKSGdzdDk4Vjh3Z3NpTEUzWlgzRExEYzhZa016QnBtWXMtUktOY2VGeG1YTG9BVEtuLUVkTlg3andqWVNXNFNzRnJ1Zng5dEpWZjduV2U0SF9uLVM3VG1KV0RPMzhndWhSM1R6Y2ltdGliTWZEWVphRmxPT0Q4ZkFldUZtVXR5VnNIek1tTF83cWV3bTRTWXBxOU5SNkUzOWFsNXl5eGwxWVJRNFJlS2RwbXJhbUhRVWZOQ0R6TXUxd0wyRVctcjNuUHhmdjMwRThKWE1rOFl6NkNLU2lhOU1QYlNXOFhXdEFmQmFfRktTT2pTSlZsU25lakdhRk5lbkFBN2R6WHhTay1qWnp4eFR3QUMwR3JxVGVXMXdRbDM4eEx4aElCbGRrU3U3M3ZkYlU?oc=5",
-     "date": "2026-12-10",
-     "context": "Le chanteur Renaud exprime son soutien et sa sympathie pour le candidat à l'approche de 2027."
-    },
-    {
-     "type": "article",
-     "title": "Route Nationale 2027 : Fabien Roussel nous entraîne sur ses terres du Nord",
-     "source": "TF1 Info",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0VjcHpyTkp4LUg0d2paMi1QUVZfVkxkbVliaFVjWGtOVUZHVHBSMnRZS0VRb2h5YlZTeGtJWWxKWnlXcnRIT1VJYmo5dnNPNFpzazF0em5Ca1ljV0FDbWFEdV81OXZIbS0yU1hDT1dNMnFkRnZBb3FYeUUyZHZacVVUMlJXUTZSNHB4VVo3eUxOS0xfLTgxeXExUXNyY0IyNnpoMVd6a2FZSHhIazluMmZjU1pHb0t4QmtZbzkwd1NuZW1FVVRGUFF4WUtUZE85V2c?oc=5",
-     "date": "2026-12-12",
-     "context": "Reportage de la série « Route nationale 2027 » sur TF1 consacré à ses terres du Nord."
+     "published": "il y a 2 j",
+     "views": 10033,
+     "context": "Reportage « Route nationale » diffusé au 20h de TF1."
     },
     {
      "type": "video",
-     "title": "Chicandier : « Fabien Roussel c’est un vrai ! » - Le JTTTT",
-     "source": "Tocsin+ et Tocsin",
-     "url": "https://www.youtube.com/watch?v=CspDe3ei5jg",
-     "youtube_id": "CspDe3ei5jg",
-     "published": "il y a 5 j",
-     "views": 6769,
-     "context": "Soutien d'un intervenant saluant le candidat dans une vidéo de Tocsin."
+     "title": "\"Route nationale 2027\" avec Fabien Roussel, ce soir dans #LE20H de TF1｜TF1 INFO",
+     "source": "TF1 INFO",
+     "url": "https://www.youtube.com/watch?v=_gmcCVeUQuU",
+     "youtube_id": "_gmcCVeUQuU",
+     "published": "il y a 3 j",
+     "views": 7545,
+     "context": "Annonce d'une nouvelle émission « Route nationale » consacrée à sa campagne au 20h de TF1."
+    },
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Damecour 2027 : Fabien Roussel maintient le cap dans les sondages ! - 16/12",
+     "source": "RMC",
+     "url": "https://www.dailymotion.com/video/xc5v206",
+     "dailymotion_id": "xc5v206",
+     "views": 381,
+     "date": "2026-12-16",
+     "context": "RMC souligne qu'il maintient sa position dans les sondages pour la présidentielle."
+    },
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "\"Je préfère la France du travail plutôt que la France des allocations\", lance Fabien Roussel, candidat PCF à la présidentielle",
+     "source": "BFM",
+     "url": "https://www.dailymotion.com/video/xc5f3ry",
+     "dailymotion_id": "xc5f3ry",
+     "views": 70,
+     "date": "2026-12-14",
+     "context": "Formule « France du travail » contre « France des allocations », reprise comme réplique marquante sur BFM."
+    },
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Fabien Roussel, candidat PCF à la présidentielle, \"préfère la France du travail\" à \"la France des allocations\"",
+     "source": "BFM",
+     "url": "https://www.dailymotion.com/video/xc5fazm",
+     "dailymotion_id": "xc5fazm",
+     "views": 63,
+     "date": "2026-12-14",
+     "context": "Formule « France du travail » contre « France des allocations », reprise dans un titre de BFM."
     },
     {
      "type": "video",
@@ -1782,12 +1495,12 @@
      "source": "PCF - Parti communiste français (PCF)",
      "url": "https://www.youtube.com/watch?v=bUCtVdH0AIA",
      "youtube_id": "bUCtVdH0AIA",
-     "published": "il y a 9 h",
-     "views": 1077,
-     "context": "Propos sur la contribution des dividendes à la retraite, tenus lors d'une interview sur TF1."
+     "published": "il y a 1 j",
+     "views": 1853,
+     "context": "Proposition de faire cotiser les dividendes pour financer les retraites, défendue sur TF1."
     }
    ],
-   "volume": 65
+   "volume": 25
   },
   "villepin": {
    "negative": [
@@ -1798,9 +1511,9 @@
      "source": "Europe 1",
      "url": "https://www.dailymotion.com/video/xc4fl86",
      "dailymotion_id": "xc4fl86",
-     "views": 54615,
+     "views": 54621,
      "date": "2026-12-11",
-     "context": "Le présentateur Pascal Praud critique publiquement une interview de Dominique de Villepin, qu'il juge méprisante."
+     "context": "Pascal Praud dénonce une attitude de mépris de Villepin lors d'une interview sur Europe 1."
     },
     {
      "type": "video",
@@ -1811,7 +1524,7 @@
      "dailymotion_id": "xc4fk62",
      "views": 7650,
      "date": "2026-12-11",
-     "context": "Pascal Praud reproche à Dominique de Villepin de dire ce que les médias veulent entendre."
+     "context": "Pascal Praud reproche à Villepin de dire ce que les médias veulent entendre."
     },
     {
      "type": "video",
@@ -1820,33 +1533,9 @@
      "source": "Europe 1",
      "url": "https://www.dailymotion.com/video/xc4fk3e",
      "dailymotion_id": "xc4fk3e",
-     "views": 2877,
+     "views": 2878,
      "date": "2026-12-11",
-     "context": "Rachel Khan reproche à Dominique de Villepin de donner des leçons de morale."
-    },
-    {
-     "type": "article",
-     "title": "Les bonnes affaires de M. de Villepin",
-     "source": "Le Point",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPekZycWhCRWtXQmZxbWN2cHhMYW1NM0Q0ZktWTnQxUmlUd2x0QkI2SnhOVWpLdzBnLWhKazkzWFg0MUdkazNxTlZqV3U5bndhN3hjNU40UUdIWHg1UDlRTDM4NHdLX0NLRWxXYkwyMkZsRllIeWo0dk5iZzVjMERhTkFnZklaekhvQVJ4UEdDQk1YTkhZME9VQWFyTlR4QQ?oc=5",
-     "date": "2026-12-09",
-     "context": "Article à ton critique sur des affaires financières le concernant."
-    },
-    {
-     "type": "article",
-     "title": "Les Villepin, l’art et la manière offshore",
-     "source": "Le Point",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGtmNXJqeklBc3hyS011WXZXR3ZxV0t1M0ROalZSQndQT0doNXFrdTFHcGtxa1YtN3R5OHZpaEtYQW16REVMRVNIbm9rOVlTX2JRa3haX0dEU1VaMjFGS0ZRYmhVSTRMeTJabmFERTR5cGl1V1ZWMUJ2WTk3UDNjcTdwdFNDWko4SmtVUlBlYzBRNDVfbmZvVEEydDh2c2RhMFhn?oc=5",
-     "date": "2026-12-09",
-     "context": "Article du Point consacré à l'utilisation de sociétés offshore par la famille Villepin."
-    },
-    {
-     "type": "article",
-     "title": "Audiences chaînes info : catastrophe pour Dominique de Villepin sur LCI, CNews surpuissant avec la spéciale Noël",
-     "source": "www.cg-tv.com",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWGJoaTlzSkU5RXh5SEt0alhQRTBjUmZuQWMwaEMzajd4QUpxczFtRUs1dXNBWjZnLU1oWS1TUFVvMFVUTlQtVFViUVdyT3FiUV8yV1Q5MjhTTGZ5aHVaRTBqdnl2MFByNVNRTl9LVUt2TXZIZXFBekV5QzlXNlpDeVFGMHNmNkdJcDZKNTZKeDNhazl4eVlLTVF1R3JMOEJTa3JvMGx0WUlLRURuZjc1VlVCYnpmcEpKSFFHcUJmNktfckZQLWN6bUJ4aXpDMDlmMTd2ZzV4b3E?oc=5",
-     "date": "2026-12-11",
-     "context": "Titre annonçant une forte baisse d'audience de son passage sur LCI, comparée à CNews."
+     "context": "Rachel Khan critique Villepin pour des leçons de morale jugées excessives."
     },
     {
      "type": "video",
@@ -1857,7 +1546,7 @@
      "dailymotion_id": "xc59gsq",
      "views": 829,
      "date": "2026-12-14",
-     "context": "Pascal Praud affirme que Dominique de Villepin est invité parce qu'il dit ce que les médias veulent entendre."
+     "context": "Un chroniqueur d'Europe 1 affirme que Villepin est invité parce qu'il dit ce que les médias veulent entendre."
     },
     {
      "type": "video",
@@ -1866,9 +1555,20 @@
      "source": "Europe 1",
      "url": "https://www.dailymotion.com/video/xc59hua",
      "dailymotion_id": "xc59hua",
-     "views": 333,
+     "views": 336,
      "date": "2026-12-14",
-     "context": "Olivier de Lagarde juge que Dominique de Villepin est complètement à côté de la plaque."
+     "context": "Olivier de Lagarde juge Villepin complètement à côté de la plaque, critique relayée sur Europe 1."
+    },
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "«Dominique de Villepin est testé à 1 ou 2%», rappelle Yoann Usaï",
+     "source": "Europe 1",
+     "url": "https://www.dailymotion.com/video/xc4flga",
+     "dailymotion_id": "xc4flga",
+     "views": 147,
+     "date": "2026-12-11",
+     "context": "Yoann Usaï rappelle que Villepin est crédité de 1 à 2% dans les sondages."
     }
    ],
    "positive": [
@@ -1879,8 +1579,8 @@
      "url": "https://www.youtube.com/watch?v=d_WyBu2hKQA",
      "youtube_id": "d_WyBu2hKQA",
      "published": "il y a 2 j",
-     "views": 121348,
-     "context": "Vidéo virale de sa réplique à David Lisnard."
+     "views": 123515,
+     "context": "Vidéo mettant en avant une critique de Villepin envers David Lisnard, largement partagée."
     },
     {
      "type": "video",
@@ -1888,9 +1588,9 @@
      "source": "LCI et TF1 INFO",
      "url": "https://www.youtube.com/watch?v=F-Fxcu6JmLo",
      "youtube_id": "F-Fxcu6JmLo",
-     "published": "il y a 4 j",
-     "views": 78565,
-     "context": "Témoignage personnel sur la mort de son frère, séquence très reprise sur LCI."
+     "published": "il y a 5 j",
+     "views": 79500,
+     "context": "Villepin évoque la mort de son frère, séquence personnelle remarquée sur LCI et TF1."
     },
     {
      "type": "video",
@@ -1898,9 +1598,31 @@
      "source": "LCI",
      "url": "https://www.youtube.com/watch?v=jBycSXT-UC0",
      "youtube_id": "jBycSXT-UC0",
-     "published": "il y a 1 j",
-     "views": 74920,
-     "context": "Réplique à David Lisnard, diffusée par LCI."
+     "published": "il y a 2 j",
+     "views": 79271,
+     "context": "Villepin accuse David Lisnard de céder au populisme, dans une interview sur LCI."
+    },
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Second mandat d'Emmanuel Macron: \"Un président fantôme\", selon Dominique de Villepin, candidat à la présidentielle",
+     "source": "BFM",
+     "url": "https://www.dailymotion.com/video/xc4kv8q",
+     "dailymotion_id": "xc4kv8q",
+     "views": 263,
+     "date": "2026-12-11",
+     "context": "Villepin qualifie le second mandat d'Emmanuel Macron de « président fantôme », propos repris par BFM."
+    },
+    {
+     "type": "video",
+     "platform": "dailymotion",
+     "title": "Dominique de Villepin estime que David Lisnard représente “un monde d’inégalités”",
+     "source": "BFM",
+     "url": "https://www.dailymotion.com/video/xc4mztq",
+     "dailymotion_id": "xc4mztq",
+     "views": 209,
+     "date": "2026-12-11",
+     "context": "Villepin juge que David Lisnard représente « un monde d'inégalités », critique reprise par BFM."
     },
     {
      "type": "video",
@@ -1911,31 +1633,17 @@
      "dailymotion_id": "xc4lraa",
      "views": 168,
      "date": "2026-12-11",
-     "context": "Véronique Sanson envoie un message de soutien à Dominique de Villepin, auquel il répond publiquement."
+     "context": "Villepin réagit au message de soutien de Véronique Sanson, reprise par BFM."
     },
     {
-     "type": "article",
-     "title": "« Un vrai gaulliste » : pourquoi Mathieu Kassovitz roule pour Dominique de Villepin",
-     "source": "Le Point",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeWxOSFMxbEdWTkJPNUpUc1ZCa3gybHlBaUJOYVd4cW9VY2p5ZHl3NUNHOEVrZ3hJVjVBQXZGU1NYN1Y2cHZPdzFkTUNVNXVSUFZIaE1qMGNNMmFOLVZmLTEzdVBRN2pEYmNMYVRodXpWd01tVjZjY2taSnQxRHJFbFhFNDkxRDRBaTVfQ18tQ3hGWkZMWGpaV0dvbTcxQTZDZTFTN3ZUMl81WlFZN2o5YmZFb2l4Z1E0UFdWeW9RZDh4bXlsZzYwSzZmdy0yZWxk?oc=5",
-     "date": "2026-12-09",
-     "context": "Soutien public de l'acteur Mathieu Kassovitz à sa candidature."
-    },
-    {
-     "type": "article",
-     "title": "Le Grand Entretien du jeudi 10 décembre 2026 : Dominique de Villepin",
-     "source": "TF1+",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN01RMk9mNGY5R1RObjBpM0xNcHJtYmgxWF9xNFNsMEZ0eHZhM0NLNE9NMW5WUm1STE5KSlZoOW80aXN3Y0xKeDFZZV9xNnFHbUtEdFZURUpSNmJ0YUsxN3RGQWpqem5tc2VvcDNJbjdQR0lJNEVIT2ZPTVdSV3ZyWWFHVkFiV05paWc5SzBZVnNVY0N2R2o0RW8xZW5abFFEVmV5TlVjUWxmQTV4OTVQNkdoOC1td3hLcGQxNFBoN0wwdGNDeDNuMk5BSzFUNzVldERj?oc=5",
-     "date": "2026-12-10",
-     "context": "Grand entretien télévisé diffusé sur TF1+, séquence largement reprise."
-    },
-    {
-     "type": "article",
-     "title": "\"Les Français vont découvrir que David Lisnard les emmène dans un monde d'inégalités et d'injustice sociale\", affirme Dominique de Villepin, candidat à la présidentielle",
-     "source": "BFM",
-     "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNeng4MWFWdEdqLWNBdkg0cVE5cFBWTG1nUUtqSk4zVG9SbjlpLU9hWlZZSjVVWmJDUkRlVDYwdF82aHpEOVI4TGp2QV94TWhDbTNrczNsQmFzcmVZZmlkU0FBZU1CX1FNbUNBT2dGRnluRXZEUFdHbDVWbUl1WXBER2lwNHFHY2dKQ2liSTFCR2hoMV9zRWszMXVzTWJ4bFVnOWFuX1prNmRpU0M1RWFrRlVuUHd1RmhTclpaREU2TXNHdVlKc2dYVXBieE1zYWhDSzExbHc0bmE2Y0czYVN4MU1DYWYzdTJDSHQydGp6bXFvc3B1N3laZkRxblVVeFVwUnZtUHJkRUU5QVdKVmltZVR3YzJubjR1SEtULXlLSzNPdWFsVk9uUHV6ZkVOc0d6ZW1wdFhiOUNUU3NUdy1lakpfbDMwOGYxOU1feVNOV1NHb01FOEtWUzlWcTVNM1k3bUh2cE5SbGo?oc=5",
-     "date": "2026-12-11",
-     "context": "Réplique à David Lisnard sur les inégalités, relayée par BFM."
+     "type": "video",
+     "title": "Devillepin vs Lisnard",
+     "source": "THREADY",
+     "url": "https://www.youtube.com/watch?v=Om48qcTTCB4",
+     "youtube_id": "Om48qcTTCB4",
+     "published": "il y a 4 j",
+     "views": 47844,
+     "context": "Échange entre Villepin et David Lisnard relayé sur les réseaux sociaux."
     },
     {
      "type": "video",
@@ -1944,11 +1652,11 @@
      "url": "https://www.youtube.com/watch?v=ECyjVuqD86Q",
      "youtube_id": "ECyjVuqD86Q",
      "published": "il y a 4 j",
-     "views": 45566,
-     "context": "Réplique à David Lisnard sur un « monde d'inégalités », relayée par BFMTV."
+     "views": 46013,
+     "context": "Villepin qualifie David Lisnard de représentant d'« un monde d'inégalités », critique reprise par BFMTV."
     }
    ],
-   "volume": 61
+   "volume": 20
   }
  },
  "sources": [

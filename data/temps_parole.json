@@ -3,76 +3,76 @@
  "source": {
   "label": "Arcom — Temps de parole des personnalités politiques (hors période électorale)",
   "url": "https://www.arcom.fr/temps-parole/hors-elections/recherche/source/2026",
-  "fichier": "https://www.arcom.fr/sites/default/files/tphe/files/speaking_time_files/Export_web_Personnalites_avec_seuil_01-09-2026_30-09-2026.csv"
+  "fichier": "https://www.arcom.fr/sites/default/files/tphe/files/speaking_time_files/Export_web_Personnalites_avec_seuil_01-10-2026_31-10-2026.csv"
  },
- "periode": "Septembre 2026",
+ "periode": "Octobre 2026",
  "unite": "minutes",
  "candidates": {
   "lepen": {
-   "total_min": 861.3,
-   "tv_min": 700.0,
-   "radio_min": 161.3,
-   "part_pct": 11.4
+   "total_min": 989.9,
+   "tv_min": 744.6,
+   "radio_min": 245.3,
+   "part_pct": 16.7
   },
   "bardella": {
-   "total_min": 845.9,
-   "tv_min": 739.3,
-   "radio_min": 106.6,
-   "part_pct": 11.2
+   "total_min": 741.7,
+   "tv_min": 667.5,
+   "radio_min": 74.2,
+   "part_pct": 12.5
   },
   "melenchon": {
-   "total_min": 1378.6,
-   "tv_min": 1118.8,
-   "radio_min": 259.7,
-   "part_pct": 18.2
+   "total_min": 763.1,
+   "tv_min": 586.3,
+   "radio_min": 176.8,
+   "part_pct": 12.9
   },
   "philippe": {
-   "total_min": 189.1,
-   "tv_min": 113.8,
-   "radio_min": 75.3,
-   "part_pct": 2.5
+   "total_min": 264.6,
+   "tv_min": 249.4,
+   "radio_min": 15.2,
+   "part_pct": 4.5
   },
   "glucksmann": {
-   "total_min": 250.3,
-   "tv_min": 165.6,
-   "radio_min": 84.7,
-   "part_pct": 3.3
+   "total_min": 518.3,
+   "tv_min": 342.6,
+   "radio_min": 175.7,
+   "part_pct": 8.7
   },
   "attal": {
-   "total_min": 1185.3,
-   "tv_min": 1008.6,
-   "radio_min": 176.7,
-   "part_pct": 15.7
+   "total_min": 524.8,
+   "tv_min": 435.1,
+   "radio_min": 89.7,
+   "part_pct": 8.8
   },
   "lisnard": {
-   "total_min": 103.5,
-   "tv_min": 81.9,
-   "radio_min": 21.5,
-   "part_pct": 1.4
+   "total_min": 318.1,
+   "tv_min": 212.6,
+   "radio_min": 105.5,
+   "part_pct": 5.4
   },
   "retailleau": {
-   "total_min": 991.6,
-   "tv_min": 852.7,
-   "radio_min": 139.0,
-   "part_pct": 13.1
+   "total_min": 613.6,
+   "tv_min": 454.4,
+   "radio_min": 159.2,
+   "part_pct": 10.3
   },
   "zemmour": {
-   "total_min": 183.6,
-   "tv_min": 169.5,
-   "radio_min": 14.2,
-   "part_pct": 2.4
+   "total_min": 201.0,
+   "tv_min": 162.4,
+   "radio_min": 38.6,
+   "part_pct": 3.4
   },
   "tondelier": {
-   "total_min": 543.2,
-   "tv_min": 416.8,
-   "radio_min": 126.5,
-   "part_pct": 7.2
+   "total_min": 369.6,
+   "tv_min": 342.5,
+   "radio_min": 27.0,
+   "part_pct": 6.2
   },
   "roussel": {
-   "total_min": 590.3,
-   "tv_min": 466.1,
-   "radio_min": 124.2,
-   "part_pct": 7.8
+   "total_min": 138.7,
+   "tv_min": 126.3,
+   "radio_min": 12.3,
+   "part_pct": 2.3
   },
   "riner": {
    "total_min": null,
@@ -81,22 +81,22 @@
    "part_pct": null
   },
   "villepin": {
-   "total_min": 295.5,
-   "tv_min": 236.2,
-   "radio_min": 59.3,
-   "part_pct": 3.9
+   "total_min": 207.4,
+   "tv_min": 195.7,
+   "radio_min": 11.7,
+   "part_pct": 3.5
   },
   "dupontaignan": {
-   "total_min": 126.2,
-   "tv_min": 80.0,
-   "radio_min": 46.2,
-   "part_pct": 1.7
+   "total_min": 190.6,
+   "tv_min": 134.3,
+   "radio_min": 56.4,
+   "part_pct": 3.2
   },
   "arthaud": {
-   "total_min": 16.8,
-   "tv_min": 16.8,
+   "total_min": 93.4,
+   "tv_min": 93.4,
    "radio_min": 0.0,
-   "part_pct": 0.2
+   "part_pct": 1.6
   },
   "hollande": {
    "total_min": null,
@@ -632,6 +632,25 @@
     "glucksmann": 250.3,
     "villepin": 295.5,
     "dupontaignan": 126.2
+   }
+  },
+  {
+   "mois": "2026-10",
+   "valeurs": {
+    "melenchon": 763.1,
+    "lisnard": 318.1,
+    "lepen": 989.9,
+    "tondelier": 369.6,
+    "philippe": 264.6,
+    "roussel": 138.7,
+    "retailleau": 613.6,
+    "attal": 524.8,
+    "bardella": 741.7,
+    "arthaud": 93.4,
+    "glucksmann": 518.3,
+    "villepin": 207.4,
+    "dupontaignan": 190.6,
+    "zemmour": 201.0
    }
   }
  ],
