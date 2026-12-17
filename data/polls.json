@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-17T11:20+00:00",
+ "updated": "2026-12-17T17:01+00:00",
  "source": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
  "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
  "window_days": 15,
  "window_extended": false,
  "average": {
-  "lepen": 32.7,
-  "melenchon": 18.8,
-  "lisnard": 17.8,
+  "lepen": 32.8,
+  "melenchon": 18.4,
+  "lisnard": 17.7,
   "glucksmann": 12.5,
-  "philippe": 9.3,
+  "philippe": 9.1,
   "hollande": 8.0,
-  "attal": 3.4,
+  "attal": 3.5,
+  "retailleau": 3.4,
   "zemmour": 3.4,
-  "retailleau": 3.3,
-  "villepin": 2.1,
-  "roussel": 1.8,
-  "dupontaignan": 1.7,
-  "riner": 1.6,
-  "tondelier": 1.6,
+  "villepin": 2.3,
+  "roussel": 1.9,
+  "dupontaignan": 1.8,
+  "tondelier": 1.7,
+  "riner": 1.5,
   "polony": 1.1,
-  "arthaud": 0.7
+  "arthaud": 0.8
  },
  "previous_average": {
   "arthaud": 0.9,
@@ -36,8 +36,8 @@
   "dupontaignan": 1.8,
   "lepen": 32.8,
   "zemmour": 3.2,
-  "riner": 2.4,
   "bouamrane": 0.5,
+  "riner": 2.5,
   "asselineau": 1.5
  },
  "polls_in_window": [
@@ -100,6 +100,40 @@
     "dr": 21.0,
     "sv": 1.0,
     "ed": 34.0
+   }
+  },
+  {
+   "pollster": "YouGov pour Le HuffPost",
+   "fieldwork": "9-15 décembre",
+   "end": "2026-12-15",
+   "sample": "1045",
+   "hypotheses": 6,
+   "scores": {
+    "arthaud": 1.5,
+    "melenchon": 14.83,
+    "roussel": 2.83,
+    "tondelier": 2.25,
+    "glucksmann": 12.83,
+    "attal": 4.0,
+    "philippe": 7.5,
+    "villepin": 3.5,
+    "retailleau": 4.0,
+    "lisnard": 16.8,
+    "dupontaignan": 2.67,
+    "lepen": 34.0,
+    "zemmour": 4.0,
+    "riner": 1.0,
+    "polony": 1.0
+   },
+   "families": {
+    "eg": 1.5,
+    "gr": 17.63,
+    "eco": 1.5,
+    "sd": 12.81,
+    "ce": 10.65,
+    "dr": 15.33,
+    "sv": 2.66,
+    "ed": 37.93
    }
   },
   {
@@ -303,23 +337,23 @@
  ],
  "windows": {
   "7": {
-   "polls": 3,
+   "polls": 4,
    "average": {
-    "arthaud": 0.7,
-    "melenchon": 19.4,
-    "roussel": 2.0,
-    "glucksmann": 13.2,
-    "attal": 2.7,
-    "philippe": 9.2,
-    "villepin": 1.9,
-    "retailleau": 2.7,
-    "lisnard": 18.6,
-    "dupontaignan": 1.9,
-    "lepen": 32.7,
-    "zemmour": 2.9,
-    "riner": 1.2,
+    "arthaud": 1.0,
+    "melenchon": 18.3,
+    "roussel": 2.2,
+    "glucksmann": 13.1,
+    "attal": 3.0,
+    "philippe": 8.8,
+    "villepin": 2.3,
+    "retailleau": 3.0,
+    "lisnard": 18.1,
+    "dupontaignan": 2.1,
+    "lepen": 33.0,
+    "zemmour": 3.1,
+    "riner": 1.1,
     "polony": 1.2,
-    "tondelier": 1.5,
+    "tondelier": 1.9,
     "hollande": 8.0
    },
    "previous": {
@@ -341,23 +375,23 @@
    }
   },
   "15": {
-   "polls": 8,
+   "polls": 9,
    "average": {
-    "arthaud": 0.7,
-    "melenchon": 18.8,
-    "roussel": 1.8,
+    "arthaud": 0.8,
+    "melenchon": 18.4,
+    "roussel": 1.9,
     "glucksmann": 12.5,
-    "attal": 3.4,
-    "philippe": 9.3,
-    "villepin": 2.1,
-    "retailleau": 3.3,
-    "lisnard": 17.8,
-    "dupontaignan": 1.7,
-    "lepen": 32.7,
+    "attal": 3.5,
+    "philippe": 9.1,
+    "villepin": 2.3,
+    "retailleau": 3.4,
+    "lisnard": 17.7,
+    "dupontaignan": 1.8,
+    "lepen": 32.8,
     "zemmour": 3.4,
-    "riner": 1.6,
+    "riner": 1.5,
     "polony": 1.1,
-    "tondelier": 1.6,
+    "tondelier": 1.7,
     "hollande": 8.0
    },
    "previous": {
@@ -374,27 +408,27 @@
     "dupontaignan": 1.8,
     "lepen": 32.8,
     "zemmour": 3.2,
-    "riner": 2.4,
     "bouamrane": 0.5,
+    "riner": 2.5,
     "asselineau": 1.5
    }
   },
   "30": {
-   "polls": 13,
+   "polls": 14,
    "average": {
-    "arthaud": 0.8,
-    "melenchon": 18.6,
+    "arthaud": 0.9,
+    "melenchon": 18.3,
     "roussel": 1.9,
-    "glucksmann": 11.9,
+    "glucksmann": 12.0,
     "attal": 4.0,
-    "philippe": 9.3,
-    "villepin": 2.2,
+    "philippe": 9.2,
+    "villepin": 2.3,
     "retailleau": 3.9,
-    "lisnard": 15.9,
+    "lisnard": 16.0,
     "dupontaignan": 1.8,
-    "lepen": 32.7,
-    "zemmour": 3.3,
-    "riner": 1.9,
+    "lepen": 32.8,
+    "zemmour": 3.4,
+    "riner": 1.8,
     "polony": 1.1,
     "tondelier": 1.7,
     "hollande": 8.0,
@@ -415,9 +449,9 @@
     "lepen": 34.0,
     "zemmour": 3.7,
     "villepin": 1.8,
-    "riner": 3.5,
+    "riner": 4.0,
     "polony": 1.5,
-    "ruffin": 3.2,
+    "ruffin": 2.0,
     "bouamrane": 1.0,
     "asselineau": 1.0,
     "hollande": 8.2
@@ -431,9 +465,9 @@
    "b": "lepen",
    "last": "2026-12-16",
    "window": "15 jours",
-   "n": 5,
-   "avg_a": 44.8,
-   "avg_b": 55.2,
+   "n": 6,
+   "avg_a": 44.7,
+   "avg_b": 55.3,
    "polls": [
     {
      "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -448,6 +482,13 @@
      "end": "2026-12-15",
      "a": 45.0,
      "b": 55.0
+    },
+    {
+     "pollster": "YouGov pour Le HuffPost",
+     "fieldwork": "9-15 décembre 2026",
+     "end": "2026-12-15",
+     "a": 44.0,
+     "b": 56.0
     },
     {
      "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
@@ -469,13 +510,6 @@
      "end": "2026-12-03",
      "a": 46.0,
      "b": 54.0
-    },
-    {
-     "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
-     "fieldwork": "27-30 novembre 2026",
-     "end": "2026-11-30",
-     "a": 41.0,
-     "b": 59.0
     }
    ]
   },
@@ -484,9 +518,9 @@
    "b": "lepen",
    "last": "2026-12-16",
    "window": "15 jours",
-   "n": 6,
-   "avg_a": 50.6,
-   "avg_b": 49.4,
+   "n": 7,
+   "avg_a": 50.1,
+   "avg_b": 49.9,
    "polls": [
     {
      "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -501,6 +535,13 @@
      "end": "2026-12-15",
      "a": 51.0,
      "b": 49.0
+    },
+    {
+     "pollster": "YouGov pour Le HuffPost",
+     "fieldwork": "9-15 décembre 2026",
+     "end": "2026-12-15",
+     "a": 47.0,
+     "b": 53.0
     },
     {
      "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
@@ -522,13 +563,6 @@
      "end": "2026-12-03",
      "a": 53.0,
      "b": 47.0
-    },
-    {
-     "pollster": "Harris pour M6, RTL et L'Express",
-     "fieldwork": "2-3 décembre 2026",
-     "end": "2026-12-03",
-     "a": 50.0,
-     "b": 50.0
     }
    ]
   },
@@ -537,7 +571,7 @@
    "b": "lepen",
    "last": "2026-12-16",
    "window": "15 jours",
-   "n": 6,
+   "n": 7,
    "avg_a": 33.1,
    "avg_b": 66.9,
    "polls": [
@@ -554,6 +588,13 @@
      "end": "2026-12-15",
      "a": 32.0,
      "b": 68.0
+    },
+    {
+     "pollster": "YouGov pour Le HuffPost",
+     "fieldwork": "9-15 décembre 2026",
+     "end": "2026-12-15",
+     "a": 33.0,
+     "b": 67.0
     },
     {
      "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
@@ -575,13 +616,6 @@
      "end": "2026-12-03",
      "a": 36.0,
      "b": 64.0
-    },
-    {
-     "pollster": "Harris pour M6 et RTL",
-     "fieldwork": "2-3 décembre 2026",
-     "end": "2026-12-03",
-     "a": 31.0,
-     "b": 69.0
     }
    ]
   },
@@ -590,9 +624,9 @@
    "b": "lepen",
    "last": "2026-12-16",
    "window": "15 jours",
-   "n": 4,
-   "avg_a": 44.1,
-   "avg_b": 55.9,
+   "n": 5,
+   "avg_a": 43.7,
+   "avg_b": 56.3,
    "polls": [
     {
      "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -600,6 +634,13 @@
      "end": "2026-12-16",
      "a": 43.0,
      "b": 57.0
+    },
+    {
+     "pollster": "YouGov pour Le HuffPost",
+     "fieldwork": "9-15 décembre 2026",
+     "end": "2026-12-15",
+     "a": 42.0,
+     "b": 58.0
     },
     {
      "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
@@ -628,25 +669,25 @@
      "end": "2026-11-30",
      "a": 43.0,
      "b": 57.0
-    },
-    {
-     "pollster": "OpinonWay pour CNews",
-     "fieldwork": "25-26 novembre 2026",
-     "end": "2026-11-26",
-     "a": 41.0,
-     "b": 59.0
     }
    ]
   },
   {
    "a": "attal",
    "b": "lepen",
-   "last": "2026-11-30",
-   "window": "3 derniers sondages",
-   "n": 3,
-   "avg_a": 42.3,
-   "avg_b": 57.7,
+   "last": "2026-12-15",
+   "window": "15 jours",
+   "n": 1,
+   "avg_a": 40.0,
+   "avg_b": 60.0,
    "polls": [
+    {
+     "pollster": "YouGov pour Le HuffPost",
+     "fieldwork": "9-15 décembre 2026",
+     "end": "2026-12-15",
+     "a": 40.0,
+     "b": 60.0
+    },
     {
      "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
      "fieldwork": "27-30 novembre 2026",
@@ -681,13 +722,45 @@
      "end": "2026-09-21",
      "a": 43.0,
      "b": 57.0
+    }
+   ]
+  },
+  {
+   "a": "melenchon",
+   "b": "philippe",
+   "last": "2026-12-15",
+   "window": "15 jours",
+   "n": 1,
+   "avg_a": 38.0,
+   "avg_b": 62.0,
+   "polls": [
+    {
+     "pollster": "YouGov pour Le HuffPost",
+     "fieldwork": "9-15 décembre 2026",
+     "end": "2026-12-15",
+     "a": 38.0,
+     "b": 62.0
     },
     {
-     "pollster": "Harris pour M6 et RTL",
-     "fieldwork": "8-10 septembre 2026",
-     "end": "2026-09-10",
-     "a": 44.0,
-     "b": 56.0
+     "pollster": "YouGov pour Le HuffPost",
+     "fieldwork": "12-17 novembre 2026",
+     "end": "2026-11-17",
+     "a": 39.0,
+     "b": 61.0
+    },
+    {
+     "pollster": "YouGov pour Le HuffPost",
+     "fieldwork": "12-15 octobre 2026",
+     "end": "2026-10-15",
+     "a": 34.0,
+     "b": 66.0
+    },
+    {
+     "pollster": "YouGov pour Le HuffPost",
+     "fieldwork": "17-21 septembre 2026",
+     "end": "2026-09-21",
+     "a": 39.0,
+     "b": 61.0
     }
    ]
   },
@@ -727,38 +800,6 @@
      "end": "2026-07-10",
      "a": 44.0,
      "b": 56.0
-    }
-   ]
-  },
-  {
-   "a": "melenchon",
-   "b": "philippe",
-   "last": "2026-11-17",
-   "window": "3 derniers sondages",
-   "n": 3,
-   "avg_a": 37.3,
-   "avg_b": 62.7,
-   "polls": [
-    {
-     "pollster": "YouGov pour Le HuffPost",
-     "fieldwork": "12-17 novembre 2026",
-     "end": "2026-11-17",
-     "a": 39.0,
-     "b": 61.0
-    },
-    {
-     "pollster": "YouGov pour Le HuffPost",
-     "fieldwork": "12-15 octobre 2026",
-     "end": "2026-10-15",
-     "a": 34.0,
-     "b": 66.0
-    },
-    {
-     "pollster": "YouGov pour Le HuffPost",
-     "fieldwork": "17-21 septembre 2026",
-     "end": "2026-09-21",
-     "a": 39.0,
-     "b": 61.0
     }
    ]
   },
@@ -1689,10 +1730,9 @@
     "lepen": 34.5,
     "zemmour": 3.6,
     "villepin": 1.5,
-    "riner": 2.0,
     "asselineau": 1.0,
     "polony": 2.5,
-    "ruffin": 5.0
+    "ruffin": 1.5
    }
   },
   {
@@ -1711,9 +1751,9 @@
     "lepen": 33.6,
     "zemmour": 3.3,
     "villepin": 1.9,
-    "riner": 3.5,
+    "riner": 4.0,
     "polony": 1.7,
-    "ruffin": 4.0,
+    "ruffin": 2.2,
     "bouamrane": 1.0,
     "asselineau": 1.0
    }
@@ -1734,9 +1774,9 @@
     "dupontaignan": 1.9,
     "lepen": 32.6,
     "zemmour": 3.3,
-    "riner": 4.0,
+    "riner": 4.1,
     "polony": 1.2,
-    "ruffin": 3.0,
+    "ruffin": 2.5,
     "bouamrane": 1.0
    }
   },
@@ -1756,8 +1796,8 @@
     "dupontaignan": 1.8,
     "lepen": 32.8,
     "zemmour": 3.2,
-    "riner": 2.4,
     "bouamrane": 0.5,
+    "riner": 2.5,
     "asselineau": 1.5
    }
   },
@@ -1786,21 +1826,21 @@
   {
    "date": "2026-12-16",
    "scores": {
-    "arthaud": 0.7,
-    "melenchon": 18.8,
-    "roussel": 1.8,
+    "arthaud": 0.8,
+    "melenchon": 18.4,
+    "roussel": 1.9,
     "glucksmann": 12.5,
-    "attal": 3.4,
-    "philippe": 9.3,
-    "villepin": 2.1,
-    "retailleau": 3.3,
-    "lisnard": 17.8,
-    "dupontaignan": 1.7,
-    "lepen": 32.7,
+    "attal": 3.5,
+    "philippe": 9.1,
+    "villepin": 2.3,
+    "retailleau": 3.4,
+    "lisnard": 17.7,
+    "dupontaignan": 1.8,
+    "lepen": 32.8,
     "zemmour": 3.4,
-    "riner": 1.6,
+    "riner": 1.5,
     "polony": 1.1,
-    "tondelier": 1.6,
+    "tondelier": 1.7,
     "hollande": 8.0
    }
   }
@@ -2579,87 +2619,87 @@
      "dupontaignan": 1.9,
      "lepen": 33.3,
      "zemmour": 3.3,
-     "riner": 2.9,
      "bouamrane": 0.7,
+     "riner": 3.0,
      "asselineau": 1.2,
      "polony": 1.7,
-     "ruffin": 4.0
+     "ruffin": 2.2
     },
     "families": {
      "eg": 0.8,
      "gr": 20.3,
      "eco": 2.2,
      "sd": 11.5,
-     "ce": 13.5,
-     "dr": 13.1,
+     "ce": 13.2,
+     "dr": 13.2,
      "sv": 1.9,
-     "ed": 36.7
+     "ed": 36.8
     }
    },
    {
     "month": "2026-12",
-    "n": 8,
+    "n": 9,
     "scores": {
-     "arthaud": 0.7,
-     "melenchon": 18.8,
-     "roussel": 1.8,
+     "arthaud": 0.8,
+     "melenchon": 18.4,
+     "roussel": 1.9,
      "glucksmann": 12.5,
-     "attal": 3.4,
-     "philippe": 9.3,
-     "villepin": 2.1,
-     "retailleau": 3.3,
-     "lisnard": 17.8,
-     "dupontaignan": 1.7,
-     "lepen": 32.7,
+     "attal": 3.5,
+     "philippe": 9.1,
+     "villepin": 2.3,
+     "retailleau": 3.4,
+     "lisnard": 17.7,
+     "dupontaignan": 1.8,
+     "lepen": 32.8,
      "zemmour": 3.4,
-     "riner": 1.6,
+     "riner": 1.5,
      "polony": 1.1,
-     "tondelier": 1.6,
+     "tondelier": 1.7,
      "hollande": 8.0
     },
     "families": {
-     "eg": 0.6,
-     "gr": 20.6,
+     "eg": 0.7,
+     "gr": 20.3,
      "sd": 12.4,
      "ce": 11.2,
-     "dr": 16.6,
-     "sv": 1.7,
-     "ed": 36.1,
-     "eco": 0.8
+     "dr": 16.4,
+     "sv": 1.8,
+     "ed": 36.3,
+     "eco": 0.9
     }
    }
   ],
   "current": {
    "date": "2026-12-17",
    "window": 7,
-   "n": 3,
+   "n": 4,
    "scores": {
-    "arthaud": 0.7,
-    "melenchon": 19.4,
-    "roussel": 2.0,
-    "glucksmann": 13.2,
-    "attal": 2.7,
-    "philippe": 9.2,
-    "villepin": 1.9,
-    "retailleau": 2.7,
-    "lisnard": 18.6,
-    "dupontaignan": 1.9,
-    "lepen": 32.7,
-    "zemmour": 2.9,
-    "riner": 1.2,
+    "arthaud": 1.0,
+    "melenchon": 18.3,
+    "roussel": 2.2,
+    "glucksmann": 13.1,
+    "attal": 3.0,
+    "philippe": 8.8,
+    "villepin": 2.3,
+    "retailleau": 3.0,
+    "lisnard": 18.1,
+    "dupontaignan": 2.1,
+    "lepen": 33.0,
+    "zemmour": 3.1,
+    "riner": 1.1,
     "polony": 1.2,
-    "tondelier": 1.5,
+    "tondelier": 1.9,
     "hollande": 8.0
    },
    "families": {
-    "eg": 0.5,
-    "gr": 21.4,
-    "sd": 12.9,
-    "ce": 10.4,
-    "dr": 17.1,
-    "sv": 1.9,
-    "ed": 35.6,
-    "eco": 0.1
+    "eg": 0.7,
+    "gr": 20.5,
+    "sd": 12.8,
+    "ce": 10.5,
+    "dr": 16.7,
+    "sv": 2.1,
+    "ed": 36.2,
+    "eco": 0.5
    }
   }
  },
@@ -2723,6 +2763,40 @@
     "dr": 21.0,
     "sv": 1.0,
     "ed": 34.0
+   }
+  },
+  {
+   "pollster": "YouGov pour Le HuffPost",
+   "fieldwork": "9-15 décembre",
+   "end": "2026-12-15",
+   "sample": "1045",
+   "hypotheses": 6,
+   "scores": {
+    "arthaud": 1.5,
+    "melenchon": 14.83,
+    "roussel": 2.83,
+    "tondelier": 2.25,
+    "glucksmann": 12.83,
+    "attal": 4.0,
+    "philippe": 7.5,
+    "villepin": 3.5,
+    "retailleau": 4.0,
+    "lisnard": 16.8,
+    "dupontaignan": 2.67,
+    "lepen": 34.0,
+    "zemmour": 4.0,
+    "riner": 1.0,
+    "polony": 1.0
+   },
+   "families": {
+    "eg": 1.5,
+    "gr": 17.63,
+    "eco": 1.5,
+    "sd": 12.81,
+    "ce": 10.65,
+    "dr": 15.33,
+    "sv": 2.66,
+    "ed": 37.93
    }
   },
   {
@@ -2943,8 +3017,8 @@
     "dupontaignan": 2.43,
     "lepen": 35.86,
     "zemmour": 3.14,
-    "riner": 1.5,
-    "bouamrane": 0.0
+    "bouamrane": 0.0,
+    "riner": 1.5
    },
    "families": {
     "eg": 0.86,
@@ -3010,18 +3084,17 @@
     "dupontaignan": 2.0,
     "lepen": 33.0,
     "zemmour": 3.0,
-    "riner": 2.0,
     "bouamrane": 1.0
    },
    "families": {
-    "eg": 1.0,
-    "gr": 18.0,
-    "eco": 1.0,
-    "sd": 10.0,
-    "ce": 16.0,
-    "dr": 16.0,
-    "sv": 2.0,
-    "ed": 36.0
+    "eg": 1.02,
+    "gr": 18.37,
+    "eco": 1.02,
+    "sd": 10.2,
+    "ce": 14.29,
+    "dr": 16.33,
+    "sv": 2.04,
+    "ed": 36.73
    }
   },
   {
@@ -3044,8 +3117,8 @@
     "attal": 2.5,
     "villepin": 3.0,
     "retailleau": 5.25,
-    "riner": 2.0,
-    "asselineau": 1.5
+    "asselineau": 1.5,
+    "riner": 2.0
    },
    "families": {
     "eg": 0.6,
@@ -3144,18 +3217,18 @@
     "dupontaignan": 1.83,
     "lepen": 34.33,
     "zemmour": 3.08,
-    "riner": 4.0,
-    "polony": 1.0
+    "polony": 1.0,
+    "ruffin": 2.0
    },
    "families": {
     "eg": 0.33,
-    "gr": 20.89,
+    "gr": 21.31,
     "eco": 2.51,
-    "sd": 10.27,
-    "ce": 14.25,
-    "dr": 12.38,
+    "sd": 10.3,
+    "ce": 13.62,
+    "dr": 12.43,
     "sv": 1.84,
-    "ed": 37.53
+    "ed": 37.66
    }
   },
   {
@@ -3179,18 +3252,18 @@
     "attal": 7.0,
     "lisnard": 9.17,
     "ruffin": 3.0,
-    "riner": 4.5,
-    "polony": 1.5
+    "polony": 1.5,
+    "riner": 5.0
    },
    "families": {
     "eg": 0.58,
-    "gr": 20.05,
+    "gr": 20.03,
     "eco": 2.09,
-    "sd": 13.11,
-    "ce": 14.63,
-    "dr": 10.45,
+    "sd": 13.1,
+    "ce": 14.7,
+    "dr": 10.44,
     "sv": 2.67,
-    "ed": 36.42
+    "ed": 36.39
    }
   },
   {
@@ -3212,18 +3285,17 @@
     "dupontaignan": 2.0,
     "lepen": 31.5,
     "zemmour": 2.5,
-    "riner": 4.0,
     "bouamrane": 1.0
    },
    "families": {
-    "eg": 1.01,
-    "gr": 17.59,
-    "eco": 3.02,
-    "sd": 10.56,
-    "ce": 17.58,
-    "dr": 14.08,
-    "sv": 2.01,
-    "ed": 34.17
+    "eg": 1.03,
+    "gr": 17.96,
+    "eco": 3.08,
+    "sd": 10.76,
+    "ce": 15.89,
+    "dr": 14.35,
+    "sv": 2.05,
+    "ed": 34.88
    }
   },
   {
@@ -3277,20 +3349,19 @@
     "zemmour": 2.75,
     "attal": 6.5,
     "villepin": 1.0,
-    "riner": 2.0,
     "asselineau": 1.0,
     "polony": 2.5,
-    "ruffin": 5.0
+    "ruffin": 1.5
    },
    "families": {
-    "eg": 0.51,
-    "gr": 23.8,
-    "eco": 1.4,
-    "sd": 10.3,
-    "ce": 13.16,
-    "dr": 15.16,
-    "sv": 2.54,
-    "ed": 33.13
+    "eg": 0.52,
+    "gr": 23.23,
+    "eco": 1.41,
+    "sd": 10.44,
+    "ce": 12.8,
+    "dr": 15.38,
+    "sv": 2.58,
+    "ed": 33.63
    }
   },
   {
