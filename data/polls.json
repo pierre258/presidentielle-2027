@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:00+00:00",
+ "updated": "2026-12-20T00:21+00:00",
  "source": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
  "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
  "window_days": 15,
@@ -341,19 +341,19 @@
     "asselineau": 1.5
    },
    "previous": {
-    "arthaud": 0.8,
+    "arthaud": 0.7,
     "melenchon": 17.9,
-    "roussel": 1.8,
+    "roussel": 1.9,
     "tondelier": 2.6,
-    "glucksmann": 12.1,
-    "attal": 7.2,
-    "philippe": 12.9,
+    "glucksmann": 12.0,
+    "attal": 7.1,
+    "philippe": 12.7,
     "villepin": 1.8,
-    "retailleau": 6.5,
-    "lisnard": 9.2,
+    "retailleau": 6.6,
+    "lisnard": 9.3,
     "dupontaignan": 1.9,
     "lepen": 33.6,
-    "zemmour": 3.7,
+    "zemmour": 3.6,
     "riner": 4.1,
     "polony": 1.7,
     "ruffin": 2.2,
@@ -2575,7 +2575,7 @@
    }
   ],
   "current": {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "window": 7,
    "n": 3,
    "scores": {
