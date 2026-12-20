@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:29+00:00",
+ "updated": "2026-12-20T15:55+00:00",
  "source": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
  "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
  "window_days": 15,
@@ -397,6 +397,112 @@
  "default_window": 7,
  "second_round": [
   {
+   "a": "lisnard",
+   "b": "lepen",
+   "last": "2026-12-17",
+   "window": "15 jours",
+   "n": 6,
+   "avg_a": 49.6,
+   "avg_b": 50.4,
+   "polls": [
+    {
+     "pollster": "Harris pour M6, RTL et L'Express",
+     "fieldwork": "15-17 décembre 2026",
+     "end": "2026-12-17",
+     "a": 50.0,
+     "b": 50.0
+    },
+    {
+     "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
+     "fieldwork": "14-16 décembre 2026",
+     "end": "2026-12-16",
+     "a": 49.0,
+     "b": 51.0
+    },
+    {
+     "pollster": "OpinonWay pour CNews",
+     "fieldwork": "14-15 décembre 2026",
+     "end": "2026-12-15",
+     "a": 51.0,
+     "b": 49.0
+    },
+    {
+     "pollster": "YouGov pour Le HuffPost",
+     "fieldwork": "9-15 décembre 2026",
+     "end": "2026-12-15",
+     "a": 47.0,
+     "b": 53.0
+    },
+    {
+     "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
+     "fieldwork": "10-11 décembre 2026",
+     "end": "2026-12-11",
+     "a": 50.5,
+     "b": 49.5
+    },
+    {
+     "pollster": "Ifop pour LCI et Sud Radio",
+     "fieldwork": "7-9 décembre 2026",
+     "end": "2026-12-09",
+     "a": 50.0,
+     "b": 50.0
+    }
+   ]
+  },
+  {
+   "a": "melenchon",
+   "b": "lepen",
+   "last": "2026-12-17",
+   "window": "15 jours",
+   "n": 6,
+   "avg_a": 33.1,
+   "avg_b": 66.9,
+   "polls": [
+    {
+     "pollster": "Harris pour M6, RTL et L'Express",
+     "fieldwork": "15-17 décembre 2026",
+     "end": "2026-12-17",
+     "a": 34.0,
+     "b": 66.0
+    },
+    {
+     "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
+     "fieldwork": "14-16 décembre 2026",
+     "end": "2026-12-16",
+     "a": 34.0,
+     "b": 66.0
+    },
+    {
+     "pollster": "OpinonWay pour CNews",
+     "fieldwork": "14-15 décembre 2026",
+     "end": "2026-12-15",
+     "a": 32.0,
+     "b": 68.0
+    },
+    {
+     "pollster": "YouGov pour Le HuffPost",
+     "fieldwork": "9-15 décembre 2026",
+     "end": "2026-12-15",
+     "a": 33.0,
+     "b": 67.0
+    },
+    {
+     "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
+     "fieldwork": "10-11 décembre 2026",
+     "end": "2026-12-11",
+     "a": 32.5,
+     "b": 67.5
+    },
+    {
+     "pollster": "Ifop pour LCI et Sud Radio",
+     "fieldwork": "7-9 décembre 2026",
+     "end": "2026-12-09",
+     "a": 33.0,
+     "b": 67.0
+    }
+   ]
+  },
+  {
    "a": "glucksmann",
    "b": "lepen",
    "last": "2026-12-16",
@@ -446,112 +552,6 @@
      "end": "2026-12-03",
      "a": 46.0,
      "b": 54.0
-    }
-   ]
-  },
-  {
-   "a": "lisnard",
-   "b": "lepen",
-   "last": "2026-12-16",
-   "window": "15 jours",
-   "n": 5,
-   "avg_a": 49.5,
-   "avg_b": 50.5,
-   "polls": [
-    {
-     "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
-     "fieldwork": "14-16 décembre 2026",
-     "end": "2026-12-16",
-     "a": 49.0,
-     "b": 51.0
-    },
-    {
-     "pollster": "OpinonWay pour CNews",
-     "fieldwork": "14-15 décembre 2026",
-     "end": "2026-12-15",
-     "a": 51.0,
-     "b": 49.0
-    },
-    {
-     "pollster": "YouGov pour Le HuffPost",
-     "fieldwork": "9-15 décembre 2026",
-     "end": "2026-12-15",
-     "a": 47.0,
-     "b": 53.0
-    },
-    {
-     "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
-     "fieldwork": "10-11 décembre 2026",
-     "end": "2026-12-11",
-     "a": 50.5,
-     "b": 49.5
-    },
-    {
-     "pollster": "Ifop pour LCI et Sud Radio",
-     "fieldwork": "7-9 décembre 2026",
-     "end": "2026-12-09",
-     "a": 50.0,
-     "b": 50.0
-    },
-    {
-     "pollster": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
-     "fieldwork": "2-3 décembre 2026",
-     "end": "2026-12-03",
-     "a": 53.0,
-     "b": 47.0
-    }
-   ]
-  },
-  {
-   "a": "melenchon",
-   "b": "lepen",
-   "last": "2026-12-16",
-   "window": "15 jours",
-   "n": 5,
-   "avg_a": 32.9,
-   "avg_b": 67.1,
-   "polls": [
-    {
-     "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
-     "fieldwork": "14-16 décembre 2026",
-     "end": "2026-12-16",
-     "a": 34.0,
-     "b": 66.0
-    },
-    {
-     "pollster": "OpinonWay pour CNews",
-     "fieldwork": "14-15 décembre 2026",
-     "end": "2026-12-15",
-     "a": 32.0,
-     "b": 68.0
-    },
-    {
-     "pollster": "YouGov pour Le HuffPost",
-     "fieldwork": "9-15 décembre 2026",
-     "end": "2026-12-15",
-     "a": 33.0,
-     "b": 67.0
-    },
-    {
-     "pollster": "Elabe pour BFM TV et La Tribune Dimanche",
-     "fieldwork": "10-11 décembre 2026",
-     "end": "2026-12-11",
-     "a": 32.5,
-     "b": 67.5
-    },
-    {
-     "pollster": "Ifop pour LCI et Sud Radio",
-     "fieldwork": "7-9 décembre 2026",
-     "end": "2026-12-09",
-     "a": 33.0,
-     "b": 67.0
-    },
-    {
-     "pollster": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
-     "fieldwork": "2-3 décembre 2026",
-     "end": "2026-12-03",
-     "a": 36.0,
-     "b": 64.0
     }
    ]
   },
