@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:49+00:00",
+ "updated": "2026-12-23T01:55+00:00",
  "source": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
  "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
  "window_days": 15,
@@ -272,39 +272,38 @@
  ],
  "windows": {
   "7": {
-   "polls": 2,
+   "polls": 1,
    "average": {
-    "arthaud": 0.6,
-    "melenchon": 19.6,
-    "roussel": 2.1,
-    "glucksmann": 11.9,
-    "attal": 4.2,
-    "philippe": 8.6,
-    "villepin": 1.9,
-    "retailleau": 2.9,
-    "lisnard": 18.6,
-    "dupontaignan": 1.3,
-    "lepen": 32.3,
-    "zemmour": 3.5,
-    "riner": 1.0,
-    "polony": 1.0
+    "arthaud": 1.0,
+    "melenchon": 18.7,
+    "roussel": 1.7,
+    "glucksmann": 10.3,
+    "attal": 5.5,
+    "philippe": 7.0,
+    "villepin": 2.0,
+    "retailleau": 3.3,
+    "lisnard": 17.7,
+    "dupontaignan": 1.0,
+    "lepen": 31.3,
+    "zemmour": 3.7,
+    "riner": 1.0
    },
    "previous": {
-    "melenchon": 17.9,
-    "roussel": 2.0,
-    "glucksmann": 12.8,
-    "attal": 2.8,
-    "philippe": 8.6,
-    "villepin": 2.3,
-    "retailleau": 2.9,
-    "lisnard": 17.8,
-    "dupontaignan": 1.9,
-    "lepen": 33.1,
-    "zemmour": 3.2,
-    "riner": 1.2,
     "arthaud": 1.0,
-    "tondelier": 1.6,
+    "melenchon": 18.3,
+    "roussel": 2.2,
+    "glucksmann": 13.1,
+    "attal": 3.0,
+    "philippe": 8.8,
+    "villepin": 2.3,
+    "retailleau": 3.0,
+    "lisnard": 18.1,
+    "dupontaignan": 2.1,
+    "lepen": 33.0,
+    "zemmour": 3.1,
+    "riner": 1.1,
     "polony": 1.2,
+    "tondelier": 1.9,
     "hollande": 8.0
    }
   },
@@ -1777,6 +1776,27 @@
     "tondelier": 1.7,
     "hollande": 8.0
    }
+  },
+  {
+   "date": "2026-12-23",
+   "scores": {
+    "arthaud": 1.0,
+    "melenchon": 18.3,
+    "roussel": 2.1,
+    "glucksmann": 12.6,
+    "attal": 3.5,
+    "philippe": 8.4,
+    "villepin": 2.2,
+    "retailleau": 3.1,
+    "lisnard": 18.0,
+    "dupontaignan": 1.9,
+    "lepen": 32.7,
+    "zemmour": 3.2,
+    "riner": 1.1,
+    "polony": 1.2,
+    "tondelier": 1.9,
+    "hollande": 8.0
+   }
   }
  ],
  "evolution": {
@@ -2604,33 +2624,32 @@
    }
   ],
   "current": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "window": 7,
-   "n": 2,
+   "n": 1,
    "scores": {
-    "arthaud": 0.6,
-    "melenchon": 19.6,
-    "roussel": 2.1,
-    "glucksmann": 11.9,
-    "attal": 4.2,
-    "philippe": 8.6,
-    "villepin": 1.9,
-    "retailleau": 2.9,
-    "lisnard": 18.6,
-    "dupontaignan": 1.3,
-    "lepen": 32.3,
-    "zemmour": 3.5,
-    "riner": 1.0,
-    "polony": 1.0
+    "arthaud": 1.0,
+    "melenchon": 18.7,
+    "roussel": 1.7,
+    "glucksmann": 10.3,
+    "attal": 5.5,
+    "philippe": 7.0,
+    "villepin": 2.0,
+    "retailleau": 3.3,
+    "lisnard": 17.7,
+    "dupontaignan": 1.0,
+    "lepen": 31.3,
+    "zemmour": 3.7,
+    "riner": 1.0
    },
    "families": {
-    "eg": 0.6,
-    "gr": 21.8,
-    "sd": 11.9,
-    "ce": 10.4,
-    "dr": 18.1,
-    "sv": 1.3,
-    "ed": 35.8
+    "eg": 1.0,
+    "gr": 20.3,
+    "sd": 10.3,
+    "ce": 11.3,
+    "dr": 21.0,
+    "sv": 1.0,
+    "ed": 35.0
    }
   }
  },
