@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:30+00:00",
+ "updated": "2026-12-25T02:04+00:00",
  "source": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
  "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
  "window_days": 15,
@@ -209,22 +209,21 @@
    "polls": 0,
    "average": {},
    "previous": {
-    "arthaud": 1.0,
-    "melenchon": 18.3,
-    "roussel": 2.1,
-    "glucksmann": 12.6,
-    "attal": 3.5,
-    "philippe": 8.4,
-    "villepin": 2.2,
-    "retailleau": 3.1,
+    "arthaud": 0.9,
+    "melenchon": 18.2,
+    "roussel": 2.0,
+    "glucksmann": 12.2,
+    "attal": 3.6,
+    "philippe": 7.9,
+    "villepin": 2.3,
+    "retailleau": 3.2,
     "lisnard": 18.0,
-    "dupontaignan": 1.9,
-    "lepen": 32.7,
+    "dupontaignan": 1.6,
+    "lepen": 32.6,
     "zemmour": 3.2,
-    "riner": 1.1,
-    "polony": 1.2,
-    "tondelier": 1.9,
-    "hollande": 8.0
+    "riner": 1.0,
+    "polony": 1.0,
+    "tondelier": 2.2
    }
   },
   "15": {
@@ -318,9 +317,9 @@
    "b": "lepen",
    "last": "2026-12-17",
    "window": "15 jours",
-   "n": 6,
-   "avg_a": 49.6,
-   "avg_b": 50.4,
+   "n": 5,
+   "avg_a": 49.5,
+   "avg_b": 50.5,
    "polls": [
     {
      "pollster": "Harris pour M6, RTL et L'Express",
@@ -371,7 +370,7 @@
    "b": "lepen",
    "last": "2026-12-17",
    "window": "15 jours",
-   "n": 6,
+   "n": 5,
    "avg_a": 33.1,
    "avg_b": 66.9,
    "polls": [
@@ -424,9 +423,9 @@
    "b": "lepen",
    "last": "2026-12-16",
    "window": "15 jours",
-   "n": 5,
-   "avg_a": 44.4,
-   "avg_b": 55.6,
+   "n": 4,
+   "avg_a": 44.5,
+   "avg_b": 55.5,
    "polls": [
     {
      "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -477,7 +476,7 @@
    "b": "lepen",
    "last": "2026-12-16",
    "window": "15 jours",
-   "n": 4,
+   "n": 3,
    "avg_a": 43.0,
    "avg_b": 57.0,
    "polls": [
@@ -2544,7 +2543,7 @@
    }
   ],
   "current": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "window": 15,
    "n": 5,
    "scores": {
