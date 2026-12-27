@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:36+00:00",
+ "updated": "2026-12-27T01:08+00:00",
  "source": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
  "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
  "window_days": 15,
@@ -279,9 +279,9 @@
    "b": "lepen",
    "last": "2026-12-17",
    "window": "15 jours",
-   "n": 5,
-   "avg_a": 49.5,
-   "avg_b": 50.5,
+   "n": 4,
+   "avg_a": 49.2,
+   "avg_b": 50.8,
    "polls": [
     {
      "pollster": "Harris pour M6, RTL et L'Express",
@@ -332,9 +332,9 @@
    "b": "lepen",
    "last": "2026-12-17",
    "window": "15 jours",
-   "n": 5,
-   "avg_a": 33.1,
-   "avg_b": 66.9,
+   "n": 4,
+   "avg_a": 33.2,
+   "avg_b": 66.8,
    "polls": [
     {
      "pollster": "Harris pour M6, RTL et L'Express",
@@ -385,9 +385,9 @@
    "b": "lepen",
    "last": "2026-12-16",
    "window": "15 jours",
-   "n": 4,
-   "avg_a": 44.5,
-   "avg_b": 55.5,
+   "n": 3,
+   "avg_a": 44.7,
+   "avg_b": 55.3,
    "polls": [
     {
      "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -438,9 +438,9 @@
    "b": "lepen",
    "last": "2026-12-16",
    "window": "15 jours",
-   "n": 3,
-   "avg_a": 43.0,
-   "avg_b": 57.0,
+   "n": 2,
+   "avg_a": 42.5,
+   "avg_b": 57.5,
    "polls": [
     {
      "pollster": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -2505,7 +2505,7 @@
    }
   ],
   "current": {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "window": 15,
    "n": 4,
    "scores": {
