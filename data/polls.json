@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:21+00:00",
+ "updated": "2027-01-01T13:18+00:00",
  "source": "Wikipédia — Liste de sondages sur l'élection présidentielle française de 2027",
  "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
  "window_days": 22,
@@ -266,11 +266,11 @@
     "dupontaignan": 1.9,
     "lepen": 33.3,
     "zemmour": 3.3,
+    "riner": 2.9,
     "bouamrane": 0.7,
-    "riner": 3.0,
     "asselineau": 1.2,
     "polony": 1.7,
-    "ruffin": 2.2
+    "ruffin": 4.0
    }
   }
  },
@@ -1546,9 +1546,10 @@
     "lepen": 34.5,
     "zemmour": 3.6,
     "villepin": 1.5,
+    "riner": 2.0,
     "asselineau": 1.0,
     "polony": 2.5,
-    "ruffin": 1.5
+    "ruffin": 5.0
    }
   },
   {
@@ -1567,9 +1568,9 @@
     "lepen": 33.6,
     "zemmour": 3.3,
     "villepin": 1.9,
-    "riner": 4.0,
+    "riner": 3.5,
     "polony": 1.7,
-    "ruffin": 2.2,
+    "ruffin": 4.0,
     "bouamrane": 1.0,
     "asselineau": 1.0
    }
@@ -1590,9 +1591,9 @@
     "dupontaignan": 1.9,
     "lepen": 32.6,
     "zemmour": 3.3,
-    "riner": 4.1,
+    "riner": 4.0,
     "polony": 1.2,
-    "ruffin": 2.5,
+    "ruffin": 3.0,
     "bouamrane": 1.0
    }
   },
@@ -1612,8 +1613,8 @@
     "dupontaignan": 1.8,
     "lepen": 32.8,
     "zemmour": 3.2,
+    "riner": 2.4,
     "bouamrane": 0.5,
-    "riner": 2.5,
     "asselineau": 1.5
    }
   },
@@ -2474,21 +2475,21 @@
      "dupontaignan": 1.9,
      "lepen": 33.3,
      "zemmour": 3.3,
+     "riner": 2.9,
      "bouamrane": 0.7,
-     "riner": 3.0,
      "asselineau": 1.2,
      "polony": 1.7,
-     "ruffin": 2.2
+     "ruffin": 4.0
     },
     "families": {
      "eg": 0.8,
      "gr": 20.3,
      "eco": 2.2,
      "sd": 11.5,
-     "ce": 13.2,
-     "dr": 13.2,
+     "ce": 13.5,
+     "dr": 13.1,
      "sv": 1.9,
-     "ed": 36.8
+     "ed": 36.7
     }
    },
    {
@@ -2877,8 +2878,8 @@
     "dupontaignan": 2.43,
     "lepen": 35.86,
     "zemmour": 3.14,
-    "bouamrane": 0.0,
-    "riner": 1.5
+    "riner": 1.5,
+    "bouamrane": 0.0
    },
    "families": {
     "eg": 0.86,
@@ -2944,17 +2945,18 @@
     "dupontaignan": 2.0,
     "lepen": 33.0,
     "zemmour": 3.0,
+    "riner": 2.0,
     "bouamrane": 1.0
    },
    "families": {
-    "eg": 1.02,
-    "gr": 18.37,
-    "eco": 1.02,
-    "sd": 10.2,
-    "ce": 14.29,
-    "dr": 16.33,
-    "sv": 2.04,
-    "ed": 36.73
+    "eg": 1.0,
+    "gr": 18.0,
+    "eco": 1.0,
+    "sd": 10.0,
+    "ce": 16.0,
+    "dr": 16.0,
+    "sv": 2.0,
+    "ed": 36.0
    }
   },
   {
@@ -2977,8 +2979,8 @@
     "attal": 2.5,
     "villepin": 3.0,
     "retailleau": 5.25,
-    "asselineau": 1.5,
-    "riner": 2.0
+    "riner": 2.0,
+    "asselineau": 1.5
    },
    "families": {
     "eg": 0.6,
@@ -3077,18 +3079,18 @@
     "dupontaignan": 1.83,
     "lepen": 34.33,
     "zemmour": 3.08,
-    "polony": 1.0,
-    "ruffin": 2.0
+    "riner": 4.0,
+    "polony": 1.0
    },
    "families": {
     "eg": 0.33,
-    "gr": 21.31,
+    "gr": 20.89,
     "eco": 2.51,
-    "sd": 10.3,
-    "ce": 13.62,
-    "dr": 12.43,
+    "sd": 10.27,
+    "ce": 14.25,
+    "dr": 12.38,
     "sv": 1.84,
-    "ed": 37.66
+    "ed": 37.53
    }
   },
   {
@@ -3112,18 +3114,18 @@
     "attal": 7.0,
     "lisnard": 9.17,
     "ruffin": 3.0,
-    "polony": 1.5,
-    "riner": 5.0
+    "riner": 4.5,
+    "polony": 1.5
    },
    "families": {
     "eg": 0.58,
-    "gr": 20.03,
+    "gr": 20.05,
     "eco": 2.09,
-    "sd": 13.1,
-    "ce": 14.7,
-    "dr": 10.44,
+    "sd": 13.11,
+    "ce": 14.63,
+    "dr": 10.45,
     "sv": 2.67,
-    "ed": 36.39
+    "ed": 36.42
    }
   },
   {
@@ -3145,17 +3147,18 @@
     "dupontaignan": 2.0,
     "lepen": 31.5,
     "zemmour": 2.5,
+    "riner": 4.0,
     "bouamrane": 1.0
    },
    "families": {
-    "eg": 1.03,
-    "gr": 17.96,
-    "eco": 3.08,
-    "sd": 10.76,
-    "ce": 15.89,
-    "dr": 14.35,
-    "sv": 2.05,
-    "ed": 34.88
+    "eg": 1.01,
+    "gr": 17.59,
+    "eco": 3.02,
+    "sd": 10.56,
+    "ce": 17.58,
+    "dr": 14.08,
+    "sv": 2.01,
+    "ed": 34.17
    }
   },
   {
@@ -3209,19 +3212,20 @@
     "zemmour": 2.75,
     "attal": 6.5,
     "villepin": 1.0,
+    "riner": 2.0,
     "asselineau": 1.0,
     "polony": 2.5,
-    "ruffin": 1.5
+    "ruffin": 5.0
    },
    "families": {
-    "eg": 0.52,
-    "gr": 23.23,
-    "eco": 1.41,
-    "sd": 10.44,
-    "ce": 12.8,
-    "dr": 15.38,
-    "sv": 2.58,
-    "ed": 33.63
+    "eg": 0.51,
+    "gr": 23.8,
+    "eco": 1.4,
+    "sd": 10.3,
+    "ce": 13.16,
+    "dr": 15.16,
+    "sv": 2.54,
+    "ed": 33.13
    }
   },
   {
